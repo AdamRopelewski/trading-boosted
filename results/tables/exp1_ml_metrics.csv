@@ -1,0 +1,4 @@
+model,val_log_loss,val_sharpe,threshold_tau,balanced_accuracy,f1_score,roc_auc,ic_spearman,ic_pvalue
+LogisticRegression,0.69361,0.186,0.475,0.5099,0.6667,0.5322,0.0624,0.0926
+LightGBM,0.69249,0.034,0.485,0.524,0.652,0.5192,0.0637,0.0863
+CatBoost,0.69002,0.252,0.44686,0.5146,0.6435,0.5036,-0.0094,0.8002

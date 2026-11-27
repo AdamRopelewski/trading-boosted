@@ -1,0 +1,86 @@
+{
+  "wig20tr_raw_rows": 5483,
+  "wig20tr_raw_start": "2004-12-31",
+  "wig20tr_raw_end": "2026-11-27",
+  "cutoff_date": "2012-12-03",
+  "dropped_flat_ohlc_rows": 1991,
+  "clean_ohlc_rows": 3492,
+  "clean_start": "2012-12-03",
+  "clean_end": "2026-11-27",
+  "imputed_volumes": {
+    "2019-02-26": 18129776.0,
+    "2019-03-15": 70608206.0,
+    "2020-03-10": 39334266.0
+  },
+  "macro_series": {
+    "spx": {
+      "rows": 4251,
+      "start": "2010-01-04",
+      "end": "2026-11-25"
+    },
+    "dax": {
+      "rows": 4292,
+      "start": "2010-01-04",
+      "end": "2026-11-27"
+    },
+    "usdpln": {
+      "rows": 4401,
+      "start": "2010-01-01",
+      "end": "2026-11-27"
+    },
+    "vix": {
+      "rows": 4255,
+      "start": "2010-01-04",
+      "end": "2026-11-27"
+    }
+  },
+  "merged_rows": 3492,
+  "rows_before_warmup": 3492,
+  "warmup_rows_dropped": 199,
+  "feature_rows": 3293,
+  "feature_start": "2013-09-24",
+  "feature_end": "2026-11-27",
+  "n_features": 46,
+  "splits": {
+    "train_full": {
+      "rows": 2064,
+      "start": "2013-09-24",
+      "end": "2021-12-30"
+    },
+    "val_only": {
+      "rows": 501,
+      "start": "2022-01-03",
+      "end": "2023-12-29"
+    },
+    "test_only": {
+      "rows": 728,
+      "start": "2024-01-02",
+      "end": "2026-11-27"
+    },
+    "train_sup": {
+      "rows": 2063,
+      "start": "2013-09-24",
+      "end": "2021-12-29"
+    },
+    "val_sup": {
+      "rows": 500,
+      "start": "2022-01-03",
+      "end": "2023-12-28"
+    },
+    "test_sup": {
+      "rows": 727,
+      "start": "2024-01-02",
+      "end": "2026-11-26"
+    },
+    "val_bt": {
+      "rows": 502,
+      "start": "2021-12-30",
+      "end": "2023-12-29"
+    },
+    "test_bt": {
+      "rows": 729,
+      "start": "2023-12-29",
+      "end": "2026-11-27"
+    }
+  }
+}

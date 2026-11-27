@@ -1,0 +1,6545 @@
+{
+  "Buy & Hold": {
+    "markers": {
+      "buys": [
+        {
+          "date": "2024-01-02",
+          "price": 4680.77,
+          "close": 4599.5
+        }
+      ],
+      "sells": []
+    },
+    "round_trips": []
+  },
+  "SMA20 > SMA50": {
+    "markers": {
+      "buys": [
+        {
+          "date": "2024-01-02",
+          "price": 4680.77,
+          "close": 4599.5
+        },
+        {
+          "date": "2024-02-19",
+          "price": 4742.53,
+          "close": 4787.43
+        },
+        {
+          "date": "2024-07-09",
+          "price": 5211.04,
+          "close": 5212.86
+        },
+        {
+          "date": "2024-10-11",
+          "price": 4890.18,
+          "close": 4914.47
+        },
+        {
+          "date": "2024-12-30",
+          "price": 4620.27,
+          "close": 4615.99
+        },
+        {
+          "date": "2025-05-08",
+          "price": 5866.4,
+          "close": 5888.44
+        },
+        {
+          "date": "2025-07-07",
+          "price": 6147.02,
+          "close": 6143.61
+        },
+        {
+          "date": "2025-10-21",
+          "price": 6454.81,
+          "close": 6437.41
+        },
+        {
+          "date": "2026-04-15",
+          "price": 8028.86,
+          "close": 8105.53
+        }
+      ],
+      "sells": [
+        {
+          "date": "2024-01-25",
+          "price": 4438.1,
+          "close": 4423.04
+        },
+        {
+          "date": "2024-06-19",
+          "price": 5042.43,
+          "close": 5096.81
+        },
+        {
+          "date": "2024-08-01",
+          "price": 4971.43,
+          "close": 4866.07
+        },
+        {
+          "date": "2024-10-18",
+          "price": 4833.42,
+          "close": 4850.41
+        },
+        {
+          "date": "2025-04-25",
+          "price": 5905.74,
+          "close": 5890.88
+        },
+        {
+          "date": "2025-06-30",
+          "price": 6080.15,
+          "close": 6108.37
+        },
+        {
+          "date": "2025-09-12",
+          "price": 6281.76,
+          "close": 6221.55
+        },
+        {
+          "date": "2026-03-20",
+          "price": 7290.39,
+          "close": 7181.7
+        },
+        {
+          "date": "2026-11-27",
+          "price": 9382.45,
+          "close": 9442.35
+        }
+      ]
+    },
+    "round_trips": [
+      {
+        "entry_date": "2024-01-02",
+        "exit_date": "2024-01-25",
+        "entry_price": 4680.77,
+        "exit_price": 4438.1,
+        "net_pnl": -554.4019417412092,
+        "trade_return_pct": -5.544019417412094,
+        "holding_days": 17
+      },
+      {
+        "entry_date": "2024-02-19",
+        "exit_date": "2024-06-19",
+        "entry_price": 4742.53,
+        "exit_price": 5042.43,
+        "net_pnl": 559.213915478249,
+        "trade_return_pct": 5.920365359918089,
+        "holding_days": 82
+      },
+      {
+        "entry_date": "2024-07-09",
+        "exit_date": "2024-08-01",
+        "entry_price": 5211.04,
+        "exit_price": 4971.43,
+        "net_pnl": -496.23488078401533,
+        "trade_return_pct": -4.959962087110159,
+        "holding_days": 17
+      },
+      {
+        "entry_date": "2024-10-11",
+        "exit_date": "2024-10-18",
+        "entry_price": 4890.18,
+        "exit_price": 4833.42,
+        "net_pnl": -146.01091143926715,
+        "trade_return_pct": -1.5355705697278177,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-12-30",
+        "exit_date": "2025-04-25",
+        "entry_price": 4620.27,
+        "exit_price": 5905.74,
+        "net_pnl": 2559.5005176760733,
+        "trade_return_pct": 27.337595997235976,
+        "holding_days": 79
+      },
+      {
+        "entry_date": "2025-05-08",
+        "exit_date": "2025-06-30",
+        "entry_price": 5866.4,
+        "exit_price": 6080.15,
+        "net_pnl": 387.5306666573142,
+        "trade_return_pct": 3.250532616829327,
+        "holding_days": 36
+      },
+      {
+        "entry_date": "2025-07-07",
+        "exit_date": "2025-09-12",
+        "entry_price": 6147.02,
+        "exit_price": 6281.76,
+        "net_pnl": 222.10987201332318,
+        "trade_return_pct": 1.8043634199568892,
+        "holding_days": 48
+      },
+      {
+        "entry_date": "2025-10-21",
+        "exit_date": "2026-03-20",
+        "entry_price": 6454.81,
+        "exit_price": 7290.39,
+        "net_pnl": 1568.5559115858377,
+        "trade_return_pct": 12.516697699791113,
+        "holding_days": 101
+      },
+      {
+        "entry_date": "2026-04-15",
+        "exit_date": "2026-11-27",
+        "entry_price": 8028.86,
+        "exit_price": 9382.45,
+        "net_pnl": 2314.6757449911784,
+        "trade_return_pct": 16.415833665360147,
+        "holding_days": 159
+      }
+    ]
+  },
+  "LogisticRegression": {
+    "markers": {
+      "buys": [
+        {
+          "date": "2024-01-02",
+          "price": 4680.77,
+          "close": 4599.5
+        },
+        {
+          "date": "2024-01-12",
+          "price": 4490.53,
+          "close": 4490.03
+        },
+        {
+          "date": "2024-01-29",
+          "price": 4447.73,
+          "close": 4437.05
+        },
+        {
+          "date": "2024-02-05",
+          "price": 4713.94,
+          "close": 4670.71
+        },
+        {
+          "date": "2024-02-12",
+          "price": 4638.8,
+          "close": 4701.62
+        },
+        {
+          "date": "2024-02-23",
+          "price": 4918.46,
+          "close": 4965.64
+        },
+        {
+          "date": "2024-03-15",
+          "price": 4834.68,
+          "close": 4713.31
+        },
+        {
+          "date": "2024-03-22",
+          "price": 4822.33,
+          "close": 4766.89
+        },
+        {
+          "date": "2024-04-03",
+          "price": 4891.56,
+          "close": 4879.35
+        },
+        {
+          "date": "2024-04-05",
+          "price": 4921.06,
+          "close": 4953.45
+        },
+        {
+          "date": "2024-05-06",
+          "price": 5059.03,
+          "close": 5168.52
+        },
+        {
+          "date": "2024-05-10",
+          "price": 5229.84,
+          "close": 5125.06
+        },
+        {
+          "date": "2024-05-21",
+          "price": 5268.87,
+          "close": 5244.41
+        },
+        {
+          "date": "2024-05-24",
+          "price": 5166.15,
+          "close": 5165.33
+        },
+        {
+          "date": "2024-06-24",
+          "price": 5107.77,
+          "close": 5201.64
+        },
+        {
+          "date": "2024-06-28",
+          "price": 5236.0,
+          "close": 5248.56
+        },
+        {
+          "date": "2024-07-08",
+          "price": 5172.64,
+          "close": 5203.73
+        },
+        {
+          "date": "2024-07-12",
+          "price": 5216.16,
+          "close": 5258.63
+        },
+        {
+          "date": "2024-09-27",
+          "price": 4982.81,
+          "close": 5011.02
+        },
+        {
+          "date": "2024-12-06",
+          "price": 4874.71,
+          "close": 4864.45
+        },
+        {
+          "date": "2025-01-27",
+          "price": 4938.24,
+          "close": 5004.27
+        },
+        {
+          "date": "2025-01-31",
+          "price": 5147.95,
+          "close": 5125.09
+        },
+        {
+          "date": "2025-02-17",
+          "price": 5421.55,
+          "close": 5468.37
+        },
+        {
+          "date": "2025-02-21",
+          "price": 5504.18,
+          "close": 5513.39
+        },
+        {
+          "date": "2025-03-20",
+          "price": 5859.09,
+          "close": 5798.49
+        },
+        {
+          "date": "2025-03-28",
+          "price": 5817.19,
+          "close": 5786.86
+        },
+        {
+          "date": "2025-05-23",
+          "price": 5877.82,
+          "close": 5807.8
+        },
+        {
+          "date": "2025-06-13",
+          "price": 5804.32,
+          "close": 5793.72
+        },
+        {
+          "date": "2025-06-23",
+          "price": 5826.18,
+          "close": 5758.81
+        },
+        {
+          "date": "2025-06-30",
+          "price": 6080.15,
+          "close": 6108.37
+        },
+        {
+          "date": "2025-07-11",
+          "price": 6127.89,
+          "close": 6146.89
+        },
+        {
+          "date": "2025-07-17",
+          "price": 6188.29,
+          "close": 6243.2
+        },
+        {
+          "date": "2025-08-12",
+          "price": 6535.69,
+          "close": 6544.17
+        },
+        {
+          "date": "2025-08-22",
+          "price": 6555.74,
+          "close": 6318.0
+        },
+        {
+          "date": "2025-09-12",
+          "price": 6281.76,
+          "close": 6221.55
+        },
+        {
+          "date": "2025-09-26",
+          "price": 6166.01,
+          "close": 6254.16
+        },
+        {
+          "date": "2025-10-10",
+          "price": 6321.36,
+          "close": 6351.15
+        },
+        {
+          "date": "2025-10-24",
+          "price": 6619.06,
+          "close": 6590.25
+        },
+        {
+          "date": "2025-11-03",
+          "price": 6636.44,
+          "close": 6644.22
+        },
+        {
+          "date": "2025-12-01",
+          "price": 6622.26,
+          "close": 6648.2
+        },
+        {
+          "date": "2025-12-15",
+          "price": 6788.37,
+          "close": 6934.82
+        },
+        {
+          "date": "2025-12-17",
+          "price": 6879.58,
+          "close": 6865.65
+        },
+        {
+          "date": "2025-12-30",
+          "price": 7004.71,
+          "close": 7038.61
+        },
+        {
+          "date": "2026-01-05",
+          "price": 7233.39,
+          "close": 7203.31
+        },
+        {
+          "date": "2026-01-09",
+          "price": 7165.32,
+          "close": 7241.68
+        },
+        {
+          "date": "2026-01-23",
+          "price": 7380.65,
+          "close": 7294.02
+        },
+        {
+          "date": "2026-02-02",
+          "price": 7345.38,
+          "close": 7436.56
+        },
+        {
+          "date": "2026-02-06",
+          "price": 7444.84,
+          "close": 7499.28
+        },
+        {
+          "date": "2026-02-13",
+          "price": 7486.1,
+          "close": 7426.51
+        },
+        {
+          "date": "2026-02-27",
+          "price": 7648.74,
+          "close": 7604.53
+        },
+        {
+          "date": "2026-03-20",
+          "price": 7290.39,
+          "close": 7181.7
+        },
+        {
+          "date": "2026-04-10",
+          "price": 7876.7,
+          "close": 7952.73
+        },
+        {
+          "date": "2026-04-14",
+          "price": 8006.01,
+          "close": 8040.91
+        },
+        {
+          "date": "2026-04-20",
+          "price": 8102.15,
+          "close": 8107.56
+        },
+        {
+          "date": "2026-05-11",
+          "price": 7835.94,
+          "close": 7937.69
+        },
+        {
+          "date": "2026-05-15",
+          "price": 8001.63,
+          "close": 7893.84
+        },
+        {
+          "date": "2026-05-28",
+          "price": 8159.39,
+          "close": 8172.39
+        },
+        {
+          "date": "2026-07-06",
+          "price": 8345.14,
+          "close": 8369.84
+        },
+        {
+          "date": "2026-07-10",
+          "price": 8403.44,
+          "close": 8550.13
+        },
+        {
+          "date": "2026-07-16",
+          "price": 8626.52,
+          "close": 8609.69
+        },
+        {
+          "date": "2026-07-24",
+          "price": 8677.03,
+          "close": 8683.19
+        },
+        {
+          "date": "2026-08-10",
+          "price": 9177.03,
+          "close": 9208.37
+        },
+        {
+          "date": "2026-08-14",
+          "price": 9190.67,
+          "close": 9226.55
+        },
+        {
+          "date": "2026-09-03",
+          "price": 9197.17,
+          "close": 9243.01
+        },
+        {
+          "date": "2026-09-07",
+          "price": 9350.9,
+          "close": 9422.34
+        },
+        {
+          "date": "2026-09-11",
+          "price": 9447.39,
+          "close": 9480.57
+        },
+        {
+          "date": "2026-09-17",
+          "price": 9427.4,
+          "close": 9537.12
+        },
+        {
+          "date": "2026-09-25",
+          "price": 9665.85,
+          "close": 9622.26
+        },
+        {
+          "date": "2026-10-09",
+          "price": 9561.19,
+          "close": 9645.41
+        },
+        {
+          "date": "2026-10-16",
+          "price": 9722.41,
+          "close": 9787.61
+        },
+        {
+          "date": "2026-10-30",
+          "price": 9839.16,
+          "close": 9634.72
+        }
+      ],
+      "sells": [
+        {
+          "date": "2024-01-10",
+          "price": 4566.26,
+          "close": 4534.42
+        },
+        {
+          "date": "2024-01-25",
+          "price": 4438.1,
+          "close": 4423.04
+        },
+        {
+          "date": "2024-02-01",
+          "price": 4553.07,
+          "close": 4623.3
+        },
+        {
+          "date": "2024-02-09",
+          "price": 4646.97,
+          "close": 4629.97
+        },
+        {
+          "date": "2024-02-21",
+          "price": 4865.46,
+          "close": 4834.53
+        },
+        {
+          "date": "2024-03-13",
+          "price": 4857.91,
+          "close": 4828.27
+        },
+        {
+          "date": "2024-03-21",
+          "price": 4749.58,
+          "close": 4831.16
+        },
+        {
+          "date": "2024-04-02",
+          "price": 4893.22,
+          "close": 4881.33
+        },
+        {
+          "date": "2024-04-04",
+          "price": 4887.87,
+          "close": 4950.55
+        },
+        {
+          "date": "2024-05-02",
+          "price": 5047.14,
+          "close": 5012.27
+        },
+        {
+          "date": "2024-05-09",
+          "price": 5207.52,
+          "close": 5211.58
+        },
+        {
+          "date": "2024-05-16",
+          "price": 5242.7,
+          "close": 5234.83
+        },
+        {
+          "date": "2024-05-22",
+          "price": 5234.77,
+          "close": 5214.15
+        },
+        {
+          "date": "2024-06-19",
+          "price": 5042.43,
+          "close": 5096.81
+        },
+        {
+          "date": "2024-06-26",
+          "price": 5246.0,
+          "close": 5204.61
+        },
+        {
+          "date": "2024-07-05",
+          "price": 5229.79,
+          "close": 5161.7
+        },
+        {
+          "date": "2024-07-11",
+          "price": 5183.38,
+          "close": 5220.73
+        },
+        {
+          "date": "2024-09-26",
+          "price": 4981.73,
+          "close": 4976.36
+        },
+        {
+          "date": "2024-12-05",
+          "price": 4793.01,
+          "close": 4866.09
+        },
+        {
+          "date": "2025-01-22",
+          "price": 4919.13,
+          "close": 4975.54
+        },
+        {
+          "date": "2025-01-29",
+          "price": 5066.99,
+          "close": 5051.19
+        },
+        {
+          "date": "2025-02-13",
+          "price": 5450.07,
+          "close": 5464.44
+        },
+        {
+          "date": "2025-02-20",
+          "price": 5529.01,
+          "close": 5504.11
+        },
+        {
+          "date": "2025-03-19",
+          "price": 5859.96,
+          "close": 5853.46
+        },
+        {
+          "date": "2025-03-27",
+          "price": 5805.79,
+          "close": 5854.96
+        },
+        {
+          "date": "2025-05-22",
+          "price": 5878.07,
+          "close": 5854.52
+        },
+        {
+          "date": "2025-06-12",
+          "price": 5907.06,
+          "close": 5895.97
+        },
+        {
+          "date": "2025-06-20",
+          "price": 5836.49,
+          "close": 5852.73
+        },
+        {
+          "date": "2025-06-27",
+          "price": 6056.52,
+          "close": 6044.6
+        },
+        {
+          "date": "2025-07-10",
+          "price": 6243.02,
+          "close": 6124.66
+        },
+        {
+          "date": "2025-07-16",
+          "price": 6173.85,
+          "close": 6163.28
+        },
+        {
+          "date": "2025-08-11",
+          "price": 6564.21,
+          "close": 6501.29
+        },
+        {
+          "date": "2025-08-21",
+          "price": 6559.31,
+          "close": 6624.35
+        },
+        {
+          "date": "2025-09-11",
+          "price": 6174.97,
+          "close": 6263.6
+        },
+        {
+          "date": "2025-09-25",
+          "price": 6241.25,
+          "close": 6178.05
+        },
+        {
+          "date": "2025-10-09",
+          "price": 6376.46,
+          "close": 6353.95
+        },
+        {
+          "date": "2025-10-23",
+          "price": 6537.41,
+          "close": 6597.93
+        },
+        {
+          "date": "2025-10-30",
+          "price": 6714.33,
+          "close": 6696.58
+        },
+        {
+          "date": "2025-11-27",
+          "price": 6643.04,
+          "close": 6615.85
+        },
+        {
+          "date": "2025-12-11",
+          "price": 6664.25,
+          "close": 6768.87
+        },
+        {
+          "date": "2025-12-16",
+          "price": 6889.08,
+          "close": 6860.13
+        },
+        {
+          "date": "2025-12-29",
+          "price": 6989.42,
+          "close": 6996.41
+        },
+        {
+          "date": "2026-01-02",
+          "price": 7084.75,
+          "close": 7212.06
+        },
+        {
+          "date": "2026-01-08",
+          "price": 7261.26,
+          "close": 7148.92
+        },
+        {
+          "date": "2026-01-22",
+          "price": 7257.45,
+          "close": 7387.73
+        },
+        {
+          "date": "2026-01-29",
+          "price": 7524.91,
+          "close": 7474.9
+        },
+        {
+          "date": "2026-02-05",
+          "price": 7557.48,
+          "close": 7451.71
+        },
+        {
+          "date": "2026-02-12",
+          "price": 7565.05,
+          "close": 7554.72
+        },
+        {
+          "date": "2026-02-25",
+          "price": 7626.78,
+          "close": 7693.94
+        },
+        {
+          "date": "2026-03-19",
+          "price": 7331.32,
+          "close": 7244.61
+        },
+        {
+          "date": "2026-04-07",
+          "price": 7589.51,
+          "close": 7554.66
+        },
+        {
+          "date": "2026-04-13",
+          "price": 7938.49,
+          "close": 7950.95
+        },
+        {
+          "date": "2026-04-16",
+          "price": 8118.93,
+          "close": 8069.17
+        },
+        {
+          "date": "2026-05-07",
+          "price": 8056.78,
+          "close": 7952.39
+        },
+        {
+          "date": "2026-05-14",
+          "price": 8043.6,
+          "close": 8085.73
+        },
+        {
+          "date": "2026-05-27",
+          "price": 8251.92,
+          "close": 8174.99
+        },
+        {
+          "date": "2026-07-02",
+          "price": 8175.67,
+          "close": 8320.68
+        },
+        {
+          "date": "2026-07-09",
+          "price": 8380.8,
+          "close": 8360.81
+        },
+        {
+          "date": "2026-07-15",
+          "price": 8638.46,
+          "close": 8626.96
+        },
+        {
+          "date": "2026-07-23",
+          "price": 8754.5,
+          "close": 8689.71
+        },
+        {
+          "date": "2026-08-05",
+          "price": 9163.43,
+          "close": 9118.55
+        },
+        {
+          "date": "2026-08-12",
+          "price": 9274.61,
+          "close": 9302.34
+        },
+        {
+          "date": "2026-09-02",
+          "price": 9136.92,
+          "close": 9207.19
+        },
+        {
+          "date": "2026-09-04",
+          "price": 9257.08,
+          "close": 9368.38
+        },
+        {
+          "date": "2026-09-08",
+          "price": 9384.1,
+          "close": 9542.73
+        },
+        {
+          "date": "2026-09-16",
+          "price": 9457.42,
+          "close": 9398.19
+        },
+        {
+          "date": "2026-09-23",
+          "price": 9696.96,
+          "close": 9636.93
+        },
+        {
+          "date": "2026-10-07",
+          "price": 9715.38,
+          "close": 9564.37
+        },
+        {
+          "date": "2026-10-15",
+          "price": 9656.52,
+          "close": 9698.19
+        },
+        {
+          "date": "2026-10-29",
+          "price": 9780.11,
+          "close": 9871.93
+        }
+      ]
+    },
+    "round_trips": [
+      {
+        "entry_date": "2024-01-02",
+        "exit_date": "2024-01-10",
+        "entry_price": 4680.77,
+        "exit_price": 4566.26,
+        "net_pnl": -281.6393074728403,
+        "trade_return_pct": -2.816393074728407,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-01-12",
+        "exit_date": "2024-01-25",
+        "entry_price": 4490.53,
+        "exit_price": 4438.1,
+        "net_pnl": -149.89786294057194,
+        "trade_return_pct": -1.5424192174286588,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2024-01-29",
+        "exit_date": "2024-02-01",
+        "entry_price": 4447.73,
+        "exit_price": 4553.07,
+        "net_pnl": 189.46866730119655,
+        "trade_return_pct": 1.9801369423241288,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-02-05",
+        "exit_date": "2024-02-09",
+        "entry_price": 4713.94,
+        "exit_price": 4646.97,
+        "net_pnl": -175.11300533525537,
+        "trade_return_pct": -1.7945709640522334,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-02-12",
+        "exit_date": "2024-02-21",
+        "entry_price": 4638.8,
+        "exit_price": 4865.46,
+        "net_pnl": 430.11195048066475,
+        "trade_return_pct": 4.488365827442298,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2024-02-23",
+        "exit_date": "2024-03-13",
+        "entry_price": 4918.46,
+        "exit_price": 4857.91,
+        "net_pnl": -160.77627679266516,
+        "trade_return_pct": -1.6056865442482637,
+        "holding_days": 13
+      },
+      {
+        "entry_date": "2024-03-15",
+        "exit_date": "2024-03-21",
+        "entry_price": 4834.68,
+        "exit_price": 4749.58,
+        "net_pnl": -210.1269926969926,
+        "trade_return_pct": -2.1328025239225723,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-03-22",
+        "exit_date": "2024-04-02",
+        "entry_price": 4822.33,
+        "exit_price": 4893.22,
+        "net_pnl": 104.63348114833389,
+        "trade_return_pct": 1.0851813552889222,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-04-03",
+        "exit_date": "2024-04-04",
+        "entry_price": 4891.56,
+        "exit_price": 4887.87,
+        "net_pnl": -44.291683049534186,
+        "trade_return_pct": -0.4544293130053445,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-04-05",
+        "exit_date": "2024-05-02",
+        "entry_price": 4921.06,
+        "exit_price": 5047.14,
+        "net_pnl": 210.8376146320188,
+        "trade_return_pct": 2.173052944801168,
+        "holding_days": 18
+      },
+      {
+        "entry_date": "2024-05-06",
+        "exit_date": "2024-05-09",
+        "entry_price": 5059.03,
+        "exit_price": 5207.52,
+        "net_pnl": 252.26492366446655,
+        "trade_return_pct": 2.5447358682022747,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-05-10",
+        "exit_date": "2024-05-16",
+        "entry_price": 5229.84,
+        "exit_price": 5242.7,
+        "net_pnl": -13.653791724078474,
+        "trade_return_pct": -0.1343153803743613,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-05-21",
+        "exit_date": "2024-05-22",
+        "entry_price": 5268.87,
+        "exit_price": 5234.77,
+        "net_pnl": -103.95687511585311,
+        "trade_return_pct": -1.024022278685821,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-05-24",
+        "exit_date": "2024-06-19",
+        "entry_price": 5166.15,
+        "exit_price": 5042.43,
+        "net_pnl": -277.82500392132897,
+        "trade_return_pct": -2.765016437700729,
+        "holding_days": 17
+      },
+      {
+        "entry_date": "2024-06-24",
+        "exit_date": "2024-06-26",
+        "entry_price": 5107.77,
+        "exit_price": 5246.0,
+        "net_pnl": 226.344900567281,
+        "trade_return_pct": 2.3167253868487503,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-06-28",
+        "exit_date": "2024-07-05",
+        "entry_price": 5236.0,
+        "exit_price": 5229.79,
+        "net_pnl": -49.72514891185892,
+        "trade_return_pct": -0.4974315225822701,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-07-08",
+        "exit_date": "2024-07-11",
+        "entry_price": 5172.64,
+        "exit_price": 5183.38,
+        "net_pnl": -17.151610142402205,
+        "trade_return_pct": -0.1724359508328943,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-07-12",
+        "exit_date": "2024-09-26",
+        "entry_price": 5216.16,
+        "exit_price": 4981.73,
+        "net_pnl": -482.2299085572831,
+        "trade_return_pct": -4.8565357297163825,
+        "holding_days": 53
+      },
+      {
+        "entry_date": "2024-09-27",
+        "exit_date": "2024-12-05",
+        "entry_price": 4982.81,
+        "exit_price": 4793.01,
+        "net_pnl": -394.322410708568,
+        "trade_return_pct": -4.1739279260823325,
+        "holding_days": 47
+      },
+      {
+        "entry_date": "2024-12-06",
+        "exit_date": "2025-01-22",
+        "entry_price": 4874.71,
+        "exit_price": 4919.13,
+        "net_pnl": 47.84468687070148,
+        "trade_return_pct": 0.528498203297123,
+        "holding_days": 27
+      },
+      {
+        "entry_date": "2025-01-27",
+        "exit_date": "2025-01-29",
+        "entry_price": 4938.24,
+        "exit_price": 5066.99,
+        "net_pnl": 201.8589601394142,
+        "trade_return_pct": 2.218036229317466,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-01-31",
+        "exit_date": "2025-02-13",
+        "entry_price": 5147.95,
+        "exit_price": 5450.07,
+        "net_pnl": 508.5952886603118,
+        "trade_return_pct": 5.467205564994271,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2025-02-17",
+        "exit_date": "2025-02-20",
+        "entry_price": 5421.55,
+        "exit_price": 5529.01,
+        "net_pnl": 156.51819054729094,
+        "trade_return_pct": 1.5952929650944192,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-02-21",
+        "exit_date": "2025-03-19",
+        "entry_price": 5504.18,
+        "exit_price": 5859.96,
+        "net_pnl": 604.0487310293629,
+        "trade_return_pct": 6.06001948840178,
+        "holding_days": 18
+      },
+      {
+        "entry_date": "2025-03-20",
+        "exit_date": "2025-03-27",
+        "entry_price": 5859.09,
+        "exit_price": 5805.79,
+        "net_pnl": -135.90353210501598,
+        "trade_return_pct": -1.2855266549752664,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-03-28",
+        "exit_date": "2025-05-22",
+        "entry_price": 5817.19,
+        "exit_price": 5878.07,
+        "net_pnl": 69.22190527226485,
+        "trade_return_pct": 0.663304674300691,
+        "holding_days": 36
+      },
+      {
+        "entry_date": "2025-05-23",
+        "exit_date": "2025-06-12",
+        "entry_price": 5877.82,
+        "exit_price": 5907.06,
+        "net_pnl": 12.217178920087463,
+        "trade_return_pct": 0.11629720021748557,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2025-06-13",
+        "exit_date": "2025-06-20",
+        "entry_price": 5804.32,
+        "exit_price": 5836.49,
+        "net_pnl": 18.180387102451277,
+        "trade_return_pct": 0.1728608613009941,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-06-23",
+        "exit_date": "2025-06-27",
+        "entry_price": 5826.18,
+        "exit_price": 6056.52,
+        "net_pnl": 374.98698269308625,
+        "trade_return_pct": 3.559259568853279,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-06-30",
+        "exit_date": "2025-07-10",
+        "entry_price": 6080.15,
+        "exit_price": 6243.02,
+        "net_pnl": 249.77210249147538,
+        "trade_return_pct": 2.289277618563079,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2025-07-11",
+        "exit_date": "2025-07-16",
+        "entry_price": 6127.89,
+        "exit_price": 6173.85,
+        "net_pnl": 41.05753857291529,
+        "trade_return_pct": 0.3678894475053651,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-07-17",
+        "exit_date": "2025-08-11",
+        "entry_price": 6188.29,
+        "exit_price": 6564.21,
+        "net_pnl": 635.3831080663949,
+        "trade_return_pct": 5.672379699709196,
+        "holding_days": 17
+      },
+      {
+        "entry_date": "2025-08-12",
+        "exit_date": "2025-08-21",
+        "entry_price": 6535.69,
+        "exit_price": 6559.31,
+        "net_pnl": -2.278551699966556,
+        "trade_return_pct": -0.019249835775170254,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2025-08-22",
+        "exit_date": "2025-09-11",
+        "entry_price": 6555.74,
+        "exit_price": 6174.97,
+        "net_pnl": -729.6465086754124,
+        "trade_return_pct": -6.165442608526228,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2025-09-12",
+        "exit_date": "2025-09-25",
+        "entry_price": 6281.76,
+        "exit_price": 6241.25,
+        "net_pnl": -113.45964848974472,
+        "trade_return_pct": -1.0217164239019638,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2025-09-26",
+        "exit_date": "2025-10-09",
+        "entry_price": 6166.01,
+        "exit_price": 6376.46,
+        "net_pnl": 332.0312408173686,
+        "trade_return_pct": 3.0208417231694984,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2025-10-10",
+        "exit_date": "2025-10-23",
+        "entry_price": 6321.36,
+        "exit_price": 6537.41,
+        "net_pnl": 342.5928046543813,
+        "trade_return_pct": 3.025534894232851,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2025-10-24",
+        "exit_date": "2025-10-30",
+        "entry_price": 6619.06,
+        "exit_price": 6714.33,
+        "net_pnl": 123.02815617133274,
+        "trade_return_pct": 1.05458979870392,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-27",
+        "entry_price": 6636.44,
+        "exit_price": 6643.04,
+        "net_pnl": -33.0334466430395,
+        "trade_return_pct": -0.2802056555563648,
+        "holding_days": 17
+      },
+      {
+        "entry_date": "2025-12-01",
+        "exit_date": "2025-12-11",
+        "entry_price": 6622.26,
+        "exit_price": 6664.25,
+        "net_pnl": 29.67080160147998,
+        "trade_return_pct": 0.25238928459749843,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2025-12-15",
+        "exit_date": "2025-12-16",
+        "entry_price": 6788.37,
+        "exit_price": 6889.08,
+        "net_pnl": 129.48415159961587,
+        "trade_return_pct": 1.0986605154465368,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-12-17",
+        "exit_date": "2025-12-29",
+        "entry_price": 6879.58,
+        "exit_price": 6989.42,
+        "net_pnl": 144.32479109850647,
+        "trade_return_pct": 1.2112741172188635,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-12-30",
+        "exit_date": "2026-01-02",
+        "entry_price": 7004.71,
+        "exit_price": 7084.75,
+        "net_pnl": 91.53680814938161,
+        "trade_return_pct": 0.7590464828766352,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-08",
+        "entry_price": 7233.39,
+        "exit_price": 7261.26,
+        "net_pnl": 0.5535746781515627,
+        "trade_return_pct": 0.004555801306649343,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-01-09",
+        "exit_date": "2026-01-22",
+        "entry_price": 7165.32,
+        "exit_price": 7257.45,
+        "net_pnl": 109.56074413553506,
+        "trade_return_pct": 0.9016204359344915,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2026-01-23",
+        "exit_date": "2026-01-29",
+        "entry_price": 7380.65,
+        "exit_price": 7524.91,
+        "net_pnl": 192.23902855254892,
+        "trade_return_pct": 1.5678777454457782,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-02-02",
+        "exit_date": "2026-02-05",
+        "entry_price": 7345.38,
+        "exit_price": 7557.48,
+        "net_pnl": 310.9969556355845,
+        "trade_return_pct": 2.4972981320053655,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-02-06",
+        "exit_date": "2026-02-12",
+        "entry_price": 7444.84,
+        "exit_price": 7565.05,
+        "net_pnl": 156.90837212607948,
+        "trade_return_pct": 1.2292718994692642,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-02-13",
+        "exit_date": "2026-02-25",
+        "entry_price": 7486.1,
+        "exit_price": 7626.78,
+        "net_pnl": 192.88950901361204,
+        "trade_return_pct": 1.4928092989118458,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2026-02-27",
+        "exit_date": "2026-03-19",
+        "entry_price": 7648.74,
+        "exit_price": 7331.32,
+        "net_pnl": -591.9068683521891,
+        "trade_return_pct": -4.5135039790857645,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2026-03-20",
+        "exit_date": "2026-04-07",
+        "entry_price": 7290.39,
+        "exit_price": 7589.51,
+        "net_pnl": 464.33594672780964,
+        "trade_return_pct": 3.708094551138452,
+        "holding_days": 10
+      },
+      {
+        "entry_date": "2026-04-10",
+        "exit_date": "2026-04-13",
+        "entry_price": 7876.7,
+        "exit_price": 7938.49,
+        "net_pnl": 52.233362830646,
+        "trade_return_pct": 0.40221089039969016,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-04-14",
+        "exit_date": "2026-04-16",
+        "entry_price": 8006.01,
+        "exit_price": 8118.93,
+        "net_pnl": 133.7534561927714,
+        "trade_return_pct": 1.0258115279687452,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-04-20",
+        "exit_date": "2026-05-07",
+        "entry_price": 8102.15,
+        "exit_price": 8056.78,
+        "net_pnl": -123.44394022247252,
+        "trade_return_pct": -0.9371303217258653,
+        "holding_days": 12
+      },
+      {
+        "entry_date": "2026-05-11",
+        "exit_date": "2026-05-14",
+        "entry_price": 7835.94,
+        "exit_price": 8043.6,
+        "net_pnl": 295.0097338295018,
+        "trade_return_pct": 2.2607662215273328,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-05-15",
+        "exit_date": "2026-05-27",
+        "entry_price": 8001.63,
+        "exit_price": 8251.92,
+        "net_pnl": 365.20763969605287,
+        "trade_return_pct": 2.736844491400303,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2026-05-28",
+        "exit_date": "2026-07-02",
+        "entry_price": 8159.39,
+        "exit_price": 8175.67,
+        "net_pnl": -24.746888624966232,
+        "trade_return_pct": -0.18051140592315607,
+        "holding_days": 24
+      },
+      {
+        "entry_date": "2026-07-06",
+        "exit_date": "2026-07-09",
+        "entry_price": 8345.14,
+        "exit_price": 8380.8,
+        "net_pnl": 6.351626169505835,
+        "trade_return_pct": 0.04641449545734755,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-07-10",
+        "exit_date": "2026-07-15",
+        "entry_price": 8403.44,
+        "exit_price": 8638.46,
+        "net_pnl": 329.51664470348805,
+        "trade_return_pct": 2.40682510261907,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-07-16",
+        "exit_date": "2026-07-23",
+        "entry_price": 8626.52,
+        "exit_price": 8754.5,
+        "net_pnl": 154.03677291992608,
+        "trade_return_pct": 1.0986584117757214,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-07-24",
+        "exit_date": "2026-08-05",
+        "entry_price": 8677.03,
+        "exit_price": 9163.43,
+        "net_pnl": 737.7907857363007,
+        "trade_return_pct": 5.205064411429383,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2026-08-10",
+        "exit_date": "2026-08-12",
+        "entry_price": 9177.03,
+        "exit_price": 9274.61,
+        "net_pnl": 101.40264743051375,
+        "trade_return_pct": 0.6799947008604867,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-08-14",
+        "exit_date": "2026-09-02",
+        "entry_price": 9190.67,
+        "exit_price": 9136.92,
+        "net_pnl": -144.41553580939035,
+        "trade_return_pct": -0.9618934478136443,
+        "holding_days": 13
+      },
+      {
+        "entry_date": "2026-09-03",
+        "exit_date": "2026-09-04",
+        "entry_price": 9197.17,
+        "exit_price": 9257.08,
+        "net_pnl": 40.09436472180823,
+        "trade_return_pct": 0.26964604731454234,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-09-07",
+        "exit_date": "2026-09-08",
+        "entry_price": 9350.9,
+        "exit_price": 9384.1,
+        "net_pnl": -3.8138043012349954,
+        "trade_return_pct": -0.02557994722387491,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-09-11",
+        "exit_date": "2026-09-16",
+        "entry_price": 9447.39,
+        "exit_price": 9457.42,
+        "net_pnl": -40.7689043691189,
+        "trade_return_pct": -0.2735151498821864,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-09-17",
+        "exit_date": "2026-09-23",
+        "entry_price": 9427.4,
+        "exit_price": 9696.96,
+        "net_pnl": 367.04098754305414,
+        "trade_return_pct": 2.469200747614053,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-09-25",
+        "exit_date": "2026-10-07",
+        "entry_price": 9665.85,
+        "exit_price": 9715.38,
+        "net_pnl": 19.98409188761252,
+        "trade_return_pct": 0.1311997188116809,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2026-10-09",
+        "exit_date": "2026-10-15",
+        "entry_price": 9561.19,
+        "exit_price": 9656.52,
+        "net_pnl": 93.64458844028923,
+        "trade_return_pct": 0.6139906419333929,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-10-16",
+        "exit_date": "2026-10-29",
+        "entry_price": 9722.41,
+        "exit_price": 9780.11,
+        "net_pnl": 32.52372997852399,
+        "trade_return_pct": 0.21194395715753434,
+        "holding_days": 9
+      }
+    ]
+  },
+  "LightGBM": {
+    "markers": {
+      "buys": [
+        {
+          "date": "2024-01-02",
+          "price": 4680.77,
+          "close": 4599.5
+        },
+        {
+          "date": "2024-01-09",
+          "price": 4573.84,
+          "close": 4569.13
+        },
+        {
+          "date": "2024-01-12",
+          "price": 4490.53,
+          "close": 4490.03
+        },
+        {
+          "date": "2024-01-17",
+          "price": 4395.11,
+          "close": 4328.54
+        },
+        {
+          "date": "2024-01-24",
+          "price": 4404.53,
+          "close": 4437.43
+        },
+        {
+          "date": "2024-01-29",
+          "price": 4447.73,
+          "close": 4437.05
+        },
+        {
+          "date": "2024-02-02",
+          "price": 4639.63,
+          "close": 4712.25
+        },
+        {
+          "date": "2024-02-07",
+          "price": 4685.03,
+          "close": 4705.98
+        },
+        {
+          "date": "2024-02-12",
+          "price": 4638.8,
+          "close": 4701.62
+        },
+        {
+          "date": "2024-02-19",
+          "price": 4742.53,
+          "close": 4787.43
+        },
+        {
+          "date": "2024-02-28",
+          "price": 4928.37,
+          "close": 4835.67
+        },
+        {
+          "date": "2024-03-06",
+          "price": 4749.59,
+          "close": 4754.22
+        },
+        {
+          "date": "2024-03-12",
+          "price": 4760.3,
+          "close": 4861.92
+        },
+        {
+          "date": "2024-03-15",
+          "price": 4834.68,
+          "close": 4713.31
+        },
+        {
+          "date": "2024-03-26",
+          "price": 4703.33,
+          "close": 4786.83
+        },
+        {
+          "date": "2024-04-04",
+          "price": 4887.87,
+          "close": 4950.55
+        },
+        {
+          "date": "2024-04-08",
+          "price": 4950.75,
+          "close": 5026.39
+        },
+        {
+          "date": "2024-04-11",
+          "price": 4994.06,
+          "close": 4948.57
+        },
+        {
+          "date": "2024-04-15",
+          "price": 4943.17,
+          "close": 4918.51
+        },
+        {
+          "date": "2024-04-23",
+          "price": 5062.1,
+          "close": 5056.46
+        },
+        {
+          "date": "2024-04-25",
+          "price": 5024.91,
+          "close": 4964.41
+        },
+        {
+          "date": "2024-05-06",
+          "price": 5059.03,
+          "close": 5168.52
+        },
+        {
+          "date": "2024-05-10",
+          "price": 5229.84,
+          "close": 5125.06
+        },
+        {
+          "date": "2024-05-14",
+          "price": 5189.03,
+          "close": 5199.52
+        },
+        {
+          "date": "2024-05-20",
+          "price": 5281.13,
+          "close": 5296.66
+        },
+        {
+          "date": "2024-05-23",
+          "price": 5203.26,
+          "close": 5191.0
+        },
+        {
+          "date": "2024-06-03",
+          "price": 5136.31,
+          "close": 5107.41
+        },
+        {
+          "date": "2024-06-05",
+          "price": 5003.17,
+          "close": 5001.88
+        },
+        {
+          "date": "2024-06-11",
+          "price": 4984.55,
+          "close": 4915.11
+        },
+        {
+          "date": "2024-06-13",
+          "price": 4993.56,
+          "close": 4912.5
+        },
+        {
+          "date": "2024-06-17",
+          "price": 4941.92,
+          "close": 5029.43
+        },
+        {
+          "date": "2024-06-24",
+          "price": 5107.77,
+          "close": 5201.64
+        },
+        {
+          "date": "2024-07-03",
+          "price": 5214.96,
+          "close": 5212.43
+        },
+        {
+          "date": "2024-07-09",
+          "price": 5211.04,
+          "close": 5212.86
+        },
+        {
+          "date": "2024-07-11",
+          "price": 5183.38,
+          "close": 5220.73
+        },
+        {
+          "date": "2024-07-17",
+          "price": 5101.64,
+          "close": 5030.02
+        },
+        {
+          "date": "2024-07-25",
+          "price": 4917.45,
+          "close": 4950.11
+        },
+        {
+          "date": "2024-08-05",
+          "price": 4634.59,
+          "close": 4644.05
+        },
+        {
+          "date": "2024-08-22",
+          "price": 4993.87,
+          "close": 4964.3
+        },
+        {
+          "date": "2024-08-30",
+          "price": 4989.61,
+          "close": 4989.37
+        },
+        {
+          "date": "2024-09-04",
+          "price": 4941.58,
+          "close": 4970.65
+        },
+        {
+          "date": "2024-09-18",
+          "price": 4885.44,
+          "close": 4852.83
+        },
+        {
+          "date": "2024-09-20",
+          "price": 4906.1,
+          "close": 4794.48
+        },
+        {
+          "date": "2024-09-27",
+          "price": 4982.81,
+          "close": 5011.02
+        },
+        {
+          "date": "2024-10-01",
+          "price": 4911.0,
+          "close": 4869.94
+        },
+        {
+          "date": "2024-10-09",
+          "price": 4805.78,
+          "close": 4881.33
+        },
+        {
+          "date": "2024-10-28",
+          "price": 4749.92,
+          "close": 4729.24
+        },
+        {
+          "date": "2024-10-31",
+          "price": 4659.63,
+          "close": 4644.32
+        },
+        {
+          "date": "2024-11-13",
+          "price": 4746.95,
+          "close": 4701.65
+        },
+        {
+          "date": "2024-11-29",
+          "price": 4602.28,
+          "close": 4614.1
+        },
+        {
+          "date": "2024-12-03",
+          "price": 4752.27,
+          "close": 4718.25
+        },
+        {
+          "date": "2024-12-11",
+          "price": 4864.53,
+          "close": 4835.19
+        },
+        {
+          "date": "2024-12-18",
+          "price": 4667.19,
+          "close": 4688.77
+        },
+        {
+          "date": "2025-01-02",
+          "price": 4648.21,
+          "close": 4689.93
+        },
+        {
+          "date": "2025-01-09",
+          "price": 4702.23,
+          "close": 4733.76
+        },
+        {
+          "date": "2025-01-23",
+          "price": 4965.66,
+          "close": 4976.56
+        },
+        {
+          "date": "2025-01-28",
+          "price": 5008.53,
+          "close": 5051.91
+        },
+        {
+          "date": "2025-02-11",
+          "price": 5276.99,
+          "close": 5338.77
+        },
+        {
+          "date": "2025-02-13",
+          "price": 5450.07,
+          "close": 5464.44
+        },
+        {
+          "date": "2025-02-18",
+          "price": 5501.9,
+          "close": 5624.76
+        },
+        {
+          "date": "2025-02-21",
+          "price": 5504.18,
+          "close": 5513.39
+        },
+        {
+          "date": "2025-04-01",
+          "price": 5695.13,
+          "close": 5760.42
+        },
+        {
+          "date": "2025-07-02",
+          "price": 6077.19,
+          "close": 6096.47
+        },
+        {
+          "date": "2025-07-23",
+          "price": 6340.62,
+          "close": 6331.01
+        },
+        {
+          "date": "2025-08-04",
+          "price": 6196.96,
+          "close": 6253.35
+        },
+        {
+          "date": "2025-08-13",
+          "price": 6603.95,
+          "close": 6564.39
+        },
+        {
+          "date": "2025-08-19",
+          "price": 6508.62,
+          "close": 6564.79
+        },
+        {
+          "date": "2025-08-21",
+          "price": 6559.31,
+          "close": 6624.35
+        },
+        {
+          "date": "2025-08-27",
+          "price": 6395.88,
+          "close": 6265.39
+        },
+        {
+          "date": "2025-08-29",
+          "price": 6216.94,
+          "close": 6127.65
+        },
+        {
+          "date": "2025-09-09",
+          "price": 6284.39,
+          "close": 6221.19
+        },
+        {
+          "date": "2025-09-11",
+          "price": 6174.97,
+          "close": 6263.6
+        },
+        {
+          "date": "2025-09-17",
+          "price": 6213.58,
+          "close": 6170.76
+        },
+        {
+          "date": "2025-10-07",
+          "price": 6286.69,
+          "close": 6334.57
+        },
+        {
+          "date": "2025-10-24",
+          "price": 6619.06,
+          "close": 6590.25
+        },
+        {
+          "date": "2025-10-31",
+          "price": 6702.53,
+          "close": 6603.81
+        },
+        {
+          "date": "2025-11-28",
+          "price": 6597.7,
+          "close": 6636.16
+        },
+        {
+          "date": "2025-12-16",
+          "price": 6889.08,
+          "close": 6860.13
+        },
+        {
+          "date": "2025-12-30",
+          "price": 7004.71,
+          "close": 7038.61
+        },
+        {
+          "date": "2026-01-08",
+          "price": 7261.26,
+          "close": 7148.92
+        },
+        {
+          "date": "2026-01-15",
+          "price": 7235.75,
+          "close": 7309.14
+        },
+        {
+          "date": "2026-01-28",
+          "price": 7485.29,
+          "close": 7501.28
+        },
+        {
+          "date": "2026-02-05",
+          "price": 7557.48,
+          "close": 7451.71
+        },
+        {
+          "date": "2026-02-25",
+          "price": 7626.78,
+          "close": 7693.94
+        },
+        {
+          "date": "2026-02-27",
+          "price": 7648.74,
+          "close": 7604.53
+        },
+        {
+          "date": "2026-04-13",
+          "price": 7938.49,
+          "close": 7950.95
+        },
+        {
+          "date": "2026-04-17",
+          "price": 8046.38,
+          "close": 8182.15
+        },
+        {
+          "date": "2026-04-21",
+          "price": 8108.96,
+          "close": 8048.17
+        },
+        {
+          "date": "2026-05-05",
+          "price": 7726.94,
+          "close": 7812.04
+        },
+        {
+          "date": "2026-05-11",
+          "price": 7835.94,
+          "close": 7937.69
+        },
+        {
+          "date": "2026-05-18",
+          "price": 7869.87,
+          "close": 8037.92
+        },
+        {
+          "date": "2026-07-06",
+          "price": 8345.14,
+          "close": 8369.84
+        },
+        {
+          "date": "2026-07-09",
+          "price": 8380.8,
+          "close": 8360.81
+        },
+        {
+          "date": "2026-07-15",
+          "price": 8638.46,
+          "close": 8626.96
+        },
+        {
+          "date": "2026-07-24",
+          "price": 8677.03,
+          "close": 8683.19
+        },
+        {
+          "date": "2026-08-03",
+          "price": 8940.03,
+          "close": 8948.64
+        },
+        {
+          "date": "2026-08-07",
+          "price": 9229.87,
+          "close": 9153.9
+        },
+        {
+          "date": "2026-08-17",
+          "price": 9244.08,
+          "close": 9124.24
+        },
+        {
+          "date": "2026-08-24",
+          "price": 9121.37,
+          "close": 9163.29
+        },
+        {
+          "date": "2026-08-26",
+          "price": 9200.06,
+          "close": 9248.94
+        },
+        {
+          "date": "2026-08-31",
+          "price": 9142.93,
+          "close": 9214.14
+        },
+        {
+          "date": "2026-09-07",
+          "price": 9350.9,
+          "close": 9422.34
+        },
+        {
+          "date": "2026-09-09",
+          "price": 9529.58,
+          "close": 9474.19
+        },
+        {
+          "date": "2026-09-24",
+          "price": 9561.58,
+          "close": 9651.35
+        },
+        {
+          "date": "2026-10-09",
+          "price": 9561.19,
+          "close": 9645.41
+        },
+        {
+          "date": "2026-10-15",
+          "price": 9656.52,
+          "close": 9698.19
+        },
+        {
+          "date": "2026-11-17",
+          "price": 9864.44,
+          "close": 9799.27
+        }
+      ],
+      "sells": [
+        {
+          "date": "2024-01-08",
+          "price": 4529.77,
+          "close": 4552.49
+        },
+        {
+          "date": "2024-01-10",
+          "price": 4566.26,
+          "close": 4534.42
+        },
+        {
+          "date": "2024-01-16",
+          "price": 4410.72,
+          "close": 4410.06
+        },
+        {
+          "date": "2024-01-22",
+          "price": 4417.44,
+          "close": 4403.06
+        },
+        {
+          "date": "2024-01-26",
+          "price": 4412.39,
+          "close": 4457.71
+        },
+        {
+          "date": "2024-02-01",
+          "price": 4553.07,
+          "close": 4623.3
+        },
+        {
+          "date": "2024-02-06",
+          "price": 4677.52,
+          "close": 4675.74
+        },
+        {
+          "date": "2024-02-08",
+          "price": 4708.97,
+          "close": 4649.01
+        },
+        {
+          "date": "2024-02-16",
+          "price": 4705.17,
+          "close": 4753.59
+        },
+        {
+          "date": "2024-02-26",
+          "price": 4966.9,
+          "close": 4940.02
+        },
+        {
+          "date": "2024-03-04",
+          "price": 4878.17,
+          "close": 4808.37
+        },
+        {
+          "date": "2024-03-08",
+          "price": 4685.36,
+          "close": 4714.68
+        },
+        {
+          "date": "2024-03-14",
+          "price": 4832.78,
+          "close": 4836.33
+        },
+        {
+          "date": "2024-03-25",
+          "price": 4767.06,
+          "close": 4697.83
+        },
+        {
+          "date": "2024-04-03",
+          "price": 4891.56,
+          "close": 4879.35
+        },
+        {
+          "date": "2024-04-05",
+          "price": 4921.06,
+          "close": 4953.45
+        },
+        {
+          "date": "2024-04-10",
+          "price": 4990.67,
+          "close": 5012.62
+        },
+        {
+          "date": "2024-04-12",
+          "price": 4995.91,
+          "close": 4904.16
+        },
+        {
+          "date": "2024-04-22",
+          "price": 4976.96,
+          "close": 5034.7
+        },
+        {
+          "date": "2024-04-24",
+          "price": 5087.37,
+          "close": 5009.54
+        },
+        {
+          "date": "2024-04-30",
+          "price": 5097.13,
+          "close": 5023.98
+        },
+        {
+          "date": "2024-05-08",
+          "price": 5159.76,
+          "close": 5174.99
+        },
+        {
+          "date": "2024-05-13",
+          "price": 5136.36,
+          "close": 5173.9
+        },
+        {
+          "date": "2024-05-15",
+          "price": 5214.11,
+          "close": 5219.49
+        },
+        {
+          "date": "2024-05-21",
+          "price": 5268.87,
+          "close": 5244.41
+        },
+        {
+          "date": "2024-05-28",
+          "price": 5189.49,
+          "close": 5125.92
+        },
+        {
+          "date": "2024-06-04",
+          "price": 5104.29,
+          "close": 4978.31
+        },
+        {
+          "date": "2024-06-07",
+          "price": 5049.04,
+          "close": 4968.15
+        },
+        {
+          "date": "2024-06-12",
+          "price": 4942.85,
+          "close": 4996.9
+        },
+        {
+          "date": "2024-06-14",
+          "price": 4933.97,
+          "close": 4937.24
+        },
+        {
+          "date": "2024-06-18",
+          "price": 5057.0,
+          "close": 5021.89
+        },
+        {
+          "date": "2024-06-26",
+          "price": 5246.0,
+          "close": 5204.61
+        },
+        {
+          "date": "2024-07-05",
+          "price": 5229.79,
+          "close": 5161.7
+        },
+        {
+          "date": "2024-07-10",
+          "price": 5224.96,
+          "close": 5166.84
+        },
+        {
+          "date": "2024-07-16",
+          "price": 5249.22,
+          "close": 5094.17
+        },
+        {
+          "date": "2024-07-24",
+          "price": 4980.58,
+          "close": 4983.08
+        },
+        {
+          "date": "2024-08-02",
+          "price": 4814.03,
+          "close": 4793.42
+        },
+        {
+          "date": "2024-08-19",
+          "price": 4991.59,
+          "close": 5011.1
+        },
+        {
+          "date": "2024-08-29",
+          "price": 4931.73,
+          "close": 4970.71
+        },
+        {
+          "date": "2024-09-03",
+          "price": 5077.12,
+          "close": 4983.85
+        },
+        {
+          "date": "2024-09-16",
+          "price": 4839.18,
+          "close": 4786.23
+        },
+        {
+          "date": "2024-09-19",
+          "price": 4891.94,
+          "close": 4892.95
+        },
+        {
+          "date": "2024-09-26",
+          "price": 4981.73,
+          "close": 4976.36
+        },
+        {
+          "date": "2024-09-30",
+          "price": 4992.63,
+          "close": 4887.34
+        },
+        {
+          "date": "2024-10-08",
+          "price": 4788.92,
+          "close": 4804.53
+        },
+        {
+          "date": "2024-10-25",
+          "price": 4719.54,
+          "close": 4728.1
+        },
+        {
+          "date": "2024-10-30",
+          "price": 4803.36,
+          "close": 4697.12
+        },
+        {
+          "date": "2024-11-12",
+          "price": 4822.46,
+          "close": 4750.17
+        },
+        {
+          "date": "2024-11-26",
+          "price": 4626.06,
+          "close": 4632.48
+        },
+        {
+          "date": "2024-12-02",
+          "price": 4631.18,
+          "close": 4732.54
+        },
+        {
+          "date": "2024-12-04",
+          "price": 4737.81,
+          "close": 4776.3
+        },
+        {
+          "date": "2024-12-17",
+          "price": 4774.53,
+          "close": 4657.85
+        },
+        {
+          "date": "2024-12-30",
+          "price": 4620.27,
+          "close": 4615.99
+        },
+        {
+          "date": "2025-01-08",
+          "price": 4739.35,
+          "close": 4694.9
+        },
+        {
+          "date": "2025-01-17",
+          "price": 4817.26,
+          "close": 4858.68
+        },
+        {
+          "date": "2025-01-24",
+          "price": 4988.5,
+          "close": 5009.29
+        },
+        {
+          "date": "2025-02-07",
+          "price": 5196.17,
+          "close": 5239.62
+        },
+        {
+          "date": "2025-02-12",
+          "price": 5349.73,
+          "close": 5409.28
+        },
+        {
+          "date": "2025-02-14",
+          "price": 5463.02,
+          "close": 5424.11
+        },
+        {
+          "date": "2025-02-19",
+          "price": 5646.58,
+          "close": 5548.58
+        },
+        {
+          "date": "2025-03-31",
+          "price": 5702.46,
+          "close": 5663.33
+        },
+        {
+          "date": "2025-07-01",
+          "price": 6103.58,
+          "close": 6067.85
+        },
+        {
+          "date": "2025-07-22",
+          "price": 6310.37,
+          "close": 6293.64
+        },
+        {
+          "date": "2025-07-31",
+          "price": 6410.92,
+          "close": 6339.18
+        },
+        {
+          "date": "2025-08-08",
+          "price": 6480.21,
+          "close": 6561.56
+        },
+        {
+          "date": "2025-08-14",
+          "price": 6514.89,
+          "close": 6460.75
+        },
+        {
+          "date": "2025-08-20",
+          "price": 6527.33,
+          "close": 6541.15
+        },
+        {
+          "date": "2025-08-26",
+          "price": 6352.47,
+          "close": 6377.19
+        },
+        {
+          "date": "2025-08-28",
+          "price": 6291.22,
+          "close": 6203.45
+        },
+        {
+          "date": "2025-09-08",
+          "price": 6187.13,
+          "close": 6278.43
+        },
+        {
+          "date": "2025-09-10",
+          "price": 6182.52,
+          "close": 6166.52
+        },
+        {
+          "date": "2025-09-15",
+          "price": 6255.2,
+          "close": 6286.43
+        },
+        {
+          "date": "2025-10-06",
+          "price": 6316.45,
+          "close": 6267.06
+        },
+        {
+          "date": "2025-10-23",
+          "price": 6537.41,
+          "close": 6597.93
+        },
+        {
+          "date": "2025-10-29",
+          "price": 6745.36,
+          "close": 6717.06
+        },
+        {
+          "date": "2025-11-27",
+          "price": 6643.04,
+          "close": 6615.85
+        },
+        {
+          "date": "2025-12-15",
+          "price": 6788.37,
+          "close": 6934.82
+        },
+        {
+          "date": "2025-12-23",
+          "price": 7022.44,
+          "close": 6975.73
+        },
+        {
+          "date": "2026-01-05",
+          "price": 7233.39,
+          "close": 7203.31
+        },
+        {
+          "date": "2026-01-13",
+          "price": 7303.04,
+          "close": 7252.9
+        },
+        {
+          "date": "2026-01-26",
+          "price": 7323.83,
+          "close": 7418.81
+        },
+        {
+          "date": "2026-02-04",
+          "price": 7631.39,
+          "close": 7642.38
+        },
+        {
+          "date": "2026-02-24",
+          "price": 7607.64,
+          "close": 7562.51
+        },
+        {
+          "date": "2026-02-26",
+          "price": 7681.07,
+          "close": 7622.7
+        },
+        {
+          "date": "2026-04-10",
+          "price": 7876.7,
+          "close": 7952.73
+        },
+        {
+          "date": "2026-04-16",
+          "price": 8118.93,
+          "close": 8069.17
+        },
+        {
+          "date": "2026-04-20",
+          "price": 8102.15,
+          "close": 8107.56
+        },
+        {
+          "date": "2026-05-04",
+          "price": 7798.05,
+          "close": 7728.52
+        },
+        {
+          "date": "2026-05-07",
+          "price": 8056.78,
+          "close": 7952.39
+        },
+        {
+          "date": "2026-05-15",
+          "price": 8001.63,
+          "close": 7893.84
+        },
+        {
+          "date": "2026-07-02",
+          "price": 8175.67,
+          "close": 8320.68
+        },
+        {
+          "date": "2026-07-08",
+          "price": 8306.14,
+          "close": 8330.21
+        },
+        {
+          "date": "2026-07-13",
+          "price": 8497.57,
+          "close": 8557.23
+        },
+        {
+          "date": "2026-07-23",
+          "price": 8754.5,
+          "close": 8689.71
+        },
+        {
+          "date": "2026-07-31",
+          "price": 8875.35,
+          "close": 8896.94
+        },
+        {
+          "date": "2026-08-04",
+          "price": 8992.47,
+          "close": 9145.21
+        },
+        {
+          "date": "2026-08-14",
+          "price": 9190.67,
+          "close": 9226.55
+        },
+        {
+          "date": "2026-08-21",
+          "price": 9151.63,
+          "close": 9150.62
+        },
+        {
+          "date": "2026-08-25",
+          "price": 9160.69,
+          "close": 9180.04
+        },
+        {
+          "date": "2026-08-28",
+          "price": 9133.41,
+          "close": 9147.2
+        },
+        {
+          "date": "2026-09-04",
+          "price": 9257.08,
+          "close": 9368.38
+        },
+        {
+          "date": "2026-09-08",
+          "price": 9384.1,
+          "close": 9542.73
+        },
+        {
+          "date": "2026-09-23",
+          "price": 9696.96,
+          "close": 9636.93
+        },
+        {
+          "date": "2026-10-07",
+          "price": 9715.38,
+          "close": 9564.37
+        },
+        {
+          "date": "2026-10-13",
+          "price": 9710.23,
+          "close": 9736.4
+        },
+        {
+          "date": "2026-11-13",
+          "price": 9870.02,
+          "close": 9905.69
+        }
+      ]
+    },
+    "round_trips": [
+      {
+        "entry_date": "2024-01-02",
+        "exit_date": "2024-01-08",
+        "entry_price": 4680.77,
+        "exit_price": 4529.77,
+        "net_pnl": -359.3008908409174,
+        "trade_return_pct": -3.5930089084091787,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-01-09",
+        "exit_date": "2024-01-10",
+        "entry_price": 4573.84,
+        "exit_price": 4566.26,
+        "net_pnl": -52.48164140231347,
+        "trade_return_pct": -0.5443758881807037,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-01-12",
+        "exit_date": "2024-01-16",
+        "entry_price": 4490.53,
+        "exit_price": 4410.72,
+        "net_pnl": -206.13078105058412,
+        "trade_return_pct": -2.149834228768388,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-01-17",
+        "exit_date": "2024-01-22",
+        "entry_price": 4395.11,
+        "exit_price": 4417.44,
+        "net_pnl": 11.90195483026946,
+        "trade_return_pct": 0.126858290993348,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-01-24",
+        "exit_date": "2024-01-26",
+        "entry_price": 4404.53,
+        "exit_price": 4412.39,
+        "net_pnl": -18.929221980843067,
+        "trade_return_pct": -0.2015035647067509,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-01-29",
+        "exit_date": "2024-02-01",
+        "entry_price": 4447.73,
+        "exit_price": 4553.07,
+        "net_pnl": 185.63901493145931,
+        "trade_return_pct": 1.9801369423241288,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-02-02",
+        "exit_date": "2024-02-06",
+        "entry_price": 4639.63,
+        "exit_price": 4677.52,
+        "net_pnl": 41.52050301880627,
+        "trade_return_pct": 0.43428315727473965,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-02-07",
+        "exit_date": "2024-02-08",
+        "entry_price": 4685.03,
+        "exit_price": 4708.97,
+        "net_pnl": 12.460973434668631,
+        "trade_return_pct": 0.12977181124247394,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-02-12",
+        "exit_date": "2024-02-16",
+        "entry_price": 4638.8,
+        "exit_price": 4705.17,
+        "net_pnl": 100.57455301147638,
+        "trade_return_pct": 1.0460520156997832,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-02-19",
+        "exit_date": "2024-02-26",
+        "entry_price": 4742.53,
+        "exit_price": 4966.9,
+        "net_pnl": 421.03930437570307,
+        "trade_return_pct": 4.333795948813779,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-02-28",
+        "exit_date": "2024-03-04",
+        "entry_price": 4928.37,
+        "exit_price": 4878.17,
+        "net_pnl": -141.3007878571134,
+        "trade_return_pct": -1.3940084126076502,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-03-06",
+        "exit_date": "2024-03-08",
+        "entry_price": 4749.59,
+        "exit_price": 4685.36,
+        "net_pnl": -172.56130737640524,
+        "trade_return_pct": -1.7264775244322461,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-03-12",
+        "exit_date": "2024-03-14",
+        "entry_price": 4760.3,
+        "exit_price": 4832.78,
+        "net_pnl": 111.73397758515603,
+        "trade_return_pct": 1.1375388631230665,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-03-15",
+        "exit_date": "2024-03-25",
+        "entry_price": 4834.68,
+        "exit_price": 4767.06,
+        "net_pnl": -176.0949465029007,
+        "trade_return_pct": -1.77261938943869,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-03-26",
+        "exit_date": "2024-04-03",
+        "entry_price": 4703.33,
+        "exit_price": 4891.56,
+        "net_pnl": 352.03213591866734,
+        "trade_return_pct": 3.607599766293945,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-04-04",
+        "exit_date": "2024-04-05",
+        "entry_price": 4887.87,
+        "exit_price": 4921.06,
+        "net_pnl": 30.04450575658302,
+        "trade_return_pct": 0.29717309736385644,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-04-08",
+        "exit_date": "2024-04-10",
+        "entry_price": 4950.75,
+        "exit_price": 4990.67,
+        "net_pnl": 42.994712844183596,
+        "trade_return_pct": 0.42400481351754227,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-04-11",
+        "exit_date": "2024-04-12",
+        "entry_price": 4994.06,
+        "exit_price": 4995.91,
+        "net_pnl": -34.86462032043892,
+        "trade_return_pct": -0.3423758611976413,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-04-15",
+        "exit_date": "2024-04-22",
+        "entry_price": 4943.17,
+        "exit_price": 4976.96,
+        "net_pnl": 30.61709356803476,
+        "trade_return_pct": 0.30169744327501746,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-04-23",
+        "exit_date": "2024-04-24",
+        "entry_price": 5062.1,
+        "exit_price": 5087.37,
+        "net_pnl": 12.013864737868062,
+        "trade_return_pct": 0.11802720521532084,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-04-25",
+        "exit_date": "2024-04-30",
+        "entry_price": 5024.91,
+        "exit_price": 5097.13,
+        "net_pnl": 107.26024326106563,
+        "trade_return_pct": 1.0525091491941474,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-05-06",
+        "exit_date": "2024-05-08",
+        "entry_price": 5059.03,
+        "exit_price": 5159.76,
+        "net_pnl": 165.20960407201528,
+        "trade_return_pct": 1.6042619794672364,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-05-10",
+        "exit_date": "2024-05-13",
+        "entry_price": 5229.84,
+        "exit_price": 5136.36,
+        "net_pnl": -226.00218728889195,
+        "trade_return_pct": -2.1599351759855945,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-05-14",
+        "exit_date": "2024-05-15",
+        "entry_price": 5189.03,
+        "exit_price": 5214.11,
+        "net_pnl": 10.464113158282998,
+        "trade_return_pct": 0.10221479703687031,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-05-20",
+        "exit_date": "2024-05-21",
+        "entry_price": 5281.13,
+        "exit_price": 5268.87,
+        "net_pnl": -62.567795572134855,
+        "trade_return_pct": -0.6105461690943281,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-05-23",
+        "exit_date": "2024-05-28",
+        "entry_price": 5203.26,
+        "exit_price": 5189.49,
+        "net_pnl": -65.48289034683512,
+        "trade_return_pct": -0.6429174197833842,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-06-03",
+        "exit_date": "2024-06-04",
+        "entry_price": 5136.31,
+        "exit_price": 5104.29,
+        "net_pnl": -101.2302441242282,
+        "trade_return_pct": -1.0003196636118816,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-06-05",
+        "exit_date": "2024-06-07",
+        "entry_price": 5003.17,
+        "exit_price": 5049.04,
+        "net_pnl": 53.50532419926276,
+        "trade_return_pct": 0.5340620634001869,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-06-11",
+        "exit_date": "2024-06-12",
+        "entry_price": 4984.55,
+        "exit_price": 4942.85,
+        "net_pnl": -122.14306303718877,
+        "trade_return_pct": -1.2126914225041197,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-06-13",
+        "exit_date": "2024-06-14",
+        "entry_price": 4993.56,
+        "exit_price": 4933.97,
+        "net_pnl": -156.02375452807428,
+        "trade_return_pct": -1.5680903061632279,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-06-17",
+        "exit_date": "2024-06-18",
+        "entry_price": 4941.92,
+        "exit_price": 5057.0,
+        "net_pnl": 190.05432086833207,
+        "trade_return_pct": 1.9405381369919095,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-06-24",
+        "exit_date": "2024-06-26",
+        "entry_price": 5107.77,
+        "exit_price": 5246.0,
+        "net_pnl": 231.300752154948,
+        "trade_return_pct": 2.3167253868487725,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-07-03",
+        "exit_date": "2024-07-05",
+        "entry_price": 5214.96,
+        "exit_price": 5229.79,
+        "net_pnl": -9.804983420403005,
+        "trade_return_pct": -0.09598375677680737,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-07-09",
+        "exit_date": "2024-07-10",
+        "entry_price": 5211.04,
+        "exit_price": 5224.96,
+        "net_pnl": -11.549233801311857,
+        "trade_return_pct": -0.11316733951138858,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-07-11",
+        "exit_date": "2024-07-16",
+        "entry_price": 5183.38,
+        "exit_price": 5249.22,
+        "net_pnl": 90.32982942290982,
+        "trade_return_pct": 0.886116616882382,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-07-17",
+        "exit_date": "2024-07-24",
+        "entry_price": 5101.64,
+        "exit_price": 4980.58,
+        "net_pnl": -282.12123589186376,
+        "trade_return_pct": -2.7432416322286324,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-07-25",
+        "exit_date": "2024-08-02",
+        "entry_price": 4917.45,
+        "exit_price": 4814.03,
+        "net_pnl": -247.4946622443931,
+        "trade_return_pct": -2.474425212600595,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-08-05",
+        "exit_date": "2024-08-19",
+        "entry_price": 4634.59,
+        "exit_price": 4991.59,
+        "net_pnl": 711.5454995555629,
+        "trade_return_pct": 7.294451697669557,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2024-08-22",
+        "exit_date": "2024-08-29",
+        "entry_price": 4993.87,
+        "exit_price": 4931.73,
+        "net_pnl": -169.4351087603718,
+        "trade_return_pct": -1.6188854422436783,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-08-30",
+        "exit_date": "2024-09-03",
+        "entry_price": 4989.61,
+        "exit_price": 5077.12,
+        "net_pnl": 140.8502268329139,
+        "trade_return_pct": 1.367913149335287,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-09-04",
+        "exit_date": "2024-09-16",
+        "entry_price": 4941.58,
+        "exit_price": 4839.18,
+        "net_pnl": -255.05583782142276,
+        "trade_return_pct": -2.4436316194087704,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2024-09-18",
+        "exit_date": "2024-09-19",
+        "entry_price": 4885.44,
+        "exit_price": 4891.94,
+        "net_pnl": -25.123894098032906,
+        "trade_return_pct": -0.24673558929327877,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-09-20",
+        "exit_date": "2024-09-26",
+        "entry_price": 4906.1,
+        "exit_price": 4981.73,
+        "net_pnl": 117.4625518725934,
+        "trade_return_pct": 1.1564241634052896,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-09-27",
+        "exit_date": "2024-09-30",
+        "entry_price": 4982.81,
+        "exit_price": 4992.63,
+        "net_pnl": -18.797776157776752,
+        "trade_return_pct": -0.18294929107102176,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-10-01",
+        "exit_date": "2024-10-08",
+        "entry_price": 4911.0,
+        "exit_price": 4788.92,
+        "net_pnl": -292.88216734705384,
+        "trade_return_pct": -2.8556991563311263,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-10-09",
+        "exit_date": "2024-10-25",
+        "entry_price": 4805.78,
+        "exit_price": 4719.54,
+        "net_pnl": -215.8999284267229,
+        "trade_return_pct": -2.166978961606081,
+        "holding_days": 12
+      },
+      {
+        "entry_date": "2024-10-28",
+        "exit_date": "2024-10-30",
+        "entry_price": 4749.92,
+        "exit_price": 4803.36,
+        "net_pnl": 72.27849363322821,
+        "trade_return_pct": 0.7415250465621526,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-10-31",
+        "exit_date": "2024-11-12",
+        "entry_price": 4659.63,
+        "exit_price": 4822.46,
+        "net_pnl": 304.5976976053971,
+        "trade_return_pct": 3.1019502435204016,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-11-13",
+        "exit_date": "2024-11-26",
+        "entry_price": 4746.95,
+        "exit_price": 4626.06,
+        "net_pnl": -295.2514814793649,
+        "trade_return_pct": -2.9163081807633273,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2024-11-29",
+        "exit_date": "2024-12-02",
+        "entry_price": 4602.28,
+        "exit_price": 4631.18,
+        "net_pnl": 24.20745948439253,
+        "trade_return_pct": 0.24628857239352708,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-12-03",
+        "exit_date": "2024-12-04",
+        "entry_price": 4752.27,
+        "exit_price": 4737.81,
+        "net_pnl": -67.23770495771532,
+        "trade_return_pct": -0.6824009553713206,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-12-11",
+        "exit_date": "2024-12-17",
+        "entry_price": 4864.53,
+        "exit_price": 4774.53,
+        "net_pnl": -217.48016656926666,
+        "trade_return_pct": -2.2223895682870864,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-12-18",
+        "exit_date": "2024-12-30",
+        "entry_price": 4667.19,
+        "exit_price": 4620.27,
+        "net_pnl": -132.11863583733793,
+        "trade_return_pct": -1.3807822460895736,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-01-02",
+        "exit_date": "2025-01-08",
+        "entry_price": 4648.21,
+        "exit_price": 4739.35,
+        "net_pnl": 148.5305672426657,
+        "trade_return_pct": 1.5740386775961124,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-01-09",
+        "exit_date": "2025-01-17",
+        "entry_price": 4702.23,
+        "exit_price": 4817.26,
+        "net_pnl": 197.22920879925732,
+        "trade_return_pct": 2.0577284960401343,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2025-01-23",
+        "exit_date": "2025-01-24",
+        "entry_price": 4965.66,
+        "exit_price": 4988.5,
+        "net_pnl": 7.721456338183998,
+        "trade_return_pct": 0.07893509961476308,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-01-28",
+        "exit_date": "2025-02-07",
+        "entry_price": 5008.53,
+        "exit_price": 5196.17,
+        "net_pnl": 328.2425765409789,
+        "trade_return_pct": 3.352919902676388,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2025-02-11",
+        "exit_date": "2025-02-12",
+        "entry_price": 5276.99,
+        "exit_price": 5349.73,
+        "net_pnl": 100.56577629509593,
+        "trade_return_pct": 0.9939298312518163,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-02-13",
+        "exit_date": "2025-02-14",
+        "entry_price": 5450.07,
+        "exit_price": 5463.02,
+        "net_pnl": -14.56849603263072,
+        "trade_return_pct": -0.14256895407194214,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-02-18",
+        "exit_date": "2025-02-19",
+        "entry_price": 5501.9,
+        "exit_price": 5646.58,
+        "net_pnl": 228.60862261993498,
+        "trade_return_pct": 2.240383994523909,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-02-21",
+        "exit_date": "2025-03-31",
+        "entry_price": 5504.18,
+        "exit_price": 5702.46,
+        "net_pnl": 334.82503519218153,
+        "trade_return_pct": 3.2094107693280582,
+        "holding_days": 26
+      },
+      {
+        "entry_date": "2025-04-01",
+        "exit_date": "2025-07-01",
+        "entry_price": 5695.13,
+        "exit_price": 6103.58,
+        "net_pnl": 728.4633587250628,
+        "trade_return_pct": 6.765436087981702,
+        "holding_days": 61
+      },
+      {
+        "entry_date": "2025-07-02",
+        "exit_date": "2025-07-22",
+        "entry_price": 6077.19,
+        "exit_price": 6310.37,
+        "net_pnl": 395.81940966031834,
+        "trade_return_pct": 3.44313849772524,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2025-07-23",
+        "exit_date": "2025-07-31",
+        "entry_price": 6340.62,
+        "exit_price": 6410.92,
+        "net_pnl": 86.24341468249804,
+        "trade_return_pct": 0.7252398513738045,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2025-08-04",
+        "exit_date": "2025-08-08",
+        "entry_price": 6196.96,
+        "exit_price": 6480.21,
+        "net_pnl": 499.9806010356406,
+        "trade_return_pct": 4.174174117458551,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-08-13",
+        "exit_date": "2025-08-14",
+        "entry_price": 6603.95,
+        "exit_price": 6514.89,
+        "net_pnl": -214.96375652986717,
+        "trade_return_pct": -1.722751288183244,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-08-19",
+        "exit_date": "2025-08-20",
+        "entry_price": 6508.62,
+        "exit_price": 6527.33,
+        "net_pnl": -11.392879136104966,
+        "trade_return_pct": -0.09290473325382909,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-08-21",
+        "exit_date": "2025-08-26",
+        "entry_price": 6559.31,
+        "exit_price": 6352.47,
+        "net_pnl": -431.3412238102155,
+        "trade_return_pct": -3.520699709947017,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-08-27",
+        "exit_date": "2025-08-28",
+        "entry_price": 6395.88,
+        "exit_price": 6291.22,
+        "net_pnl": -237.5204066639144,
+        "trade_return_pct": -2.0094388814500985,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-08-29",
+        "exit_date": "2025-09-08",
+        "entry_price": 6216.94,
+        "exit_price": 6187.13,
+        "net_pnl": -99.2588967442407,
+        "trade_return_pct": -0.8569570823506845,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2025-09-09",
+        "exit_date": "2025-09-10",
+        "entry_price": 6284.39,
+        "exit_price": 6182.52,
+        "net_pnl": -228.99525668219758,
+        "trade_return_pct": -1.9941318545884767,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-09-11",
+        "exit_date": "2025-09-15",
+        "entry_price": 6174.97,
+        "exit_price": 6255.2,
+        "net_pnl": 102.98622958857777,
+        "trade_return_pct": 0.9150703063803167,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-09-17",
+        "exit_date": "2025-10-06",
+        "entry_price": 6213.58,
+        "exit_price": 6316.45,
+        "net_pnl": 144.24056940845367,
+        "trade_return_pct": 1.2700087274044813,
+        "holding_days": 13
+      },
+      {
+        "entry_date": "2025-10-07",
+        "exit_date": "2025-10-23",
+        "entry_price": 6286.69,
+        "exit_price": 6537.41,
+        "net_pnl": 413.3364683031905,
+        "trade_return_pct": 3.5937027687078293,
+        "holding_days": 12
+      },
+      {
+        "entry_date": "2025-10-24",
+        "exit_date": "2025-10-29",
+        "entry_price": 6619.06,
+        "exit_price": 6745.36,
+        "net_pnl": 181.3001309079209,
+        "trade_return_pct": 1.5216094300675609,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-10-31",
+        "exit_date": "2025-11-27",
+        "entry_price": 6702.53,
+        "exit_price": 6643.04,
+        "net_pnl": -152.83563801836317,
+        "trade_return_pct": -1.263488267976487,
+        "holding_days": 18
+      },
+      {
+        "entry_date": "2025-11-28",
+        "exit_date": "2025-12-15",
+        "entry_price": 6597.7,
+        "exit_price": 6788.37,
+        "net_pnl": 298.55212065124215,
+        "trade_return_pct": 2.4997061564657086,
+        "holding_days": 11
+      },
+      {
+        "entry_date": "2025-12-16",
+        "exit_date": "2025-12-23",
+        "entry_price": 6889.08,
+        "exit_price": 7022.44,
+        "net_pnl": 189.65317380703527,
+        "trade_return_pct": 1.5491957397164136,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-12-30",
+        "exit_date": "2026-01-05",
+        "entry_price": 7004.71,
+        "exit_price": 7233.39,
+        "net_pnl": 357.1624347301931,
+        "trade_return_pct": 2.8729989398037947,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-01-08",
+        "exit_date": "2026-01-13",
+        "entry_price": 7261.26,
+        "exit_price": 7303.04,
+        "net_pnl": 24.80022169977201,
+        "trade_return_pct": 0.1939205586314774,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-01-15",
+        "exit_date": "2026-01-26",
+        "entry_price": 7235.75,
+        "exit_price": 7323.83,
+        "net_pnl": 106.78809890947377,
+        "trade_return_pct": 0.833392858719928,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2026-01-28",
+        "exit_date": "2026-02-04",
+        "entry_price": 7485.29,
+        "exit_price": 7631.39,
+        "net_pnl": 202.2238147147691,
+        "trade_return_pct": 1.5651459348525076,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-02-05",
+        "exit_date": "2026-02-24",
+        "entry_price": 7557.48,
+        "exit_price": 7607.64,
+        "net_pnl": 36.99498143936398,
+        "trade_return_pct": 0.2819166044383481,
+        "holding_days": 13
+      },
+      {
+        "entry_date": "2026-02-25",
+        "exit_date": "2026-02-26",
+        "entry_price": 7626.78,
+        "exit_price": 7681.07,
+        "net_pnl": 43.407757907789346,
+        "trade_return_pct": 0.3298546195944052,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-02-27",
+        "exit_date": "2026-04-10",
+        "entry_price": 7648.74,
+        "exit_price": 7876.7,
+        "net_pnl": 341.93008943584573,
+        "trade_return_pct": 2.5897769034682883,
+        "holding_days": 28
+      },
+      {
+        "entry_date": "2026-04-13",
+        "exit_date": "2026-04-16",
+        "entry_price": 7938.49,
+        "exit_price": 8118.93,
+        "net_pnl": 255.333575610126,
+        "trade_return_pct": 1.885076047338119,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-04-17",
+        "exit_date": "2026-04-20",
+        "entry_price": 8046.38,
+        "exit_price": 8102.15,
+        "net_pnl": 42.94643988137068,
+        "trade_return_pct": 0.31119853385599416,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-04-21",
+        "exit_date": "2026-05-04",
+        "entry_price": 8108.96,
+        "exit_price": 7798.05,
+        "net_pnl": -581.2642998477131,
+        "trade_return_pct": -4.1988910396621115,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2026-05-05",
+        "exit_date": "2026-05-07",
+        "entry_price": 7726.94,
+        "exit_price": 8056.78,
+        "net_pnl": 513.6686586216656,
+        "trade_return_pct": 3.8732317791815074,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-05-11",
+        "exit_date": "2026-05-15",
+        "entry_price": 7835.94,
+        "exit_price": 8001.63,
+        "net_pnl": 237.9320832336398,
+        "trade_return_pct": 1.7271886743696507,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-05-18",
+        "exit_date": "2026-07-02",
+        "entry_price": 7869.87,
+        "exit_price": 8175.67,
+        "net_pnl": 489.3119244621703,
+        "trade_return_pct": 3.491688813109328,
+        "holding_days": 32
+      },
+      {
+        "entry_date": "2026-07-06",
+        "exit_date": "2026-07-08",
+        "entry_price": 8345.14,
+        "exit_price": 8306.14,
+        "net_pnl": -122.52723715284992,
+        "trade_return_pct": -0.8448447287492722,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-07-09",
+        "exit_date": "2026-07-13",
+        "entry_price": 8380.8,
+        "exit_price": 8497.57,
+        "net_pnl": 145.06085161516603,
+        "trade_return_pct": 1.0087398590444607,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-07-15",
+        "exit_date": "2026-07-23",
+        "entry_price": 8638.46,
+        "exit_price": 8754.5,
+        "net_pnl": 139.28768553783993,
+        "trade_return_pct": 0.9589207755029916,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2026-07-24",
+        "exit_date": "2026-07-31",
+        "entry_price": 8677.03,
+        "exit_price": 8875.35,
+        "net_pnl": 278.2822144924721,
+        "trade_return_pct": 1.897626590041046,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-08-03",
+        "exit_date": "2026-08-04",
+        "entry_price": 8940.03,
+        "exit_price": 8992.47,
+        "net_pnl": 30.643840341876057,
+        "trade_return_pct": 0.20507108486920167,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-08-07",
+        "exit_date": "2026-08-14",
+        "entry_price": 9229.87,
+        "exit_price": 9190.67,
+        "net_pnl": -120.14527784729762,
+        "trade_return_pct": -0.8023765795305837,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-08-17",
+        "exit_date": "2026-08-21",
+        "entry_price": 9244.08,
+        "exit_price": 9151.63,
+        "net_pnl": -204.32306232768497,
+        "trade_return_pct": -1.3755857211900424,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-08-24",
+        "exit_date": "2026-08-25",
+        "entry_price": 9121.37,
+        "exit_price": 9160.69,
+        "net_pnl": 7.348225479114262,
+        "trade_return_pct": 0.050161245007807054,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-08-26",
+        "exit_date": "2026-08-28",
+        "entry_price": 9200.06,
+        "exit_price": 9133.41,
+        "net_pnl": -161.36626927766883,
+        "trade_return_pct": -1.100983470046013,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-08-31",
+        "exit_date": "2026-09-04",
+        "entry_price": 9142.93,
+        "exit_price": 9257.08,
+        "net_pnl": 125.3096162894035,
+        "trade_return_pct": 0.8644909823196434,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-09-07",
+        "exit_date": "2026-09-08",
+        "entry_price": 9350.9,
+        "exit_price": 9384.1,
+        "net_pnl": -3.7399162593846995,
+        "trade_return_pct": -0.02557994722387491,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-09-09",
+        "exit_date": "2026-09-23",
+        "entry_price": 9529.58,
+        "exit_price": 9696.96,
+        "net_pnl": 200.3204575833879,
+        "trade_return_pct": 1.3704846517954117,
+        "holding_days": 10
+      },
+      {
+        "entry_date": "2026-09-24",
+        "exit_date": "2026-10-07",
+        "entry_price": 9561.58,
+        "exit_price": 9715.38,
+        "net_pnl": 181.23373305712448,
+        "trade_return_pct": 1.2231406108693221,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2026-10-09",
+        "exit_date": "2026-10-13",
+        "entry_price": 9561.19,
+        "exit_price": 9710.23,
+        "net_pnl": 176.0217493453947,
+        "trade_return_pct": 1.1736101981894898,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-10-15",
+        "exit_date": "2026-11-13",
+        "entry_price": 9656.52,
+        "exit_price": 9870.02,
+        "net_pnl": 276.6700932474978,
+        "trade_return_pct": 1.8232764018945913,
+        "holding_days": 20
+      }
+    ]
+  },
+  "CatBoost": {
+    "markers": {
+      "buys": [
+        {
+          "date": "2024-01-02",
+          "price": 4680.77,
+          "close": 4599.5
+        },
+        {
+          "date": "2024-01-15",
+          "price": 4491.04,
+          "close": 4424.98
+        },
+        {
+          "date": "2024-01-18",
+          "price": 4333.66,
+          "close": 4375.57
+        },
+        {
+          "date": "2024-01-23",
+          "price": 4414.28,
+          "close": 4385.57
+        },
+        {
+          "date": "2024-01-25",
+          "price": 4438.1,
+          "close": 4423.04
+        },
+        {
+          "date": "2024-01-29",
+          "price": 4447.73,
+          "close": 4437.05
+        },
+        {
+          "date": "2024-02-05",
+          "price": 4713.94,
+          "close": 4670.71
+        },
+        {
+          "date": "2024-02-09",
+          "price": 4646.97,
+          "close": 4629.97
+        },
+        {
+          "date": "2024-02-21",
+          "price": 4865.46,
+          "close": 4834.53
+        },
+        {
+          "date": "2024-02-27",
+          "price": 4943.82,
+          "close": 4927.57
+        },
+        {
+          "date": "2024-03-15",
+          "price": 4834.68,
+          "close": 4713.31
+        },
+        {
+          "date": "2024-03-22",
+          "price": 4822.33,
+          "close": 4766.89
+        },
+        {
+          "date": "2024-03-27",
+          "price": 4787.24,
+          "close": 4801.21
+        },
+        {
+          "date": "2024-04-08",
+          "price": 4950.75,
+          "close": 5026.39
+        },
+        {
+          "date": "2024-04-12",
+          "price": 4995.91,
+          "close": 4904.16
+        },
+        {
+          "date": "2024-04-25",
+          "price": 5024.91,
+          "close": 4964.41
+        },
+        {
+          "date": "2024-05-02",
+          "price": 5047.14,
+          "close": 5012.27
+        },
+        {
+          "date": "2024-05-13",
+          "price": 5136.36,
+          "close": 5173.9
+        },
+        {
+          "date": "2024-05-22",
+          "price": 5234.77,
+          "close": 5214.15
+        },
+        {
+          "date": "2024-05-29",
+          "price": 5120.42,
+          "close": 5040.04
+        },
+        {
+          "date": "2024-06-14",
+          "price": 4933.97,
+          "close": 4937.24
+        },
+        {
+          "date": "2024-06-21",
+          "price": 5113.27,
+          "close": 5094.2
+        },
+        {
+          "date": "2024-06-28",
+          "price": 5236.0,
+          "close": 5248.56
+        },
+        {
+          "date": "2024-07-04",
+          "price": 5239.84,
+          "close": 5223.64
+        },
+        {
+          "date": "2024-07-12",
+          "price": 5216.16,
+          "close": 5258.63
+        },
+        {
+          "date": "2024-07-31",
+          "price": 4936.82,
+          "close": 4962.12
+        },
+        {
+          "date": "2024-08-19",
+          "price": 4991.59,
+          "close": 5011.1
+        },
+        {
+          "date": "2024-08-21",
+          "price": 4940.43,
+          "close": 4967.44
+        },
+        {
+          "date": "2024-08-23",
+          "price": 4999.33,
+          "close": 4966.8
+        },
+        {
+          "date": "2024-09-27",
+          "price": 4982.81,
+          "close": 5011.02
+        },
+        {
+          "date": "2024-10-18",
+          "price": 4833.42,
+          "close": 4850.41
+        },
+        {
+          "date": "2024-11-07",
+          "price": 4747.67,
+          "close": 4865.35
+        },
+        {
+          "date": "2024-11-13",
+          "price": 4746.95,
+          "close": 4701.65
+        },
+        {
+          "date": "2024-12-05",
+          "price": 4793.01,
+          "close": 4866.09
+        },
+        {
+          "date": "2024-12-11",
+          "price": 4864.53,
+          "close": 4835.19
+        },
+        {
+          "date": "2025-01-20",
+          "price": 4872.38,
+          "close": 4895.62
+        },
+        {
+          "date": "2025-01-22",
+          "price": 4919.13,
+          "close": 4975.54
+        },
+        {
+          "date": "2025-02-03",
+          "price": 4987.22,
+          "close": 5033.69
+        },
+        {
+          "date": "2025-02-21",
+          "price": 5504.18,
+          "close": 5513.39
+        },
+        {
+          "date": "2025-03-20",
+          "price": 5859.09,
+          "close": 5798.49
+        },
+        {
+          "date": "2025-03-28",
+          "price": 5817.19,
+          "close": 5786.86
+        },
+        {
+          "date": "2025-04-11",
+          "price": 5391.98,
+          "close": 5326.77
+        },
+        {
+          "date": "2025-04-15",
+          "price": 5500.64,
+          "close": 5514.73
+        },
+        {
+          "date": "2025-04-22",
+          "price": 5593.31,
+          "close": 5694.16
+        },
+        {
+          "date": "2025-05-02",
+          "price": 5852.76,
+          "close": 5927.51
+        },
+        {
+          "date": "2025-05-14",
+          "price": 6109.67,
+          "close": 6052.63
+        },
+        {
+          "date": "2025-07-02",
+          "price": 6077.19,
+          "close": 6096.47
+        },
+        {
+          "date": "2025-07-08",
+          "price": 6173.65,
+          "close": 6203.19
+        },
+        {
+          "date": "2025-07-10",
+          "price": 6243.02,
+          "close": 6124.66
+        },
+        {
+          "date": "2025-07-17",
+          "price": 6188.29,
+          "close": 6243.2
+        },
+        {
+          "date": "2025-07-21",
+          "price": 6389.59,
+          "close": 6338.14
+        },
+        {
+          "date": "2025-07-28",
+          "price": 6410.52,
+          "close": 6245.03
+        },
+        {
+          "date": "2025-08-01",
+          "price": 6306.21,
+          "close": 6198.27
+        },
+        {
+          "date": "2025-08-13",
+          "price": 6603.95,
+          "close": 6564.39
+        },
+        {
+          "date": "2025-08-18",
+          "price": 6468.95,
+          "close": 6487.86
+        },
+        {
+          "date": "2025-08-25",
+          "price": 6352.0,
+          "close": 6373.04
+        },
+        {
+          "date": "2025-09-09",
+          "price": 6284.39,
+          "close": 6221.19
+        },
+        {
+          "date": "2025-09-16",
+          "price": 6309.29,
+          "close": 6184.18
+        },
+        {
+          "date": "2025-09-19",
+          "price": 6182.17,
+          "close": 6147.22
+        },
+        {
+          "date": "2025-09-26",
+          "price": 6166.01,
+          "close": 6254.16
+        },
+        {
+          "date": "2025-10-07",
+          "price": 6286.69,
+          "close": 6334.57
+        },
+        {
+          "date": "2025-10-13",
+          "price": 6294.29,
+          "close": 6355.86
+        },
+        {
+          "date": "2025-10-15",
+          "price": 6335.88,
+          "close": 6413.14
+        },
+        {
+          "date": "2025-10-20",
+          "price": 6391.6,
+          "close": 6447.47
+        },
+        {
+          "date": "2025-10-27",
+          "price": 6643.26,
+          "close": 6589.62
+        },
+        {
+          "date": "2025-11-03",
+          "price": 6636.44,
+          "close": 6644.22
+        },
+        {
+          "date": "2025-11-14",
+          "price": 6603.1,
+          "close": 6610.54
+        },
+        {
+          "date": "2025-11-24",
+          "price": 6503.92,
+          "close": 6464.06
+        },
+        {
+          "date": "2025-11-28",
+          "price": 6597.7,
+          "close": 6636.16
+        },
+        {
+          "date": "2025-12-09",
+          "price": 6531.62,
+          "close": 6654.94
+        },
+        {
+          "date": "2025-12-17",
+          "price": 6879.58,
+          "close": 6865.65
+        },
+        {
+          "date": "2025-12-22",
+          "price": 6969.31,
+          "close": 7015.38
+        },
+        {
+          "date": "2026-01-05",
+          "price": 7233.39,
+          "close": 7203.31
+        },
+        {
+          "date": "2026-01-09",
+          "price": 7165.32,
+          "close": 7241.68
+        },
+        {
+          "date": "2026-01-15",
+          "price": 7235.75,
+          "close": 7309.14
+        },
+        {
+          "date": "2026-02-02",
+          "price": 7345.38,
+          "close": 7436.56
+        },
+        {
+          "date": "2026-02-23",
+          "price": 7526.48,
+          "close": 7605.29
+        },
+        {
+          "date": "2026-03-13",
+          "price": 7215.31,
+          "close": 7238.72
+        },
+        {
+          "date": "2026-03-23",
+          "price": 7077.49,
+          "close": 7225.99
+        },
+        {
+          "date": "2026-04-08",
+          "price": 7738.4,
+          "close": 7813.68
+        },
+        {
+          "date": "2026-04-17",
+          "price": 8046.38,
+          "close": 8182.15
+        },
+        {
+          "date": "2026-04-21",
+          "price": 8108.96,
+          "close": 8048.17
+        },
+        {
+          "date": "2026-05-07",
+          "price": 8056.78,
+          "close": 7952.39
+        },
+        {
+          "date": "2026-05-12",
+          "price": 7946.45,
+          "close": 7834.64
+        },
+        {
+          "date": "2026-05-28",
+          "price": 8159.39,
+          "close": 8172.39
+        },
+        {
+          "date": "2026-06-19",
+          "price": 8314.04,
+          "close": 8340.95
+        },
+        {
+          "date": "2026-07-06",
+          "price": 8345.14,
+          "close": 8369.84
+        },
+        {
+          "date": "2026-07-16",
+          "price": 8626.52,
+          "close": 8609.69
+        },
+        {
+          "date": "2026-07-24",
+          "price": 8677.03,
+          "close": 8683.19
+        },
+        {
+          "date": "2026-07-29",
+          "price": 8739.45,
+          "close": 8730.49
+        },
+        {
+          "date": "2026-07-31",
+          "price": 8875.35,
+          "close": 8896.94
+        },
+        {
+          "date": "2026-08-11",
+          "price": 9211.18,
+          "close": 9264.69
+        },
+        {
+          "date": "2026-08-14",
+          "price": 9190.67,
+          "close": 9226.55
+        },
+        {
+          "date": "2026-09-07",
+          "price": 9350.9,
+          "close": 9422.34
+        },
+        {
+          "date": "2026-09-11",
+          "price": 9447.39,
+          "close": 9480.57
+        },
+        {
+          "date": "2026-09-18",
+          "price": 9578.85,
+          "close": 9489.34
+        },
+        {
+          "date": "2026-09-22",
+          "price": 9723.39,
+          "close": 9709.83
+        },
+        {
+          "date": "2026-09-25",
+          "price": 9665.85,
+          "close": 9622.26
+        },
+        {
+          "date": "2026-10-01",
+          "price": 9596.87,
+          "close": 9442.57
+        },
+        {
+          "date": "2026-10-16",
+          "price": 9722.41,
+          "close": 9787.61
+        },
+        {
+          "date": "2026-10-20",
+          "price": 9731.02,
+          "close": 9678.29
+        },
+        {
+          "date": "2026-10-30",
+          "price": 9839.16,
+          "close": 9634.72
+        },
+        {
+          "date": "2026-11-18",
+          "price": 9814.48,
+          "close": 9739.33
+        },
+        {
+          "date": "2026-11-27",
+          "price": 9382.45,
+          "close": 9442.35
+        }
+      ],
+      "sells": [
+        {
+          "date": "2024-01-09",
+          "price": 4573.84,
+          "close": 4569.13
+        },
+        {
+          "date": "2024-01-17",
+          "price": 4395.11,
+          "close": 4328.54
+        },
+        {
+          "date": "2024-01-22",
+          "price": 4417.44,
+          "close": 4403.06
+        },
+        {
+          "date": "2024-01-24",
+          "price": 4404.53,
+          "close": 4437.43
+        },
+        {
+          "date": "2024-01-26",
+          "price": 4412.39,
+          "close": 4457.71
+        },
+        {
+          "date": "2024-02-01",
+          "price": 4553.07,
+          "close": 4623.3
+        },
+        {
+          "date": "2024-02-08",
+          "price": 4708.97,
+          "close": 4649.01
+        },
+        {
+          "date": "2024-02-20",
+          "price": 4785.72,
+          "close": 4858.09
+        },
+        {
+          "date": "2024-02-26",
+          "price": 4966.9,
+          "close": 4940.02
+        },
+        {
+          "date": "2024-03-14",
+          "price": 4832.78,
+          "close": 4836.33
+        },
+        {
+          "date": "2024-03-21",
+          "price": 4749.58,
+          "close": 4831.16
+        },
+        {
+          "date": "2024-03-25",
+          "price": 4767.06,
+          "close": 4697.83
+        },
+        {
+          "date": "2024-04-03",
+          "price": 4891.56,
+          "close": 4879.35
+        },
+        {
+          "date": "2024-04-10",
+          "price": 4990.67,
+          "close": 5012.62
+        },
+        {
+          "date": "2024-04-24",
+          "price": 5087.37,
+          "close": 5009.54
+        },
+        {
+          "date": "2024-04-30",
+          "price": 5097.13,
+          "close": 5023.98
+        },
+        {
+          "date": "2024-05-09",
+          "price": 5207.52,
+          "close": 5211.58
+        },
+        {
+          "date": "2024-05-16",
+          "price": 5242.7,
+          "close": 5234.83
+        },
+        {
+          "date": "2024-05-28",
+          "price": 5189.49,
+          "close": 5125.92
+        },
+        {
+          "date": "2024-06-13",
+          "price": 4993.56,
+          "close": 4912.5
+        },
+        {
+          "date": "2024-06-20",
+          "price": 5114.55,
+          "close": 5110.37
+        },
+        {
+          "date": "2024-06-26",
+          "price": 5246.0,
+          "close": 5204.61
+        },
+        {
+          "date": "2024-07-01",
+          "price": 5274.7,
+          "close": 5231.79
+        },
+        {
+          "date": "2024-07-11",
+          "price": 5183.38,
+          "close": 5220.73
+        },
+        {
+          "date": "2024-07-30",
+          "price": 4969.67,
+          "close": 4886.87
+        },
+        {
+          "date": "2024-08-16",
+          "price": 4923.85,
+          "close": 4999.06
+        },
+        {
+          "date": "2024-08-20",
+          "price": 5025.81,
+          "close": 4929.93
+        },
+        {
+          "date": "2024-08-22",
+          "price": 4993.87,
+          "close": 4964.3
+        },
+        {
+          "date": "2024-09-26",
+          "price": 4981.73,
+          "close": 4976.36
+        },
+        {
+          "date": "2024-10-17",
+          "price": 4937.39,
+          "close": 4809.65
+        },
+        {
+          "date": "2024-11-06",
+          "price": 4731.14,
+          "close": 4719.64
+        },
+        {
+          "date": "2024-11-12",
+          "price": 4822.46,
+          "close": 4750.17
+        },
+        {
+          "date": "2024-12-04",
+          "price": 4737.81,
+          "close": 4776.3
+        },
+        {
+          "date": "2024-12-06",
+          "price": 4874.71,
+          "close": 4864.45
+        },
+        {
+          "date": "2025-01-16",
+          "price": 4839.69,
+          "close": 4798.29
+        },
+        {
+          "date": "2025-01-21",
+          "price": 4884.54,
+          "close": 4912.62
+        },
+        {
+          "date": "2025-01-23",
+          "price": 4965.66,
+          "close": 4976.56
+        },
+        {
+          "date": "2025-02-10",
+          "price": 5244.87,
+          "close": 5280.43
+        },
+        {
+          "date": "2025-03-19",
+          "price": 5859.96,
+          "close": 5853.46
+        },
+        {
+          "date": "2025-03-26",
+          "price": 5891.07,
+          "close": 5832.06
+        },
+        {
+          "date": "2025-04-09",
+          "price": 5123.13,
+          "close": 5125.66
+        },
+        {
+          "date": "2025-04-14",
+          "price": 5430.84,
+          "close": 5493.07
+        },
+        {
+          "date": "2025-04-17",
+          "price": 5538.57,
+          "close": 5567.45
+        },
+        {
+          "date": "2025-04-25",
+          "price": 5905.74,
+          "close": 5890.88
+        },
+        {
+          "date": "2025-05-13",
+          "price": 6068.94,
+          "close": 6090.69
+        },
+        {
+          "date": "2025-06-30",
+          "price": 6080.15,
+          "close": 6108.37
+        },
+        {
+          "date": "2025-07-04",
+          "price": 6175.76,
+          "close": 6150.47
+        },
+        {
+          "date": "2025-07-09",
+          "price": 6219.41,
+          "close": 6225.82
+        },
+        {
+          "date": "2025-07-16",
+          "price": 6173.85,
+          "close": 6163.28
+        },
+        {
+          "date": "2025-07-18",
+          "price": 6303.82,
+          "close": 6368.89
+        },
+        {
+          "date": "2025-07-25",
+          "price": 6348.21,
+          "close": 6366.08
+        },
+        {
+          "date": "2025-07-31",
+          "price": 6410.92,
+          "close": 6339.18
+        },
+        {
+          "date": "2025-08-12",
+          "price": 6535.69,
+          "close": 6544.17
+        },
+        {
+          "date": "2025-08-14",
+          "price": 6514.89,
+          "close": 6460.75
+        },
+        {
+          "date": "2025-08-22",
+          "price": 6555.74,
+          "close": 6318.0
+        },
+        {
+          "date": "2025-09-04",
+          "price": 6110.24,
+          "close": 6203.22
+        },
+        {
+          "date": "2025-09-15",
+          "price": 6255.2,
+          "close": 6286.43
+        },
+        {
+          "date": "2025-09-18",
+          "price": 6184.71,
+          "close": 6162.08
+        },
+        {
+          "date": "2025-09-25",
+          "price": 6241.25,
+          "close": 6178.05
+        },
+        {
+          "date": "2025-10-01",
+          "price": 6204.23,
+          "close": 6294.27
+        },
+        {
+          "date": "2025-10-09",
+          "price": 6376.46,
+          "close": 6353.95
+        },
+        {
+          "date": "2025-10-14",
+          "price": 6301.18,
+          "close": 6287.08
+        },
+        {
+          "date": "2025-10-16",
+          "price": 6433.85,
+          "close": 6382.38
+        },
+        {
+          "date": "2025-10-23",
+          "price": 6537.41,
+          "close": 6597.93
+        },
+        {
+          "date": "2025-10-30",
+          "price": 6714.33,
+          "close": 6696.58
+        },
+        {
+          "date": "2025-11-13",
+          "price": 6697.56,
+          "close": 6667.55
+        },
+        {
+          "date": "2025-11-21",
+          "price": 6433.39,
+          "close": 6457.36
+        },
+        {
+          "date": "2025-11-27",
+          "price": 6643.04,
+          "close": 6615.85
+        },
+        {
+          "date": "2025-12-08",
+          "price": 6548.42,
+          "close": 6530.14
+        },
+        {
+          "date": "2025-12-11",
+          "price": 6664.25,
+          "close": 6768.87
+        },
+        {
+          "date": "2025-12-19",
+          "price": 6881.96,
+          "close": 6955.63
+        },
+        {
+          "date": "2025-12-30",
+          "price": 7004.71,
+          "close": 7038.61
+        },
+        {
+          "date": "2026-01-07",
+          "price": 7251.28,
+          "close": 7321.76
+        },
+        {
+          "date": "2026-01-14",
+          "price": 7261.71,
+          "close": 7226.35
+        },
+        {
+          "date": "2026-01-30",
+          "price": 7455.9,
+          "close": 7427.84
+        },
+        {
+          "date": "2026-02-20",
+          "price": 7475.44,
+          "close": 7480.3
+        },
+        {
+          "date": "2026-03-12",
+          "price": 7356.2,
+          "close": 7275.71
+        },
+        {
+          "date": "2026-03-20",
+          "price": 7290.39,
+          "close": 7181.7
+        },
+        {
+          "date": "2026-04-07",
+          "price": 7589.51,
+          "close": 7554.66
+        },
+        {
+          "date": "2026-04-15",
+          "price": 8028.86,
+          "close": 8105.53
+        },
+        {
+          "date": "2026-04-20",
+          "price": 8102.15,
+          "close": 8107.56
+        },
+        {
+          "date": "2026-05-06",
+          "price": 7882.25,
+          "close": 8033.36
+        },
+        {
+          "date": "2026-05-11",
+          "price": 7835.94,
+          "close": 7937.69
+        },
+        {
+          "date": "2026-05-27",
+          "price": 8251.92,
+          "close": 8174.99
+        },
+        {
+          "date": "2026-06-18",
+          "price": 8434.32,
+          "close": 8323.23
+        },
+        {
+          "date": "2026-07-03",
+          "price": 8350.96,
+          "close": 8335.05
+        },
+        {
+          "date": "2026-07-15",
+          "price": 8638.46,
+          "close": 8626.96
+        },
+        {
+          "date": "2026-07-23",
+          "price": 8754.5,
+          "close": 8689.71
+        },
+        {
+          "date": "2026-07-28",
+          "price": 8704.82,
+          "close": 8680.98
+        },
+        {
+          "date": "2026-07-30",
+          "price": 8731.55,
+          "close": 8867.48
+        },
+        {
+          "date": "2026-08-06",
+          "price": 9122.02,
+          "close": 9204.05
+        },
+        {
+          "date": "2026-08-13",
+          "price": 9281.98,
+          "close": 9168.19
+        },
+        {
+          "date": "2026-09-03",
+          "price": 9197.17,
+          "close": 9243.01
+        },
+        {
+          "date": "2026-09-09",
+          "price": 9529.58,
+          "close": 9474.19
+        },
+        {
+          "date": "2026-09-17",
+          "price": 9427.4,
+          "close": 9537.12
+        },
+        {
+          "date": "2026-09-21",
+          "price": 9523.88,
+          "close": 9701.33
+        },
+        {
+          "date": "2026-09-23",
+          "price": 9696.96,
+          "close": 9636.93
+        },
+        {
+          "date": "2026-09-29",
+          "price": 9629.48,
+          "close": 9569.63
+        },
+        {
+          "date": "2026-10-14",
+          "price": 9758.17,
+          "close": 9697.16
+        },
+        {
+          "date": "2026-10-19",
+          "price": 9772.04,
+          "close": 9710.81
+        },
+        {
+          "date": "2026-10-29",
+          "price": 9780.11,
+          "close": 9871.93
+        },
+        {
+          "date": "2026-11-16",
+          "price": 9916.31,
+          "close": 9913.93
+        },
+        {
+          "date": "2026-11-26",
+          "price": 9265.74,
+          "close": 9318.97
+        }
+      ]
+    },
+    "round_trips": [
+      {
+        "entry_date": "2024-01-02",
+        "exit_date": "2024-01-09",
+        "entry_price": 4680.77,
+        "exit_price": 4573.84,
+        "net_pnl": -265.50681084554344,
+        "trade_return_pct": -2.6550681084554384,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-01-15",
+        "exit_date": "2024-01-17",
+        "entry_price": 4491.04,
+        "exit_price": 4395.11,
+        "net_pnl": -244.06405988600636,
+        "trade_return_pct": -2.5072086973970786,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-01-18",
+        "exit_date": "2024-01-22",
+        "entry_price": 4333.66,
+        "exit_price": 4417.44,
+        "net_pnl": 146.78155199806497,
+        "trade_return_pct": 1.546627133491696,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-01-23",
+        "exit_date": "2024-01-24",
+        "entry_price": 4414.28,
+        "exit_price": 4404.53,
+        "net_pnl": -57.757317786235944,
+        "trade_return_pct": -0.5993157117391679,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-01-25",
+        "exit_date": "2024-01-26",
+        "entry_price": 4438.1,
+        "exit_price": 4412.39,
+        "net_pnl": -91.61637361941757,
+        "trade_return_pct": -0.9563841499420689,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-01-29",
+        "exit_date": "2024-02-01",
+        "entry_price": 4447.73,
+        "exit_price": 4553.07,
+        "net_pnl": 187.87216526372868,
+        "trade_return_pct": 1.9801369423241288,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-02-05",
+        "exit_date": "2024-02-08",
+        "entry_price": 4713.94,
+        "exit_price": 4708.97,
+        "net_pnl": -46.86056842688777,
+        "trade_return_pct": -0.4843114615745603,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-02-09",
+        "exit_date": "2024-02-20",
+        "entry_price": 4646.97,
+        "exit_price": 4785.72,
+        "net_pnl": 249.88909261509434,
+        "trade_return_pct": 2.5952126089127336,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2024-02-21",
+        "exit_date": "2024-02-26",
+        "entry_price": 4865.46,
+        "exit_price": 4966.9,
+        "net_pnl": 167.71266677292988,
+        "trade_return_pct": 1.6977135360537021,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-02-27",
+        "exit_date": "2024-03-14",
+        "entry_price": 4943.82,
+        "exit_price": 4832.78,
+        "net_pnl": -262.895219499771,
+        "trade_return_pct": -2.6167970819882647,
+        "holding_days": 12
+      },
+      {
+        "entry_date": "2024-03-15",
+        "exit_date": "2024-03-21",
+        "entry_price": 4834.68,
+        "exit_price": 4749.58,
+        "net_pnl": -208.66391066918186,
+        "trade_return_pct": -2.1328025239225723,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-03-22",
+        "exit_date": "2024-03-25",
+        "entry_price": 4822.33,
+        "exit_price": 4767.06,
+        "net_pnl": -145.63972596081112,
+        "trade_return_pct": -1.5210588055424301,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-03-27",
+        "exit_date": "2024-04-03",
+        "entry_price": 4787.24,
+        "exit_price": 4891.56,
+        "net_pnl": 168.93275657542108,
+        "trade_return_pct": 1.7915818318704035,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-04-08",
+        "exit_date": "2024-04-10",
+        "entry_price": 4950.75,
+        "exit_price": 4990.67,
+        "net_pnl": 40.69676321557745,
+        "trade_return_pct": 0.42400481351756447,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-04-12",
+        "exit_date": "2024-04-24",
+        "entry_price": 4995.91,
+        "exit_price": 5087.37,
+        "net_pnl": 139.23119594837408,
+        "trade_return_pct": 1.4444746833951028,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2024-04-25",
+        "exit_date": "2024-04-30",
+        "entry_price": 5024.91,
+        "exit_price": 5097.13,
+        "net_pnl": 102.91552558341391,
+        "trade_return_pct": 1.0525091491941474,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-05-02",
+        "exit_date": "2024-05-09",
+        "entry_price": 5047.14,
+        "exit_price": 5207.52,
+        "net_pnl": 275.31603335425643,
+        "trade_return_pct": 2.786309692085309,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-05-13",
+        "exit_date": "2024-05-16",
+        "entry_price": 5136.36,
+        "exit_price": 5242.7,
+        "net_pnl": 170.95218922744607,
+        "trade_return_pct": 1.683206015758798,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-05-22",
+        "exit_date": "2024-05-28",
+        "entry_price": 5234.77,
+        "exit_price": 5189.49,
+        "net_pnl": -128.1601038349272,
+        "trade_return_pct": -1.2409841298972268,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-05-29",
+        "exit_date": "2024-06-13",
+        "entry_price": 5120.42,
+        "exit_price": 4993.56,
+        "net_pnl": -290.4115960385989,
+        "trade_return_pct": -2.8474137447426218,
+        "holding_days": 10
+      },
+      {
+        "entry_date": "2024-06-14",
+        "exit_date": "2024-06-20",
+        "entry_price": 4933.97,
+        "exit_price": 5114.55,
+        "net_pnl": 323.6954627719697,
+        "trade_return_pct": 3.2667723359212975,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2024-06-21",
+        "exit_date": "2024-06-26",
+        "entry_price": 5113.27,
+        "exit_price": 5246.0,
+        "net_pnl": 225.79575454005317,
+        "trade_return_pct": 2.20667017958851,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-06-28",
+        "exit_date": "2024-07-01",
+        "entry_price": 5236.0,
+        "exit_price": 5274.7,
+        "net_pnl": 37.3390871641659,
+        "trade_return_pct": 0.35703115188856493,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-07-04",
+        "exit_date": "2024-07-11",
+        "entry_price": 5239.84,
+        "exit_price": 5183.38,
+        "net_pnl": -152.46959266090198,
+        "trade_return_pct": -1.4527063988053701,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-07-12",
+        "exit_date": "2024-07-30",
+        "entry_price": 5216.16,
+        "exit_price": 4969.67,
+        "net_pnl": -526.1386017752775,
+        "trade_return_pct": -5.086863382780593,
+        "holding_days": 12
+      },
+      {
+        "entry_date": "2024-07-31",
+        "exit_date": "2024-08-16",
+        "entry_price": 4936.82,
+        "exit_price": 4923.85,
+        "net_pnl": -62.92688672935947,
+        "trade_return_pct": -0.6410026539408253,
+        "holding_days": 11
+      },
+      {
+        "entry_date": "2024-08-19",
+        "exit_date": "2024-08-20",
+        "entry_price": 4991.59,
+        "exit_price": 5025.81,
+        "net_pnl": 29.620379130266883,
+        "trade_return_pct": 0.3036735696418047,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-08-21",
+        "exit_date": "2024-08-22",
+        "entry_price": 4940.43,
+        "exit_price": 4993.87,
+        "net_pnl": 68.31966937790821,
+        "trade_return_pct": 0.6983052358884745,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-08-23",
+        "exit_date": "2024-09-26",
+        "entry_price": 4999.33,
+        "exit_price": 4981.73,
+        "net_pnl": -71.91844753788428,
+        "trade_return_pct": -0.7299913012178361,
+        "holding_days": 24
+      },
+      {
+        "entry_date": "2024-09-27",
+        "exit_date": "2024-10-17",
+        "entry_price": 4982.81,
+        "exit_price": 4937.39,
+        "net_pnl": -125.90394197923888,
+        "trade_return_pct": -1.2873559627373021,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2024-10-18",
+        "exit_date": "2024-11-06",
+        "entry_price": 4833.42,
+        "exit_price": 4731.14,
+        "net_pnl": -240.13251078011308,
+        "trade_return_pct": -2.48735342568821,
+        "holding_days": 12
+      },
+      {
+        "entry_date": "2024-11-07",
+        "exit_date": "2024-11-12",
+        "entry_price": 4747.67,
+        "exit_price": 4822.46,
+        "net_pnl": 112.03088079806002,
+        "trade_return_pct": 1.1900448879587078,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-11-13",
+        "exit_date": "2024-12-04",
+        "entry_price": 4746.95,
+        "exit_price": 4737.81,
+        "net_pnl": -54.40259563925247,
+        "trade_return_pct": -0.5710937735140309,
+        "holding_days": 15
+      },
+      {
+        "entry_date": "2024-12-05",
+        "exit_date": "2024-12-06",
+        "entry_price": 4793.01,
+        "exit_price": 4874.71,
+        "net_pnl": 124.91390017119556,
+        "trade_return_pct": 1.3188211721181897,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-12-11",
+        "exit_date": "2025-01-16",
+        "entry_price": 4864.53,
+        "exit_price": 4839.69,
+        "net_pnl": -85.21520372551095,
+        "trade_return_pct": -0.887977784146976,
+        "holding_days": 20
+      },
+      {
+        "entry_date": "2025-01-20",
+        "exit_date": "2025-01-21",
+        "entry_price": 4872.38,
+        "exit_price": 4884.54,
+        "net_pnl": -12.427117006096523,
+        "trade_return_pct": -0.1306559114898631,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-01-22",
+        "exit_date": "2025-01-23",
+        "entry_price": 4919.13,
+        "exit_price": 4965.66,
+        "net_pnl": 53.481872032736646,
+        "trade_return_pct": 0.5630320010948431,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-02-03",
+        "exit_date": "2025-02-10",
+        "entry_price": 4987.22,
+        "exit_price": 5244.87,
+        "net_pnl": 455.39388595567834,
+        "trade_return_pct": 4.767331101269168,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-02-21",
+        "exit_date": "2025-03-19",
+        "entry_price": 5504.18,
+        "exit_price": 5859.96,
+        "net_pnl": 606.4734333910019,
+        "trade_return_pct": 6.060019488401802,
+        "holding_days": 18
+      },
+      {
+        "entry_date": "2025-03-20",
+        "exit_date": "2025-03-26",
+        "entry_price": 5859.09,
+        "exit_price": 5891.07,
+        "net_pnl": 17.457157128084873,
+        "trade_return_pct": 0.16446900226751993,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-03-28",
+        "exit_date": "2025-04-09",
+        "entry_price": 5817.19,
+        "exit_price": 5123.13,
+        "net_pnl": -1304.002402143693,
+        "trade_return_pct": -12.265216971548465,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2025-04-11",
+        "exit_date": "2025-04-14",
+        "entry_price": 5391.98,
+        "exit_price": 5430.84,
+        "net_pnl": 31.59175144710389,
+        "trade_return_pct": 0.33868716697429413,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-04-15",
+        "exit_date": "2025-04-17",
+        "entry_price": 5500.64,
+        "exit_price": 5538.57,
+        "net_pnl": 28.794955023575312,
+        "trade_return_pct": 0.30766141106091105,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-04-22",
+        "exit_date": "2025-04-25",
+        "entry_price": 5593.31,
+        "exit_price": 5905.74,
+        "net_pnl": 486.80231263516544,
+        "trade_return_pct": 5.1853150742850795,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-05-02",
+        "exit_date": "2025-05-13",
+        "entry_price": 5852.76,
+        "exit_price": 6068.94,
+        "net_pnl": 325.90651222955785,
+        "trade_return_pct": 3.3003533828648735,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2025-05-14",
+        "exit_date": "2025-06-30",
+        "entry_price": 6109.67,
+        "exit_price": 6080.15,
+        "net_pnl": -87.78967928061684,
+        "trade_return_pct": -0.8606152961833424,
+        "holding_days": 32
+      },
+      {
+        "entry_date": "2025-07-02",
+        "exit_date": "2025-07-04",
+        "entry_price": 6077.19,
+        "exit_price": 6175.76,
+        "net_pnl": 125.0510195795523,
+        "trade_return_pct": 1.2365355769489828,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-07-08",
+        "exit_date": "2025-07-09",
+        "entry_price": 6173.65,
+        "exit_price": 6219.41,
+        "net_pnl": 36.76735323601133,
+        "trade_return_pct": 0.35912403495710343,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-07-10",
+        "exit_date": "2025-07-16",
+        "entry_price": 6243.02,
+        "exit_price": 6173.85,
+        "net_pnl": -152.3793113636384,
+        "trade_return_pct": -1.4830344822739927,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-07-17",
+        "exit_date": "2025-07-18",
+        "entry_price": 6188.29,
+        "exit_price": 6303.82,
+        "net_pnl": 149.86828351591612,
+        "trade_return_pct": 1.480552968083071,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-07-21",
+        "exit_date": "2025-07-25",
+        "entry_price": 6389.59,
+        "exit_price": 6348.21,
+        "net_pnl": -105.23366732012073,
+        "trade_return_pct": -1.0244389834621392,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-07-28",
+        "exit_date": "2025-07-31",
+        "entry_price": 6410.52,
+        "exit_price": 6410.92,
+        "net_pnl": -37.929673050495694,
+        "trade_return_pct": -0.37306329183627307,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-08-01",
+        "exit_date": "2025-08-12",
+        "entry_price": 6306.21,
+        "exit_price": 6535.69,
+        "net_pnl": 328.77946716560655,
+        "trade_return_pct": 3.24587154876268,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2025-08-13",
+        "exit_date": "2025-08-14",
+        "entry_price": 6603.95,
+        "exit_price": 6514.89,
+        "net_pnl": -180.16425748276924,
+        "trade_return_pct": -1.722751288183244,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-08-18",
+        "exit_date": "2025-08-22",
+        "entry_price": 6468.95,
+        "exit_price": 6555.74,
+        "net_pnl": 98.38622196960023,
+        "trade_return_pct": 0.9572717470641257,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-08-25",
+        "exit_date": "2025-09-04",
+        "entry_price": 6352.0,
+        "exit_price": 6110.24,
+        "net_pnl": -432.77812165100295,
+        "trade_return_pct": -4.170889164491731,
+        "holding_days": 8
+      },
+      {
+        "entry_date": "2025-09-09",
+        "exit_date": "2025-09-15",
+        "entry_price": 6284.39,
+        "exit_price": 6255.2,
+        "net_pnl": -83.72346186226969,
+        "trade_return_pct": -0.8420018983880118,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-09-16",
+        "exit_date": "2025-09-18",
+        "entry_price": 6309.29,
+        "exit_price": 6184.71,
+        "net_pnl": -231.3409998308216,
+        "trade_return_pct": -2.346338955330285,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-09-19",
+        "exit_date": "2025-09-25",
+        "entry_price": 6182.17,
+        "exit_price": 6241.25,
+        "net_pnl": 55.1459492225149,
+        "trade_return_pct": 0.5727475363811907,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-09-26",
+        "exit_date": "2025-10-01",
+        "entry_price": 6166.01,
+        "exit_price": 6204.23,
+        "net_pnl": 23.06789327471415,
+        "trade_return_pct": 0.23821945784023857,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-10-07",
+        "exit_date": "2025-10-09",
+        "entry_price": 6286.69,
+        "exit_price": 6376.46,
+        "net_pnl": 101.26262687340932,
+        "trade_return_pct": 1.0432421947766501,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-10-13",
+        "exit_date": "2025-10-14",
+        "entry_price": 6294.29,
+        "exit_price": 6301.18,
+        "net_pnl": -26.50362543288611,
+        "trade_return_pct": -0.2702302524361544,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-10-15",
+        "exit_date": "2025-10-16",
+        "entry_price": 6335.88,
+        "exit_price": 6433.85,
+        "net_pnl": 113.57338567050283,
+        "trade_return_pct": 1.1611289087675614,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-10-20",
+        "exit_date": "2025-10-23",
+        "entry_price": 6391.6,
+        "exit_price": 6537.41,
+        "net_pnl": 187.3437670898711,
+        "trade_return_pct": 1.8933436477576393,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-10-27",
+        "exit_date": "2025-10-30",
+        "entry_price": 6643.26,
+        "exit_price": 6714.33,
+        "net_pnl": 69.2112432750564,
+        "trade_return_pct": 0.6864691661938815,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-13",
+        "entry_price": 6636.44,
+        "exit_price": 6697.56,
+        "net_pnl": 54.635265050985254,
+        "trade_return_pct": 0.5382032638026946,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2025-11-14",
+        "exit_date": "2025-11-21",
+        "entry_price": 6603.1,
+        "exit_price": 6433.39,
+        "net_pnl": -300.02610755103706,
+        "trade_return_pct": -2.9396877377304564,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-11-24",
+        "exit_date": "2025-11-27",
+        "entry_price": 6503.92,
+        "exit_price": 6643.04,
+        "net_pnl": 173.51650223471188,
+        "trade_return_pct": 1.751625478056229,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-11-28",
+        "exit_date": "2025-12-08",
+        "entry_price": 6597.7,
+        "exit_price": 6548.42,
+        "net_pnl": -113.23091546382602,
+        "trade_return_pct": -1.123373388733484,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2025-12-09",
+        "exit_date": "2025-12-11",
+        "entry_price": 6531.62,
+        "exit_price": 6664.25,
+        "net_pnl": 163.8065793629521,
+        "trade_return_pct": 1.6436025769745788,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-12-17",
+        "exit_date": "2025-12-19",
+        "entry_price": 6879.58,
+        "exit_price": 6881.96,
+        "net_pnl": -34.930217465656824,
+        "trade_return_pct": -0.3448154462408315,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-12-22",
+        "exit_date": "2025-12-30",
+        "entry_price": 6969.31,
+        "exit_price": 7004.71,
+        "net_pnl": 12.79417471049419,
+        "trade_return_pct": 0.1267353597101284,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-07",
+        "entry_price": 7233.39,
+        "exit_price": 7251.28,
+        "net_pnl": -13.432718981935977,
+        "trade_return_pct": -0.1328921714828124,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-01-09",
+        "exit_date": "2026-01-14",
+        "entry_price": 7165.32,
+        "exit_price": 7261.71,
+        "net_pnl": 96.99328831940875,
+        "trade_return_pct": 0.9608479749540155,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-01-15",
+        "exit_date": "2026-01-30",
+        "entry_price": 7235.75,
+        "exit_price": 7455.9,
+        "net_pnl": 270.25048373281606,
+        "trade_return_pct": 2.6517128080976615,
+        "holding_days": 11
+      },
+      {
+        "entry_date": "2026-02-02",
+        "exit_date": "2026-02-20",
+        "entry_price": 7345.38,
+        "exit_price": 7475.44,
+        "net_pnl": 144.85837763749078,
+        "trade_return_pct": 1.3846417520017251,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2026-02-23",
+        "exit_date": "2026-03-12",
+        "entry_price": 7526.48,
+        "exit_price": 7356.2,
+        "net_pnl": -279.28491573287283,
+        "trade_return_pct": -2.633110683307216,
+        "holding_days": 13
+      },
+      {
+        "entry_date": "2026-03-13",
+        "exit_date": "2026-03-20",
+        "entry_price": 7215.31,
+        "exit_price": 7290.39,
+        "net_pnl": 67.88583043229846,
+        "trade_return_pct": 0.6573391135777706,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-03-23",
+        "exit_date": "2026-04-07",
+        "entry_price": 7077.49,
+        "exit_price": 7589.51,
+        "net_pnl": 709.7637633860722,
+        "trade_return_pct": 6.827767391359663,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2026-04-08",
+        "exit_date": "2026-04-15",
+        "entry_price": 7738.4,
+        "exit_price": 8028.86,
+        "net_pnl": 373.12565587734025,
+        "trade_return_pct": 3.359973514397918,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-04-17",
+        "exit_date": "2026-04-20",
+        "entry_price": 8046.38,
+        "exit_price": 8102.15,
+        "net_pnl": 35.719814058566044,
+        "trade_return_pct": 0.31119853385597196,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-04-21",
+        "exit_date": "2026-05-06",
+        "entry_price": 8108.96,
+        "exit_price": 7882.25,
+        "net_pnl": -364.3529491124864,
+        "trade_return_pct": -3.164471745805275,
+        "holding_days": 10
+      },
+      {
+        "entry_date": "2026-05-07",
+        "exit_date": "2026-05-11",
+        "entry_price": 8056.78,
+        "exit_price": 7835.94,
+        "net_pnl": -346.7418070356234,
+        "trade_return_pct": -3.1099285794421005,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-05-12",
+        "exit_date": "2026-05-27",
+        "entry_price": 7946.45,
+        "exit_price": 8251.92,
+        "net_pnl": 372.72221887466185,
+        "trade_return_pct": 3.450247215765967,
+        "holding_days": 11
+      },
+      {
+        "entry_date": "2026-05-28",
+        "exit_date": "2026-06-18",
+        "entry_price": 8159.39,
+        "exit_price": 8434.32,
+        "net_pnl": 332.74273970049944,
+        "trade_return_pct": 2.977432924615875,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2026-06-19",
+        "exit_date": "2026-07-03",
+        "entry_price": 8314.04,
+        "exit_price": 8350.96,
+        "net_pnl": 7.2622107069273625,
+        "trade_return_pct": 0.06310447856849866,
+        "holding_days": 10
+      },
+      {
+        "entry_date": "2026-07-06",
+        "exit_date": "2026-07-15",
+        "entry_price": 8345.14,
+        "exit_price": 8638.46,
+        "net_pnl": 359.5425213243416,
+        "trade_return_pct": 3.1222496375559183,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2026-07-16",
+        "exit_date": "2026-07-23",
+        "entry_price": 8626.52,
+        "exit_price": 8754.5,
+        "net_pnl": 130.4661058163838,
+        "trade_return_pct": 1.0986584117757214,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-07-24",
+        "exit_date": "2026-07-28",
+        "entry_price": 8677.03,
+        "exit_price": 8704.82,
+        "net_pnl": -7.230100590613802,
+        "trade_return_pct": -0.060223214462418184,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-07-29",
+        "exit_date": "2026-07-30",
+        "entry_price": 8739.45,
+        "exit_price": 8731.55,
+        "net_pnl": -56.31164721582172,
+        "trade_return_pct": -0.46933122520588233,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-07-31",
+        "exit_date": "2026-08-06",
+        "entry_price": 8875.35,
+        "exit_price": 9122.02,
+        "net_pnl": 285.3472365532689,
+        "trade_return_pct": 2.3894501071601404,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-08-11",
+        "exit_date": "2026-08-13",
+        "entry_price": 9211.18,
+        "exit_price": 9281.98,
+        "net_pnl": 47.25079217547864,
+        "trade_return_pct": 0.38643653480734397,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-08-14",
+        "exit_date": "2026-09-03",
+        "entry_price": 9190.67,
+        "exit_price": 9197.17,
+        "net_pnl": -37.90675370473582,
+        "trade_return_pct": -0.30882371317995094,
+        "holding_days": 14
+      },
+      {
+        "entry_date": "2026-09-07",
+        "exit_date": "2026-09-09",
+        "entry_price": 9350.9,
+        "exit_price": 9529.58,
+        "net_pnl": 186.52396881525965,
+        "trade_return_pct": 1.5243053512360438,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-09-11",
+        "exit_date": "2026-09-17",
+        "entry_price": 9447.39,
+        "exit_price": 9427.4,
+        "net_pnl": -73.30540444974031,
+        "trade_return_pct": -0.5900696727013766,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2026-09-18",
+        "exit_date": "2026-09-21",
+        "entry_price": 9578.85,
+        "exit_price": 9523.88,
+        "net_pnl": -117.44373878048282,
+        "trade_return_pct": -0.9509712751241239,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-09-22",
+        "exit_date": "2026-09-23",
+        "entry_price": 9723.39,
+        "exit_price": 9696.96,
+        "net_pnl": -79.51900581210793,
+        "trade_return_pct": -0.650067195900117,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-09-25",
+        "exit_date": "2026-09-29",
+        "entry_price": 9665.85,
+        "exit_price": 9629.48,
+        "net_pnl": -91.64817963487076,
+        "trade_return_pct": -0.7541254106063988,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-10-01",
+        "exit_date": "2026-10-14",
+        "entry_price": 9596.87,
+        "exit_price": 9758.17,
+        "net_pnl": 156.20566221521221,
+        "trade_return_pct": 1.295102198723952,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2026-10-16",
+        "exit_date": "2026-10-19",
+        "entry_price": 9722.41,
+        "exit_price": 9772.04,
+        "net_pnl": 15.791646003095593,
+        "trade_return_pct": 0.12925466350599546,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-10-20",
+        "exit_date": "2026-10-29",
+        "entry_price": 9731.02,
+        "exit_price": 9780.11,
+        "net_pnl": 15.080732747122966,
+        "trade_return_pct": 0.12327649604129132,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2026-10-30",
+        "exit_date": "2026-11-16",
+        "entry_price": 9839.16,
+        "exit_price": 9916.31,
+        "net_pnl": 49.22096993910782,
+        "trade_return_pct": 0.4018583088823524,
+        "holding_days": 10
+      },
+      {
+        "entry_date": "2026-11-18",
+        "exit_date": "2026-11-26",
+        "entry_price": 9814.48,
+        "exit_price": 9265.74,
+        "net_pnl": -731.6064619270182,
+        "trade_return_pct": -5.949199959891649,
+        "holding_days": 6
+      }
+    ]
+  },
+  "PPO": {
+    "markers": {
+      "buys": [
+        {
+          "date": "2024-01-03",
+          "price": 4593.38,
+          "close": 4582.94
+        },
+        {
+          "date": "2024-01-12",
+          "price": 4490.53,
+          "close": 4490.03
+        },
+        {
+          "date": "2024-02-12",
+          "price": 4638.8,
+          "close": 4701.62
+        },
+        {
+          "date": "2024-02-15",
+          "price": 4718.95,
+          "close": 4702.86
+        },
+        {
+          "date": "2024-02-29",
+          "price": 4839.61,
+          "close": 4847.9
+        },
+        {
+          "date": "2024-03-19",
+          "price": 4716.6,
+          "close": 4682.78
+        },
+        {
+          "date": "2024-03-26",
+          "price": 4703.33,
+          "close": 4786.83
+        },
+        {
+          "date": "2024-04-25",
+          "price": 5024.91,
+          "close": 4964.41
+        },
+        {
+          "date": "2024-05-13",
+          "price": 5136.36,
+          "close": 5173.9
+        },
+        {
+          "date": "2024-06-06",
+          "price": 5039.38,
+          "close": 5036.99
+        },
+        {
+          "date": "2024-07-18",
+          "price": 5056.29,
+          "close": 5115.71
+        },
+        {
+          "date": "2024-07-25",
+          "price": 4917.45,
+          "close": 4950.11
+        },
+        {
+          "date": "2024-08-07",
+          "price": 4628.99,
+          "close": 4617.67
+        },
+        {
+          "date": "2024-08-16",
+          "price": 4923.85,
+          "close": 4999.06
+        },
+        {
+          "date": "2024-08-21",
+          "price": 4940.43,
+          "close": 4967.44
+        },
+        {
+          "date": "2024-09-04",
+          "price": 4941.58,
+          "close": 4970.65
+        },
+        {
+          "date": "2024-10-02",
+          "price": 4868.26,
+          "close": 4873.81
+        },
+        {
+          "date": "2024-10-04",
+          "price": 4816.96,
+          "close": 4818.79
+        },
+        {
+          "date": "2024-10-21",
+          "price": 4847.58,
+          "close": 4798.64
+        },
+        {
+          "date": "2024-11-04",
+          "price": 4671.05,
+          "close": 4744.12
+        },
+        {
+          "date": "2024-11-07",
+          "price": 4747.67,
+          "close": 4865.35
+        },
+        {
+          "date": "2024-11-13",
+          "price": 4746.95,
+          "close": 4701.65
+        },
+        {
+          "date": "2024-11-26",
+          "price": 4626.06,
+          "close": 4632.48
+        },
+        {
+          "date": "2024-12-12",
+          "price": 4850.74,
+          "close": 4794.31
+        },
+        {
+          "date": "2024-12-27",
+          "price": 4646.09,
+          "close": 4641.63
+        },
+        {
+          "date": "2025-01-08",
+          "price": 4739.35,
+          "close": 4694.9
+        },
+        {
+          "date": "2025-01-27",
+          "price": 4938.24,
+          "close": 5004.27
+        },
+        {
+          "date": "2025-02-06",
+          "price": 5095.47,
+          "close": 5181.28
+        },
+        {
+          "date": "2025-02-25",
+          "price": 5361.15,
+          "close": 5416.29
+        },
+        {
+          "date": "2025-03-05",
+          "price": 5374.65,
+          "close": 5457.85
+        },
+        {
+          "date": "2025-03-12",
+          "price": 5488.24,
+          "close": 5531.56
+        },
+        {
+          "date": "2025-04-07",
+          "price": 4965.83,
+          "close": 5120.53
+        },
+        {
+          "date": "2025-04-11",
+          "price": 5391.98,
+          "close": 5326.77
+        },
+        {
+          "date": "2025-04-16",
+          "price": 5467.81,
+          "close": 5509.14
+        },
+        {
+          "date": "2025-05-02",
+          "price": 5852.76,
+          "close": 5927.51
+        },
+        {
+          "date": "2025-05-08",
+          "price": 5866.4,
+          "close": 5888.44
+        },
+        {
+          "date": "2025-08-26",
+          "price": 6352.47,
+          "close": 6377.19
+        },
+        {
+          "date": "2025-08-29",
+          "price": 6216.94,
+          "close": 6127.65
+        },
+        {
+          "date": "2025-10-21",
+          "price": 6454.81,
+          "close": 6437.41
+        },
+        {
+          "date": "2025-11-03",
+          "price": 6636.44,
+          "close": 6644.22
+        },
+        {
+          "date": "2025-11-14",
+          "price": 6603.1,
+          "close": 6610.54
+        },
+        {
+          "date": "2025-11-18",
+          "price": 6461.08,
+          "close": 6417.62
+        },
+        {
+          "date": "2025-11-25",
+          "price": 6491.75,
+          "close": 6558.65
+        },
+        {
+          "date": "2025-12-04",
+          "price": 6536.95,
+          "close": 6542.16
+        },
+        {
+          "date": "2026-02-17",
+          "price": 7398.08,
+          "close": 7342.84
+        },
+        {
+          "date": "2026-04-02",
+          "price": 7431.85,
+          "close": 7591.92
+        },
+        {
+          "date": "2026-04-23",
+          "price": 7984.57,
+          "close": 7921.09
+        },
+        {
+          "date": "2026-06-16",
+          "price": 8269.39,
+          "close": 8398.29
+        },
+        {
+          "date": "2026-08-31",
+          "price": 9142.93,
+          "close": 9214.14
+        },
+        {
+          "date": "2026-11-02",
+          "price": 9584.12,
+          "close": 9569.65
+        },
+        {
+          "date": "2026-11-06",
+          "price": 9601.05,
+          "close": 9520.63
+        },
+        {
+          "date": "2026-11-10",
+          "price": 9631.69,
+          "close": 9698.28
+        },
+        {
+          "date": "2026-11-25",
+          "price": 9341.12,
+          "close": 9173.4
+        }
+      ],
+      "sells": [
+        {
+          "date": "2024-01-05",
+          "price": 4531.88,
+          "close": 4541.97
+        },
+        {
+          "date": "2024-01-22",
+          "price": 4417.44,
+          "close": 4403.06
+        },
+        {
+          "date": "2024-02-13",
+          "price": 4696.19,
+          "close": 4611.31
+        },
+        {
+          "date": "2024-02-16",
+          "price": 4705.17,
+          "close": 4753.59
+        },
+        {
+          "date": "2024-03-08",
+          "price": 4685.36,
+          "close": 4714.68
+        },
+        {
+          "date": "2024-03-20",
+          "price": 4696.27,
+          "close": 4694.03
+        },
+        {
+          "date": "2024-03-28",
+          "price": 4796.85,
+          "close": 4883.89
+        },
+        {
+          "date": "2024-04-30",
+          "price": 5097.13,
+          "close": 5023.98
+        },
+        {
+          "date": "2024-05-15",
+          "price": 5214.11,
+          "close": 5219.49
+        },
+        {
+          "date": "2024-06-07",
+          "price": 5049.04,
+          "close": 4968.15
+        },
+        {
+          "date": "2024-07-19",
+          "price": 5089.47,
+          "close": 5074.6
+        },
+        {
+          "date": "2024-07-26",
+          "price": 4954.19,
+          "close": 4932.73
+        },
+        {
+          "date": "2024-08-09",
+          "price": 4710.26,
+          "close": 4663.44
+        },
+        {
+          "date": "2024-08-20",
+          "price": 5025.81,
+          "close": 4929.93
+        },
+        {
+          "date": "2024-08-26",
+          "price": 4975.6,
+          "close": 4954.65
+        },
+        {
+          "date": "2024-09-26",
+          "price": 4981.73,
+          "close": 4976.36
+        },
+        {
+          "date": "2024-10-03",
+          "price": 4866.17,
+          "close": 4795.92
+        },
+        {
+          "date": "2024-10-08",
+          "price": 4788.92,
+          "close": 4804.53
+        },
+        {
+          "date": "2024-10-28",
+          "price": 4749.92,
+          "close": 4729.24
+        },
+        {
+          "date": "2024-11-06",
+          "price": 4731.14,
+          "close": 4719.64
+        },
+        {
+          "date": "2024-11-12",
+          "price": 4822.46,
+          "close": 4750.17
+        },
+        {
+          "date": "2024-11-22",
+          "price": 4596.84,
+          "close": 4620.3
+        },
+        {
+          "date": "2024-12-09",
+          "price": 4880.75,
+          "close": 4876.54
+        },
+        {
+          "date": "2024-12-20",
+          "price": 4671.72,
+          "close": 4633.63
+        },
+        {
+          "date": "2025-01-07",
+          "price": 4758.82,
+          "close": 4754.25
+        },
+        {
+          "date": "2025-01-21",
+          "price": 4884.54,
+          "close": 4912.62
+        },
+        {
+          "date": "2025-01-28",
+          "price": 5008.53,
+          "close": 5051.91
+        },
+        {
+          "date": "2025-02-10",
+          "price": 5244.87,
+          "close": 5280.43
+        },
+        {
+          "date": "2025-03-04",
+          "price": 5395.22,
+          "close": 5263.58
+        },
+        {
+          "date": "2025-03-10",
+          "price": 5558.08,
+          "close": 5453.8
+        },
+        {
+          "date": "2025-03-14",
+          "price": 5663.08,
+          "close": 5800.23
+        },
+        {
+          "date": "2025-04-09",
+          "price": 5123.13,
+          "close": 5125.66
+        },
+        {
+          "date": "2025-04-14",
+          "price": 5430.84,
+          "close": 5493.07
+        },
+        {
+          "date": "2025-04-23",
+          "price": 5762.93,
+          "close": 5868.35
+        },
+        {
+          "date": "2025-05-06",
+          "price": 5866.07,
+          "close": 5782.72
+        },
+        {
+          "date": "2025-05-12",
+          "price": 6106.13,
+          "close": 6053.08
+        },
+        {
+          "date": "2025-08-27",
+          "price": 6395.88,
+          "close": 6265.39
+        },
+        {
+          "date": "2025-09-04",
+          "price": 6110.24,
+          "close": 6203.22
+        },
+        {
+          "date": "2025-10-24",
+          "price": 6619.06,
+          "close": 6590.25
+        },
+        {
+          "date": "2025-11-05",
+          "price": 6563.12,
+          "close": 6581.52
+        },
+        {
+          "date": "2025-11-17",
+          "price": 6628.38,
+          "close": 6534.91
+        },
+        {
+          "date": "2025-11-19",
+          "price": 6433.52,
+          "close": 6536.22
+        },
+        {
+          "date": "2025-11-27",
+          "price": 6643.04,
+          "close": 6615.85
+        },
+        {
+          "date": "2025-12-11",
+          "price": 6664.25,
+          "close": 6768.87
+        },
+        {
+          "date": "2026-02-20",
+          "price": 7475.44,
+          "close": 7480.3
+        },
+        {
+          "date": "2026-04-07",
+          "price": 7589.51,
+          "close": 7554.66
+        },
+        {
+          "date": "2026-04-27",
+          "price": 7893.99,
+          "close": 7810.56
+        },
+        {
+          "date": "2026-06-18",
+          "price": 8434.32,
+          "close": 8323.23
+        },
+        {
+          "date": "2026-09-01",
+          "price": 9210.79,
+          "close": 9170.67
+        },
+        {
+          "date": "2026-11-05",
+          "price": 9680.94,
+          "close": 9699.87
+        },
+        {
+          "date": "2026-11-09",
+          "price": 9540.9,
+          "close": 9598.81
+        },
+        {
+          "date": "2026-11-16",
+          "price": 9916.31,
+          "close": 9913.93
+        }
+      ]
+    },
+    "round_trips": [
+      {
+        "entry_date": "2024-01-03",
+        "exit_date": "2024-01-05",
+        "entry_price": 4593.38,
+        "exit_price": 4531.88,
+        "net_pnl": -171.30846103922158,
+        "trade_return_pct": -1.7130846103922126,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-01-12",
+        "exit_date": "2024-01-22",
+        "entry_price": 4490.53,
+        "exit_price": 4417.44,
+        "net_pnl": -196.64789527370704,
+        "trade_return_pct": -2.000753553961865,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-02-12",
+        "exit_date": "2024-02-13",
+        "entry_price": 4638.8,
+        "exit_price": 4696.19,
+        "net_pnl": 82.180759556275,
+        "trade_return_pct": 0.8532016942234044,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-02-15",
+        "exit_date": "2024-02-16",
+        "entry_price": 4718.95,
+        "exit_price": 4705.17,
+        "net_pnl": -65.10336547203042,
+        "trade_return_pct": -0.6701859332207127,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-02-29",
+        "exit_date": "2024-03-08",
+        "entry_price": 4839.61,
+        "exit_price": 4685.36,
+        "net_pnl": -342.9713608255661,
+        "trade_return_pct": -3.5544311184719346,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-03-19",
+        "exit_date": "2024-03-20",
+        "entry_price": 4716.6,
+        "exit_price": 4696.27,
+        "net_pnl": -75.25654177399883,
+        "trade_return_pct": -0.8086753854865791,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-03-26",
+        "exit_date": "2024-03-28",
+        "entry_price": 4703.33,
+        "exit_price": 4796.85,
+        "net_pnl": 147.83806763092798,
+        "trade_return_pct": 1.601557568331402,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-04-25",
+        "exit_date": "2024-04-30",
+        "entry_price": 5024.91,
+        "exit_price": 5097.13,
+        "net_pnl": 98.71200398782275,
+        "trade_return_pct": 1.0525091491941252,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-05-13",
+        "exit_date": "2024-05-15",
+        "entry_price": 5136.36,
+        "exit_price": 5214.11,
+        "net_pnl": 106.97164529697511,
+        "trade_return_pct": 1.128697296970671,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-06-06",
+        "exit_date": "2024-06-07",
+        "entry_price": 5039.38,
+        "exit_price": 5049.04,
+        "net_pnl": -18.049002309893694,
+        "trade_return_pct": -0.18831616315067023,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-07-18",
+        "exit_date": "2024-07-19",
+        "entry_price": 5056.29,
+        "exit_price": 5089.47,
+        "net_pnl": 26.254327992141043,
+        "trade_return_pct": 0.27444411393435786,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-07-25",
+        "exit_date": "2024-07-26",
+        "entry_price": 4917.45,
+        "exit_price": 4954.19,
+        "net_pnl": 35.0151839352111,
+        "trade_return_pct": 0.36502210330766616,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-08-07",
+        "exit_date": "2024-08-09",
+        "entry_price": 4628.99,
+        "exit_price": 4710.26,
+        "net_pnl": 131.8732147815408,
+        "trade_return_pct": 1.3697362833877458,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-08-16",
+        "exit_date": "2024-08-20",
+        "entry_price": 4923.85,
+        "exit_price": 5025.81,
+        "net_pnl": 164.31148466453487,
+        "trade_return_pct": 1.6836040808489994,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-08-21",
+        "exit_date": "2024-08-26",
+        "entry_price": 4940.43,
+        "exit_price": 4975.6,
+        "net_pnl": 32.7388774987121,
+        "trade_return_pct": 0.3299019661478608,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2024-09-04",
+        "exit_date": "2024-09-26",
+        "entry_price": 4941.58,
+        "exit_price": 4981.73,
+        "net_pnl": 42.82636421805364,
+        "trade_return_pct": 0.43013218203136194,
+        "holding_days": 16
+      },
+      {
+        "entry_date": "2024-10-02",
+        "exit_date": "2024-10-03",
+        "entry_price": 4868.26,
+        "exit_price": 4866.17,
+        "net_pnl": -42.20217469919771,
+        "trade_return_pct": -0.42204769014245747,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2024-10-04",
+        "exit_date": "2024-10-08",
+        "entry_price": 4816.96,
+        "exit_price": 4788.92,
+        "net_pnl": -95.50745101395842,
+        "trade_return_pct": -0.959181424953115,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-10-21",
+        "exit_date": "2024-10-28",
+        "entry_price": 4847.58,
+        "exit_price": 4749.92,
+        "net_pnl": -235.32441662545352,
+        "trade_return_pct": -2.3862518331504434,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2024-11-04",
+        "exit_date": "2024-11-06",
+        "entry_price": 4671.05,
+        "exit_price": 4731.14,
+        "net_pnl": 86.85625494400665,
+        "trade_return_pct": 0.9022759776089018,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-11-07",
+        "exit_date": "2024-11-12",
+        "entry_price": 4747.67,
+        "exit_price": 4822.46,
+        "net_pnl": 115.59152949470808,
+        "trade_return_pct": 1.1900448879586856,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2024-11-13",
+        "exit_date": "2024-11-22",
+        "entry_price": 4746.95,
+        "exit_price": 4596.84,
+        "net_pnl": -346.9100825841142,
+        "trade_return_pct": -3.5295266593300068,
+        "holding_days": 7
+      },
+      {
+        "entry_date": "2024-11-26",
+        "exit_date": "2024-12-09",
+        "entry_price": 4626.06,
+        "exit_price": 4880.75,
+        "net_pnl": 484.0872419093612,
+        "trade_return_pct": 5.105388217788831,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2024-12-12",
+        "exit_date": "2024-12-20",
+        "entry_price": 4850.74,
+        "exit_price": 4671.72,
+        "net_pnl": -404.20531678501357,
+        "trade_return_pct": -4.055852718280528,
+        "holding_days": 6
+      },
+      {
+        "entry_date": "2024-12-27",
+        "exit_date": "2025-01-07",
+        "entry_price": 4646.09,
+        "exit_price": 4758.82,
+        "net_pnl": 194.85543803999462,
+        "trade_return_pct": 2.037859307992429,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-01-08",
+        "exit_date": "2025-01-21",
+        "entry_price": 4739.35,
+        "exit_price": 4884.54,
+        "net_pnl": 260.75575863228187,
+        "trade_return_pct": 2.672601675329944,
+        "holding_days": 9
+      },
+      {
+        "entry_date": "2025-01-27",
+        "exit_date": "2025-01-28",
+        "entry_price": 4938.24,
+        "exit_price": 5008.53,
+        "net_pnl": 104.05091310776334,
+        "trade_return_pct": 1.0387036476534384,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-02-06",
+        "exit_date": "2025-02-10",
+        "entry_price": 5095.47,
+        "exit_price": 5244.87,
+        "net_pnl": 257.24797906779895,
+        "trade_return_pct": 2.541616183565343,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-02-25",
+        "exit_date": "2025-03-04",
+        "entry_price": 5361.15,
+        "exit_price": 5395.22,
+        "net_pnl": 26.341953635606842,
+        "trade_return_pct": 0.2538082989121282,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2025-03-05",
+        "exit_date": "2025-03-10",
+        "entry_price": 5374.65,
+        "exit_price": 5558.08,
+        "net_pnl": 314.2992941818502,
+        "trade_return_pct": 3.0206497025192514,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-03-12",
+        "exit_date": "2025-03-14",
+        "entry_price": 5488.24,
+        "exit_price": 5663.08,
+        "net_pnl": 299.53630139803136,
+        "trade_return_pct": 2.794358590345758,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-04-07",
+        "exit_date": "2025-04-09",
+        "entry_price": 4965.83,
+        "exit_price": 5123.13,
+        "net_pnl": 305.9225305560758,
+        "trade_return_pct": 2.776354100981715,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-04-11",
+        "exit_date": "2025-04-14",
+        "entry_price": 5391.98,
+        "exit_price": 5430.84,
+        "net_pnl": 38.355580125036795,
+        "trade_return_pct": 0.3386871669742719,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-04-16",
+        "exit_date": "2025-04-23",
+        "entry_price": 5467.81,
+        "exit_price": 5762.93,
+        "net_pnl": 567.8906064827879,
+        "trade_return_pct": 4.997657114066634,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-05-02",
+        "exit_date": "2025-05-06",
+        "entry_price": 5852.76,
+        "exit_price": 5866.07,
+        "net_pnl": -18.22199890187221,
+        "trade_return_pct": -0.15272782913949845,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-05-08",
+        "exit_date": "2025-05-12",
+        "entry_price": 5866.4,
+        "exit_price": 6106.13,
+        "net_pnl": 439.7866960501924,
+        "trade_return_pct": 3.6917139754118145,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-08-26",
+        "exit_date": "2025-08-27",
+        "entry_price": 6352.47,
+        "exit_price": 6395.88,
+        "net_pnl": 37.24121667480358,
+        "trade_return_pct": 0.30148503938318694,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-08-29",
+        "exit_date": "2025-09-04",
+        "entry_price": 6216.94,
+        "exit_price": 6110.24,
+        "net_pnl": -258.8295996204579,
+        "trade_return_pct": -2.0890483055734155,
+        "holding_days": 4
+      },
+      {
+        "entry_date": "2025-10-21",
+        "exit_date": "2025-10-24",
+        "entry_price": 6454.81,
+        "exit_price": 6619.06,
+        "net_pnl": 261.5060361577962,
+        "trade_return_pct": 2.1556834513351886,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-05",
+        "entry_price": 6636.44,
+        "exit_price": 6563.12,
+        "net_pnl": -183.3965339315455,
+        "trade_return_pct": -1.4798982607503564,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-11-14",
+        "exit_date": "2025-11-17",
+        "entry_price": 6603.1,
+        "exit_price": 6628.38,
+        "net_pnl": 0.2587156522567966,
+        "trade_return_pct": 0.002119037238856869,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-11-18",
+        "exit_date": "2025-11-19",
+        "entry_price": 6461.08,
+        "exit_price": 6433.52,
+        "net_pnl": -98.18967395805521,
+        "trade_return_pct": -0.8042156121462751,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2025-11-25",
+        "exit_date": "2025-11-27",
+        "entry_price": 6491.75,
+        "exit_price": 6643.04,
+        "net_pnl": 235.24492916233248,
+        "trade_return_pct": 1.9423779380351114,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2025-12-04",
+        "exit_date": "2025-12-11",
+        "entry_price": 6536.95,
+        "exit_price": 6664.25,
+        "net_pnl": 192.69388989366053,
+        "trade_return_pct": 1.5607259446406507,
+        "holding_days": 5
+      },
+      {
+        "entry_date": "2026-02-17",
+        "exit_date": "2026-02-20",
+        "entry_price": 7398.08,
+        "exit_price": 7475.44,
+        "net_pnl": 83.06306308132116,
+        "trade_return_pct": 0.6624313108696711,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-04-02",
+        "exit_date": "2026-04-07",
+        "entry_price": 7431.85,
+        "exit_price": 7589.51,
+        "net_pnl": 218.87932825489588,
+        "trade_return_pct": 1.7340844385548726,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-04-23",
+        "exit_date": "2026-04-27",
+        "entry_price": 7984.57,
+        "exit_price": 7893.99,
+        "net_pnl": -193.8249007378381,
+        "trade_return_pct": -1.509414727112346,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-06-16",
+        "exit_date": "2026-06-18",
+        "entry_price": 8269.39,
+        "exit_price": 8434.32,
+        "net_pnl": 203.31952922541677,
+        "trade_return_pct": 1.607619961179907,
+        "holding_days": 2
+      },
+      {
+        "entry_date": "2026-08-31",
+        "exit_date": "2026-09-01",
+        "entry_price": 9142.93,
+        "exit_price": 9210.79,
+        "net_pnl": 46.27722443170387,
+        "trade_return_pct": 0.36011840613239254,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-11-02",
+        "exit_date": "2026-11-05",
+        "entry_price": 9584.12,
+        "exit_price": 9680.94,
+        "net_pnl": 80.87628922717158,
+        "trade_return_pct": 0.6271018292290931,
+        "holding_days": 3
+      },
+      {
+        "entry_date": "2026-11-06",
+        "exit_date": "2026-11-09",
+        "entry_price": 9601.05,
+        "exit_price": 9540.9,
+        "net_pnl": -130.21799127296435,
+        "trade_return_pct": -1.003397184014887,
+        "holding_days": 1
+      },
+      {
+        "entry_date": "2026-11-10",
+        "exit_date": "2026-11-16",
+        "entry_price": 9631.69,
+        "exit_price": 9916.31,
+        "net_pnl": 329.48036168886756,
+        "trade_return_pct": 2.564549751748957,
+        "holding_days": 3
+      }
+    ]
+  }
+}

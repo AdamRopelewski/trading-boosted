@@ -1,0 +1,4 @@
+seed,is_best_val,val_sharpe,val_exposure_pct,final_capital_gross,total_return_gross_pct,final_capital_net_belka,total_return_net_belka_pct,cagr_pct,sharpe_ratio,sortino_ratio,max_drawdown_pct,calmar_ratio,n_orders,n_round_trips,exposure_pct,win_rate_pct,profit_factor,total_commission_pln,total_tax_belka_pln
+42,False,-0.611,56.09,11576.2,15.76,11020.54,10.21,5.17,0.441,0.641,-17.72,0.292,167,83,37.77,53.01,1.244,3262.05,510.99
+123,False,-0.179,68.06,13590.78,35.91,12551.25,25.51,11.15,0.718,1.046,-18.24,0.611,131,65,60.71,56.92,1.786,2577.82,913.29
+777,True,0.148,49.3,13294.51,32.95,12538.15,25.38,10.31,1.109,1.76,-7.78,1.325,105,52,21.7,67.31,2.105,2164.89,698.16
