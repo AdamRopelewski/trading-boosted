@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+catboost_info/
+*.pyc
+.ipynb_checkpoints/
+.python-version
