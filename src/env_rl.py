@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from typing import Literal
+
 import gymnasium as gym
 import numpy as np
 from gymnasium import spaces
@@ -19,6 +21,8 @@ class TradingEnv(gym.Env):
         closes: np.ndarray,
         commission_rate: float = 0.0019,
         reward_scale: float = 100.0,
+        reward_mode: Literal["log_return", "drawdown_penalty"] = "log_return",
+        dd_penalty_coef: float = 0.5,
         initial_capital: float = 10_000.0,
         random_start: bool = False,
         max_episode_steps: int | None = None,
@@ -34,6 +38,8 @@ class TradingEnv(gym.Env):
         self.closes = np.asarray(closes, dtype=np.float64)
         self.commission_rate = float(commission_rate)
         self.reward_scale = float(reward_scale)
+        self.reward_mode = reward_mode
+        self.dd_penalty_coef = float(dd_penalty_coef)
         self.initial_capital = float(initial_capital)
         self.random_start = bool(random_start)
         self.max_episode_steps = max_episode_steps
@@ -53,6 +59,7 @@ class TradingEnv(gym.Env):
         self.cash = self.initial_capital
         self.units = 0.0
         self.equity = self.initial_capital
+        self.peak_equity = self.initial_capital
         self.entry_price = 0.0
 
     def _get_obs(self) -> np.ndarray:
@@ -79,12 +86,14 @@ class TradingEnv(gym.Env):
         self.cash = self.initial_capital
         self.units = 0.0
         self.equity = self.initial_capital
+        self.peak_equity = self.initial_capital
         self.entry_price = 0.0
         return self._get_obs(), {"equity": self.equity, "pos": self.pos}
 
     def step(self, action: int) -> tuple[np.ndarray, float, bool, bool, dict]:
         target_pos = int(action)
         prev_equity = self.equity
+        prev_dd = max(0.0, 1.0 - prev_equity / max(self.peak_equity, 1e-8))
         next_t = self.t + 1
         exec_price = float(self.opens[next_t])
 
@@ -103,7 +112,15 @@ class TradingEnv(gym.Env):
 
         self.t = next_t
         new_equity = float(self.cash + self.units * self.closes[self.t])
-        reward = float(self.reward_scale * np.log(max(new_equity, 1e-8) / max(prev_equity, 1e-8)))
+        self.peak_equity = max(self.peak_equity, new_equity)
+        new_dd = max(0.0, 1.0 - new_equity / max(self.peak_equity, 1e-8))
+        dd_increase = max(0.0, new_dd - prev_dd)
+
+        log_ret = float(np.log(max(new_equity, 1e-8) / max(prev_equity, 1e-8)))
+        if self.reward_mode == "drawdown_penalty":
+            reward = float(self.reward_scale * (log_ret - self.dd_penalty_coef * dd_increase))
+        else:
+            reward = float(self.reward_scale * log_ret)
         self.equity = new_equity
 
         terminated = bool(self.t >= self.end_t)

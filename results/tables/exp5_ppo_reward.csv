@@ -1,0 +1,3 @@
+reward_mode,n_seeds,best_val_seed,mean_gross_pln,std_gross_pln,mean_net_belka_pln,mean_sharpe,std_sharpe,mean_max_dd_pct,std_max_dd_pct,mean_exposure_pct,mean_round_trips,best_val_gross_pln,best_val_sharpe,best_val_max_dd_pct
+PPO (log_return),5,1024,13686.74,1991.85,12757.57,0.807,0.307,-15.37,4.46,49.42,68.2,13001.71,0.625,-14.91
+PPO (drawdown_penalty),5,123,12787.31,2034.94,12137.13,0.676,0.313,-11.92,3.16,34.26,50.4,13361.17,0.728,-14.59

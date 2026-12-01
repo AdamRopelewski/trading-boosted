@@ -16,7 +16,7 @@ Benchmark porównujący algorytmy **uczenia nadzorowanego (`LogisticRegression`/
   - `Validation`: `2022-01-03` → `2023-12-29` (`501` sesji — Optuna, progi $\tau$, histereza $\delta$, `min_hold`, seed PPO),
   - `Test`: `2024-01-02` → `2026-11-27` (`728` sesji — końcowa symulacja `10 000 PLN`).
 - **Symulacja portfela:** `Long-Only` (`0` = gotówka, `1` = `100%` WIG20TR), egzekucja `Close_t → Open_{t+1}`, prowizja GPW `0.19%`, podatek Belki `19%`.
-- **Eksperymenty (1–4):** główny benchmark 6 strategii, wrażliwość na prowizję i podatek Belki, luka nocna (`Close_t` vs `Open_{t+1}`), redukcja overtradingu (histereza vs `min_hold`).
+- **Eksperymenty (1–5):** główny benchmark 6 strategii, wrażliwość na prowizję i podatek Belki, luka nocna (`Close_t` vs `Open_{t+1}`), redukcja overtradingu (histereza vs `min_hold`), funkcja nagrody w PPO (`log_return` vs `drawdown_penalty` na 5 seedach).
 
 ---
 

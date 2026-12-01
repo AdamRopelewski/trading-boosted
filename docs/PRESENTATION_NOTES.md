@@ -6,7 +6,7 @@
 
 ## 1. Streszczenie projektu (max 100 słów)
 
-Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`, `LightGBM`, `CatBoost`) i uczenia ze wzmocnieniem (`PPO`) w symulacji dziennego inwestowania **10 000 PLN** na indeksie **WIG20TR** (`2013–2026`). Dane oczyszczono z `1 991` płaskich świec sprzed `2012-12-03`, uzupełniono `3` braki wolumenu z `WIG20` i zsynchronizowano zmienne makro bez przecieku stref czasowych. Na okresie testowym (`2024–2026`, `Open_{t+1}`, prowizja `0.19%`, podatek Belki `19%`) najwyższy kapitał uzyskał `Buy & Hold` (`20 134 PLN`), najniższe obsunięcie `PPO` (`-7.78%`), a histereza podniosła wyniki wszystkich 3 modeli nadzorowanych: `LogisticRegression` do `18 207 PLN` (`Sharpe 1.150`) i `LightGBM` do `18 101 PLN` (`Sharpe 1.157`).
+Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`, `LightGBM`, `CatBoost`) i uczenia ze wzmocnieniem (`PPO`) w symulacji dziennego inwestowania **10 000 PLN** na indeksie **WIG20TR** (`2013–2026`). Dane oczyszczono z `1 991` płaskich świec sprzed `2012-12-03`, uzupełniono `3` braki wolumenu z `WIG20` i zsynchronizowano zmienne makro bez przecieku stref czasowych. Na okresie testowym (`2024–2026`, `Open_{t+1}`, prowizja `0.19%`, podatek Belki `19%`) najwyższy kapitał uzyskał `Buy & Hold` (`20 134 PLN`), histereza podniosła wszystkie 3 modele nadzorowane (`LogReg 18 207 PLN`, `LightGBM 18 101 PLN / Sharpe 1.157`), a kara za drawdown w PPO obniżyła średnie obsunięcie z `-15.37%` do `-11.92%` (5 seedów).
 
 ---
 
@@ -48,7 +48,7 @@ Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`
 5. **Stacjonarne cechy i rozgrzewka (`warm-up`):**
    - Wygenerowano **46 cech** w 6 grupach: opóźnione log-zwroty (A), trend/momentum `SMA`/`EMA`/`RSI`/`MACD`/`Bollinger` (B), zmienność i budowa świec `ATR`/`hl_range`/`overnight_gap`/cienie (C), stacjonarny wolumen i `OBV - SMA20(OBV)` (D), cykliczny kalendarz `sin/cos` (E), kontekst makro (F).
    - Odrzucono początkowe **199 sesji** rozgrzewkowych dla `SMA200`. Zbiór końcowy liczy **3 293 sesje** (`2013-09-24` → `2026-11-27`, `0` wartości `NaN` i `inf`).
-   - **Weryfikacja (`tests/test_no_leakage.py`):** `5/5` testów `pytest` zaliczonych (*Future Perturbation*, *Same-Day Macro*, księgowość prowizji/Belki, luka nocna, histereza).
+   - **Weryfikacja (`tests/test_no_leakage.py`):** `7/7` testów `pytest` zaliczonych (*Future Perturbation*, *Same-Day Macro*, księgowość prowizji/Belki, luka nocna, histereza, `min_hold`, kara za drawdown w RL).
 
 ### 3.3. Chronologiczny podział zbioru
 
@@ -69,7 +69,7 @@ Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`
   - `LogisticRegression`: `C = 0.001`, $\tau = 0.475$.
   - `LightGBM`: `Optuna` (25 prób), `max_depth=5`, `num_leaves=18`, `min_child_samples=118`, `lr=0.0497`, `reg_lambda=1.57`, `best_iteration=5`, $\tau = 0.485$.
   - `CatBoost`: `Optuna` (20 prób), `depth=5`, `l2_leaf_reg=12.38`, `lr=0.0714`, `best_iteration=61`, $\tau = 0.4469$.
-  - `PPO` (`Stable-Baselines3` + `Gymnasium TradingEnv`): sieć MLP `[64, 64]`, nagroda `100 * ln(V_{t+1}/V_t)` z prowizją `0.19%`, okna startowe `504` dni, `60 000` kroków, 3 seedy (`42, 123, 777`). Seed `777` wygrał walidację (`Val Sharpe = 0.148`).
+  - `PPO` (`Stable-Baselines3` + `Gymnasium TradingEnv`): sieć MLP `[64, 64]`, nagroda `100 * ln(V_{t+1}/V_t)` z prowizją `0.19%` (oraz wariant z karą za drawdown `-0.5 * ΔDD`), okna startowe `504` dni, `60 000` kroków, **5 seedów (`42, 123, 777, 1024, 2025`)**. Seed `1024` wygrał walidację dla `log_return` (`Val Sharpe = 0.621`), a seed `123` dla `drawdown_penalty` (`Val Sharpe = 0.227`).
 
 ---
 
@@ -84,13 +84,15 @@ Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`
 | **LogisticRegression** | 14 729.80 | +47.30% | 13 529.10 | 14.28% | 0.785 | 1.138 | -16.76% | 0.852 | 70 | 86.0% | 65.7% | 3 150.09 | 1 049.57 |
 | **LightGBM** | 14 761.80 | +47.62% | 13 643.80 | 14.36% | 0.808 | 1.192 | -13.39% | 1.072 | 106 | 77.8% | 60.4% | 4 609.95 | 986.56 |
 | **CatBoost** | 11 617.70 | +16.18% | 11 204.20 | 5.30% | 0.373 | 0.524 | -14.67% | 0.361 | 103 | 77.3% | 57.3% | 4 091.46 | 377.11 |
-| **PPO (seed 777)** | 13 294.50 | +32.95% | 12 538.10 | 10.31% | **1.109** | **1.760** | **-7.78%** | **1.325** | 52 | 21.7% | **67.3%** | 2 164.89 | 698.16 |
+| **PPO (seed 1024)** | 13 001.71 | +30.02% | 12 295.90 | 9.47% | 0.625 | 0.896 | -14.91% | 0.635 | 79 | 61.0% | 62.0% | 3 226.35 | 635.91 |
 
-- **PPO (średnia ± odch. std. z 3 seedów: `42, 123, 777`):**
-  - Seed `42`: `11 576.20 PLN` brutto (`Sharpe 0.441`, `Max DD -17.72%`, `83` transakcje).
-  - Seed `123`: `13 590.80 PLN` brutto (`Sharpe 0.718`, `Max DD -18.24%`, `65` transakcji).
-  - Seed `777`: `13 294.50 PLN` brutto (`Sharpe 1.109`, `Max DD -7.78%`, `52` transakcje).
-  - Łącznie: brutto `12 820.50 ± 1 087.73 PLN`, netto `12 036.65 ± 880.00 PLN`, Sharpe `0.756 ± 0.336`, Max DD `-14.58 ± 5.89%`.
+- **PPO `log_return` (5 seedów: `42, 123, 777, 1024, 2025`):**
+  - Seed `42`: `11 576 PLN` brutto (`Sharpe 0.441`, `Max DD -17.72%`, `83` transakcje).
+  - Seed `123`: `13 591 PLN` brutto (`Sharpe 0.718`, `Max DD -18.24%`, `65` transakcji).
+  - Seed `777`: `13 295 PLN` brutto (`Sharpe 1.109`, `Max DD -7.78%`, `52` transakcje).
+  - Seed `1024` *(wybrany na Val, Val Sharpe `0.621`)*: `13 002 PLN` brutto (`Sharpe 0.625`, `Max DD -14.91%`, `79` transakcji).
+  - Seed `2025`: `16 971 PLN` brutto (`Sharpe 1.140`, `Max DD -18.20%`, `62` transakcje).
+  - **Średnia ± odch. std. (5 seedów):** brutto `13 686.74 ± 1 991.85 PLN`, netto `12 757.57 PLN`, Sharpe `0.807 ± 0.307`, Max DD `-15.37 ± 4.46%`.
 
 ### 5.2. Metryki ML: Klasyfikacja vs Regresja
 
@@ -112,7 +114,7 @@ Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`
 | **LogisticRegression** | 19 255.00 | 16 722.80 | 14 729.80 | 13 529.10 | -4 525.20 PLN | 1.264 → 0.785 | 70 |
 | **LightGBM** | **22 125.80** | **17 881.10** | 14 761.80 | 13 643.80 | **-7 363.94 PLN** | 1.556 → 0.808 | 106 |
 | **CatBoost** | 17 215.80 | 13 996.80 | 11 617.70 | 11 204.20 | -5 598.13 PLN | 1.113 → 0.373 | 103 |
-| **PPO** | 16 229.80 | 14 612.10 | 13 294.50 | 12 538.10 | -2 935.30 PLN | **1.846** → 1.109 | 52 |
+| **PPO** | 17 587.30 | 15 001.90 | 13 001.70 | 12 295.90 | -4 585.63 PLN | 1.249 → 0.625 | 79 |
 
 ### 5.4. Eksperyment 3 — Luka nocna (`Close_t` vs `Open_{t+1}`, prowizja `0.19%`)
 
@@ -123,7 +125,7 @@ Projekt porównuje algorytmy uczenia nadzorowanego (`LogisticRegression`/`Ridge`
 | **LogisticRegression** | 13 738.00 | 14 729.80 | -991.80 PLN | 0.657 → 0.785 |
 | **LightGBM** | 15 649.30 | 14 761.80 | +887.50 PLN | 0.910 → 0.808 |
 | **CatBoost** | 11 951.20 | 11 617.70 | +333.45 PLN | 0.427 → 0.373 |
-| **PPO** | 12 682.80 | 13 294.50 | -611.76 PLN | 0.907 → 1.109 |
+| **PPO** | 12 987.50 | 13 001.70 | -14.22 PLN | 0.615 → 0.625 |
 
 ### 5.5. Eksperyment 4 — Redukcja nadmiernego obrotu (Histereza vs `min_hold`)
 
@@ -143,9 +145,18 @@ Eksperyment 2 wykazał, że modele nadzorowane generują silny sygnał bez koszt
 **Rezultaty ablacji:**
 - **Obie metody poprawiły wynik wszystkich 3 modeli (3/3)** pod względem kapitału brutto, netto po podatku Belki oraz Sharpe Ratio.
 - **Histereza wygrała z `min_hold` na każdym modelu** zarówno zyskiem, jak i kontrolą obsunięć: `min_hold` blokuje wyjście w trakcie gwałtownego spadku (zwiększając Max DD `LightGBM` z `-13.39%` do `-17.28%` oraz `CatBoost` z `-14.67%` do `-17.49%`), podczas gdy histereza zamyka pozycję natychmiast po wyraźnym spadku $P(\text{up}) < \tau - \delta$ (obniżając Max DD we wszystkich 3 modelach).
-- Po dodaniu histerezy **`LogisticRegression` (`18 207 PLN`, `Sharpe 1.150`)** i **`LightGBM` (`18 101 PLN`, `Sharpe 1.157`)** wyraźnie pokonały regułę `SMA20 > SMA50` (`16 415 PLN`, `Sharpe 1.036`) oraz bazowe `PPO` (`13 295 PLN`, `Sharpe 1.109`).
+- Po dodaniu histerezy **`LogisticRegression` (`18 207 PLN`, `Sharpe 1.150`)** i **`LightGBM` (`18 101 PLN`, `Sharpe 1.157`)** wyraźnie pokonały regułę `SMA20 > SMA50` (`16 415 PLN`, `Sharpe 1.036`) oraz bazowe `PPO` (`13 002 PLN`, `Sharpe 0.625`).
 
-### 5.6. Top 10 cech (`LightGBM` + `CatBoost`)
+### 5.6. Eksperyment 5 — Funkcja nagrody w PPO (`log_return` vs `drawdown_penalty`, 5 seedów)
+
+| Wariant nagrody | Śr. brutto [PLN] | Śr. netto Belka [PLN] | Śr. Sharpe | Śr. Max DD | Śr. ekspozycja | Śr. transakcje | Najlepszy na Val (Test brutto / Sharpe / Max DD) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **PPO (`log_return`)** | **13 687 ± 1 992** | **12 758** | **0.807 ± 0.307** | -15.37 ± 4.46% | 49.4% | 68.2 | seed `1024`: `13 002 PLN` / `0.625` / `-14.91%` |
+| **PPO (`drawdown_penalty`)** | 12 787 ± 2 035 | 12 137 | 0.676 ± 0.313 | **-11.92 ± 3.16%** | 34.3% | **50.4** | seed `123`: **`13 361 PLN`** / **`0.728`** / **`-14.59%`** |
+
+- Dodanie kary za pogłębianie obsunięcia (`-0.5 · ΔDD`) zmniejszyło średni `Max DD` z `-15.37%` do **`-11.92%`** (poprawa na 4 z 5 seedów), obniżyło średnią liczbę transakcji z `68.2` do **`50.4`** i dało lepszy wynik modelu wybranego na walidacji (`13 361 PLN`, `Sharpe 0.728`).
+
+### 5.7. Top 10 cech (`LightGBM` + `CatBoost`)
 
 `hl_range` (`8.85%`), `lower_shadow` (`7.53%`), `vix_level` (`6.03%`), `co_return` (`4.99%`), `ret_1d_lag2` (`4.32%`), `spx_ret_1d` (`3.56%`), `atr_14_norm` (`3.47%`), `ret_1d` (`3.37%`), `usdpln_ret_1d` (`3.10%`), `ret_1d_lag1` (`3.09%`).
 
@@ -155,7 +166,7 @@ Eksperyment 2 wykazał, że modele nadzorowane generują silny sygnał bez koszt
 
 1. **Koszty transakcyjne determinują wynik aktywnego ML:** przy `0%` prowizji `LightGBM` (`22 126 PLN`) przewyższył `Buy & Hold` (`20 173 PLN`). Doliczenie prowizji `0.19%` obniżyło wynik `LightGBM` o `7 364 PLN` przy `106` transakcjach.
 2. **Histereza skutecznie naprawia nadmierny obrót we wszystkich 3 modelach nadzorowanych:** zamrożenie środka na $\tau$ i dodanie umiarkowanego bufora $\pm\delta$ zwiększyło zysk i Sharpe dla `LogisticRegression` (`+3 478 PLN`, `18 207 PLN`, `Sharpe 1.150`), `LightGBM` (`+3 339 PLN`, `18 101 PLN`, `Sharpe 1.157`) i `CatBoost` (`+1 940 PLN`, `13 558 PLN`, `Sharpe 0.656`), przewyższając metodę `min_hold` pod względem zysku, Sharpe i Max DD.
-3. **Przewaga `PPO` w kontroli ryzyka:** `PPO` utrzymało najniższe obsunięcie kapitału (`-7.78%` wobec `-15.58%` dla `Buy & Hold`) i najwyższy `Win Rate` (`67.3%`). Rozrzut wyników między seedami (`Sharpe` od `0.441` do `1.109`) potwierdza konieczność wielokrotnych uruchomień w RL.
+3. **Wariancja i sterowanie ryzykiem w `PPO`:** na 5 seedach rozrzut `PPO (log_return)` jest duży (`Sharpe` od `0.441` do `1.140`, `Max DD` od `-7.78%` do `-18.24%`), co potwierdza konieczność wielokrotnych uruchomień w RL. Dodanie kary za obsunięcie (`drawdown_penalty`, `-0.5 · ΔDD`) obniżyło średni `Max DD` z `-15.37%` do **`-11.92%`** (poprawa na 4/5 seedów) oraz ograniczyło średnią liczbę transakcji z `68.2` do **`50.4`**.
 4. **Klasyfikacja przewyższa regresję na dziennych zwrotach:** bezpośrednia regresja log-zwrotu uzyskała ujemne $R^2$ (`-0.0045` do `-0.0155`), natomiast klasyfikacja kierunku osiągnęła dodatnie `IC` (`+0.062` do `+0.064`) i wyraźnie lepsze wyniki finansowe.
 5. **Efekt podatkowy:** pasywne `Buy & Hold` płaci podatek Belki jednorazowo przy likwidacji, zachowując pełny procent składany przez cały okres `2024–2026`.
 
@@ -171,8 +182,8 @@ Eksperyment 2 wykazał, że modele nadzorowane generują silny sygnał bez koszt
    - Wskaźniki makro obliczono na natywnych kalendarzach poszczególnych rynków i dołączono do GPW przez `merge_asof(..., allow_exact_matches=False)`, dopuszczając wyłącznie dni ściśle wcześniejsze (`< t`). Brak przecieku zweryfikowano testem *Future Perturbation*.
 4. **Jak działa histereza progu decyzyjnego i dlaczego wypadła lepiej niż `min_hold`?**
    - Histereza wymaga przekroczenia $\tau + \delta$ do wejścia i spadku poniżej $\tau - \delta$ do wyjścia, co poprawiło wszystkie 3 modele (`LogisticRegression` `+3 478 PLN`, `LightGBM` `+3 339 PLN`, `CatBoost` `+1 940 PLN`) i obniżyło Max DD. `min_hold` również poprawił zysk, ale blokując sprzedaż w trakcie gwałtownych spadków pogorszył Max DD (`LightGBM` `-17.28%`, `CatBoost` `-17.49%`).
-5. **Czym różni się podejście GBDT od `PPO` w kwestii kosztów transakcyjnych?**
-   - GBDT optymalizuje funkcję straty predykcji kierunku bez uwzględnienia prowizji, więc wymaga zewnętrznego mechanizmu ograniczania obrotu (histerezy). `PPO` optymalizuje politykę bezpośrednio na nagrodzie pomniejszonej o prowizję `0.19%` wewnątrz środowiska `TradingEnv`.
+5. **Czym różni się podejście GBDT od `PPO` w kwestii kosztów transakcyjnych i ryzyka?**
+   - GBDT optymalizuje funkcję straty predykcji kierunku bez uwzględnienia prowizji, więc wymaga zewnętrznego mechanizmu ograniczania obrotu (histerezy). `PPO` optymalizuje politykę bezpośrednio na nagrodzie wewnątrz środowiska `TradingEnv` — uwzględniając prowizję `0.19%` oraz (w wariancie `drawdown_penalty`) karę za pogłębianie obsunięcia `-0.5 · ΔDD`, co obniżyło średni `Max DD` z `-15.37%` do `-11.92%`.
 
 ---
 
@@ -190,10 +201,11 @@ Eksperyment 2 wykazał, że modele nadzorowane generują silny sygnał bez koszt
 
 - Interaktywny dashboard offline: `results/dashboard.html`
 - Wykresy PNG (300 DPI) w `results/plots/`:
-  - `01_equity_curves.png` — krzywe kapitału 6 strategii + pasmo 3 seedów PPO
+  - `01_equity_curves.png` — krzywe kapitału 6 strategii + pasmo 5 seedów PPO
   - `02_drawdowns.png` — obsunięcia kapitału (Drawdown %)
   - `03_costs_and_belka.png` — wrażliwość na prowizje i podatek Belki
   - `04_execution_gap.png` — porównanie `Close_t` vs `Open_{t+1}`
   - `05_feature_importance.png` — Top 15 cech (`LightGBM` vs `CatBoost`)
   - `06_trades_overlay.png` — sygnały `KUP / SPRZEDAJ` na WIG20TR
-  - `07_hysteresis_ablation.png` — ablacja histerezy (kapitał + liczba transakcji)
+  - `07_hysteresis_ablation.png` — ablacja histerezy i `min_hold` (kapitał + liczba transakcji)
+  - `08_ppo_reward_ablation.png` — funkcja nagrody w PPO (`log_return` vs `drawdown_penalty`, 5 seedów)

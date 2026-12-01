@@ -150,3 +150,21 @@ def test_min_hold_days_enforces_minimum_holding_period() -> None:
     # With min_hold_days=3: enters at idx 1 (day1), holds idx 2 (day2), holds idx 3 (day3), exits idx 4 (0), re-enters idx 5 (day1), holds 6, 7, exits 8
     sig_mh = apply_min_hold_signals(raw, min_hold_days=3)
     assert sig_mh.tolist() == [0, 1, 1, 1, 0, 1, 1, 1, 0]
+
+
+def test_rl_drawdown_penalty_reward_mode() -> None:
+    """drawdown_penalty reward mode yields strictly lower reward on a drawdown step than log_return."""
+    from src.env_rl import TradingEnv
+
+    X = np.zeros((3, 4), dtype=np.float32)
+    opens = np.array([100.0, 100.0, 100.0])
+    closes = np.array([100.0, 90.0, 90.0])
+
+    env_log = TradingEnv(X, opens, closes, commission_rate=0.0, reward_mode="log_return")
+    env_dd = TradingEnv(X, opens, closes, commission_rate=0.0, reward_mode="drawdown_penalty", dd_penalty_coef=0.5)
+    env_log.reset(seed=0)
+    env_dd.reset(seed=0)
+
+    _, r_log, _, _, _ = env_log.step(1)
+    _, r_dd, _, _, _ = env_dd.step(1)
+    assert r_dd < r_log

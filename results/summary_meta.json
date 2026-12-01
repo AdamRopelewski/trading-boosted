@@ -85,16 +85,60 @@
       }
     }
   },
-  "ppo_best_seed": 777,
+  "ppo_seeds": [
+    42,
+    123,
+    777,
+    1024,
+    2025
+  ],
+  "ppo_best_seed": 1024,
   "ppo_mean_std": {
-    "strategy": "PPO (3-seed mean ± std)",
-    "final_capital_gross": "12820.50 ± 1087.73",
-    "final_capital_net_belka": "12036.65 ± 880.00",
-    "sharpe_ratio": "0.756 ± 0.336",
-    "max_drawdown_pct": "-14.58 ± 5.89",
-    "exposure_pct": "40.06 ± 19.61",
-    "n_round_trips": "66.7 ± 15.6"
+    "strategy": "PPO (5-seed mean ± std)",
+    "final_capital_gross": "13686.74 ± 1991.85",
+    "final_capital_net_belka": "12757.57 ± 1597.57",
+    "sharpe_ratio": "0.807 ± 0.307",
+    "max_drawdown_pct": "-15.37 ± 4.46",
+    "exposure_pct": "49.42 ± 18.96",
+    "n_round_trips": "68.2 ± 12.7"
   },
+  "ppo_dd_best_seed": 123,
+  "ppo_reward_ablation": [
+    {
+      "reward_mode": "PPO (log_return)",
+      "n_seeds": 5,
+      "best_val_seed": 1024,
+      "mean_gross_pln": 13686.74,
+      "std_gross_pln": 1991.85,
+      "mean_net_belka_pln": 12757.57,
+      "mean_sharpe": 0.807,
+      "std_sharpe": 0.307,
+      "mean_max_dd_pct": -15.37,
+      "std_max_dd_pct": 4.46,
+      "mean_exposure_pct": 49.42,
+      "mean_round_trips": 68.2,
+      "best_val_gross_pln": 13001.71,
+      "best_val_sharpe": 0.625,
+      "best_val_max_dd_pct": -14.91
+    },
+    {
+      "reward_mode": "PPO (drawdown_penalty)",
+      "n_seeds": 5,
+      "best_val_seed": 123,
+      "mean_gross_pln": 12787.31,
+      "std_gross_pln": 2034.94,
+      "mean_net_belka_pln": 12137.13,
+      "mean_sharpe": 0.676,
+      "std_sharpe": 0.313,
+      "mean_max_dd_pct": -11.92,
+      "std_max_dd_pct": 3.16,
+      "mean_exposure_pct": 34.26,
+      "mean_round_trips": 50.4,
+      "best_val_gross_pln": 13361.17,
+      "best_val_sharpe": 0.728,
+      "best_val_max_dd_pct": -14.59
+    }
+  ],
   "classifiers": {
     "LogisticRegression": {
       "threshold": 0.475,

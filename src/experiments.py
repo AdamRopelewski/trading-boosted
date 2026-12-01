@@ -24,7 +24,7 @@ from src.models_supervised import (
 INITIAL_CAPITAL = 10_000.0
 DEFAULT_COMMISSION = 0.0019
 BELKA_TAX = 0.19
-PPO_SEEDS = (42, 123, 777)
+PPO_SEEDS = (42, 123, 777, 1024, 2025)
 
 
 def _extract_order_markers(
@@ -89,16 +89,29 @@ def main() -> None:
         splits, feature_cols, commission_rate=DEFAULT_COMMISSION, seed=42
     )
 
-    print("3. Training PPO agent across 3 seeds on CPU...")
+    print(f"3. Training PPO agent across {len(PPO_SEEDS)} seeds (log_return & drawdown_penalty) on CPU...")
     ppo_suite = train_and_evaluate_ppo(
         splits,
         feature_cols,
         seeds=PPO_SEEDS,
         total_timesteps=60_000,
         commission_rate=DEFAULT_COMMISSION,
+        reward_mode="log_return",
     )
     for sr in ppo_suite.all_seeds:
         sr.model.save(models_dir / f"ppo_seed_{sr.seed}.zip")
+
+    ppo_dd_suite = train_and_evaluate_ppo(
+        splits,
+        feature_cols,
+        seeds=PPO_SEEDS,
+        total_timesteps=60_000,
+        commission_rate=DEFAULT_COMMISSION,
+        reward_mode="drawdown_penalty",
+        dd_penalty_coef=0.5,
+    )
+    for sr in ppo_dd_suite.all_seeds:
+        sr.model.save(models_dir / f"ppo_dd_seed_{sr.seed}.zip")
 
     # Assemble the 6 core strategies' Test signals
     strategy_signals: dict[str, np.ndarray] = {
@@ -165,7 +178,7 @@ def main() -> None:
     ppo_seeds_df.to_csv(tables_dir / "ppo_seeds.csv", index=False)
 
     ppo_mean_row = {
-        "strategy": "PPO (3-seed mean ± std)",
+        "strategy": f"PPO ({len(PPO_SEEDS)}-seed mean ± std)",
         "final_capital_gross": f"{ppo_seeds_df['final_capital_gross'].mean():.2f} ± {ppo_seeds_df['final_capital_gross'].std(ddof=1):.2f}",
         "final_capital_net_belka": f"{ppo_seeds_df['final_capital_net_belka'].mean():.2f} ± {ppo_seeds_df['final_capital_net_belka'].std(ddof=1):.2f}",
         "sharpe_ratio": f"{ppo_seeds_df['sharpe_ratio'].mean():.3f} ± {ppo_seeds_df['sharpe_ratio'].std(ddof=1):.3f}",
@@ -383,13 +396,61 @@ def main() -> None:
         )
     exp4_df = pd.DataFrame(exp4_rows)
     exp4_df.to_csv(tables_dir / "exp4_hysteresis.csv", index=False)
+
+    # --- Experiment 5: PPO Reward Shaping Ablation (log_return vs drawdown_penalty, 5 seeds) ---
+    print("8. Running Experiment 5: PPO Reward Shaping Ablation (log_return vs drawdown_penalty)...")
+    ppo_dd_rows: list[dict] = []
+    for sr in ppo_dd_suite.all_seeds:
+        ppo_dd_rows.append(
+            {
+                "seed": sr.seed,
+                "is_best_val": sr.seed == ppo_dd_suite.best_seed,
+                "val_sharpe": round(sr.val_sharpe, 3),
+                "val_exposure_pct": round(sr.val_exposure_pct, 2),
+                **sr.test_backtest.metrics,
+            }
+        )
+    ppo_dd_df = pd.DataFrame(ppo_dd_rows)
+    ppo_dd_df.to_csv(tables_dir / "ppo_dd_seeds.csv", index=False)
+
+    exp5_rows: list[dict] = []
+    for label, sdf, best_seed in [
+        ("PPO (log_return)", ppo_seeds_df, ppo_suite.best_seed),
+        ("PPO (drawdown_penalty)", ppo_dd_df, ppo_dd_suite.best_seed),
+    ]:
+        best_r = sdf[sdf["seed"] == best_seed].iloc[0]
+        exp5_rows.append(
+            {
+                "reward_mode": label,
+                "n_seeds": len(sdf),
+                "best_val_seed": int(best_seed),
+                "mean_gross_pln": round(float(sdf["final_capital_gross"].mean()), 2),
+                "std_gross_pln": round(float(sdf["final_capital_gross"].std(ddof=1)), 2),
+                "mean_net_belka_pln": round(float(sdf["final_capital_net_belka"].mean()), 2),
+                "mean_sharpe": round(float(sdf["sharpe_ratio"].mean()), 3),
+                "std_sharpe": round(float(sdf["sharpe_ratio"].std(ddof=1)), 3),
+                "mean_max_dd_pct": round(float(sdf["max_drawdown_pct"].mean()), 2),
+                "std_max_dd_pct": round(float(sdf["max_drawdown_pct"].std(ddof=1)), 2),
+                "mean_exposure_pct": round(float(sdf["exposure_pct"].mean()), 2),
+                "mean_round_trips": round(float(sdf["n_round_trips"].mean()), 1),
+                "best_val_gross_pln": round(float(best_r["final_capital_gross"]), 2),
+                "best_val_sharpe": round(float(best_r["sharpe_ratio"]), 3),
+                "best_val_max_dd_pct": round(float(best_r["max_drawdown_pct"]), 2),
+            }
+        )
+    exp5_df = pd.DataFrame(exp5_rows)
+    exp5_df.to_csv(tables_dir / "exp5_ppo_reward.csv", index=False)
+
     equity_curves.to_csv(results_dir / "equity_curves.csv", index=False)
 
     # Save metadata summary JSON
     summary_meta = {
         "audit": full_audit,
+        "ppo_seeds": list(PPO_SEEDS),
         "ppo_best_seed": ppo_suite.best_seed,
         "ppo_mean_std": ppo_mean_row,
+        "ppo_dd_best_seed": ppo_dd_suite.best_seed,
+        "ppo_reward_ablation": exp5_rows,
         "classifiers": {
             k: {
                 "threshold": v.threshold,
@@ -423,7 +484,7 @@ def main() -> None:
 
     print("\n=== EXP 1: MAIN BENCHMARK (2024-2026, next_open, 0.19% fee) ===")
     print(tabulate(exp1_df, headers="keys", tablefmt="github", showindex=False))
-    print("\n=== PPO 3-SEED STABILITY ===")
+    print(f"\n=== PPO {len(PPO_SEEDS)}-SEED STABILITY ===")
     print(tabulate(ppo_seeds_df, headers="keys", tablefmt="github", showindex=False))
     print("\n=== ML METRICS (CLASSIFICATION) ===")
     print(tabulate(ml_df, headers="keys", tablefmt="github", showindex=False))
@@ -433,8 +494,12 @@ def main() -> None:
     print(tabulate(exp2_df, headers="keys", tablefmt="github", showindex=False))
     print("\n=== EXP 3: EXECUTION GAP (Close_t vs Open_{t+1}) ===")
     print(tabulate(exp3_df, headers="keys", tablefmt="github", showindex=False))
-    print("\n=== EXP 4: HYSTERESIS ABLATION (Single Threshold vs Deadband) ===")
+    print("\n=== EXP 4: HYSTERESIS & MIN-HOLD ABLATION ===")
     print(tabulate(exp4_df, headers="keys", tablefmt="github", showindex=False))
+    print("\n=== EXP 5: PPO REWARD SHAPING (5 SEEDS: log_return vs drawdown_penalty) ===")
+    print(tabulate(exp5_df, headers="keys", tablefmt="github", showindex=False))
+    print("\n=== PPO DRAWDOWN-PENALTY SEEDS ===")
+    print(tabulate(ppo_dd_df, headers="keys", tablefmt="github", showindex=False))
     print("\n=== TOP 10 FEATURES (Mean Normalized Importance) ===")
     print(tabulate(fi_df.head(10), headers="keys", tablefmt="github", showindex=False))
 

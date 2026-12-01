@@ -67,9 +67,11 @@ def rollout_ppo_signals(
 def train_and_evaluate_ppo(
     splits: dict[str, pd.DataFrame],
     feature_cols: list[str],
-    seeds: tuple[int, ...] = (42, 123, 777),
+    seeds: tuple[int, ...] = (42, 123, 777, 1024, 2025),
     total_timesteps: int = 60_000,
     commission_rate: float = 0.0019,
+    reward_mode: str = "log_return",
+    dd_penalty_coef: float = 0.5,
 ) -> PPOSuiteArtifact:
     """Train PPO across multiple seeds strictly on Train, select representative on Val, evaluate all on Test."""
     train_df = splits["train_full"]
@@ -95,6 +97,8 @@ def train_and_evaluate_ppo(
             opens=train_opens,
             closes=train_closes,
             commission_rate=commission_rate,
+            reward_mode=reward_mode,
+            dd_penalty_coef=dd_penalty_coef,
             random_start=True,
             max_episode_steps=504,
         ),
@@ -108,6 +112,8 @@ def train_and_evaluate_ppo(
             opens=train_opens,
             closes=train_closes,
             commission_rate=commission_rate,
+            reward_mode=reward_mode,
+            dd_penalty_coef=dd_penalty_coef,
             random_start=True,
             max_episode_steps=504,
         )

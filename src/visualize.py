@@ -62,7 +62,7 @@ def plot_equity_curves(equity_df: pd.DataFrame, plots_dir: Path) -> None:
             equity_df["PPO_max_equity"],
             color=PALETTE["PPO"],
             alpha=0.14,
-            label="PPO (zakres min–max z 3 seedów)",
+            label="PPO (zakres min–max z 5 seedów)",
         )
 
     for strat in STRATEGIES:
@@ -301,6 +301,48 @@ def plot_hysteresis_ablation(exp4_df: pd.DataFrame, plots_dir: Path) -> None:
     plt.close(fig)
 
 
+def plot_ppo_reward_ablation(
+    ppo_log_df: pd.DataFrame, ppo_dd_df: pd.DataFrame, plots_dir: Path
+) -> None:
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.5, 5.2))
+    seeds = [str(s) for s in ppo_log_df["seed"].tolist()]
+    x = np.arange(len(seeds))
+    w = 0.36
+
+    b1 = ax1.bar(x - w / 2, ppo_log_df["sharpe_ratio"], width=w, label="PPO (log-zwrot)", color="#9333ea")
+    b2 = ax1.bar(x + w / 2, ppo_dd_df["sharpe_ratio"], width=w, label="PPO (kara za drawdown)", color="#16a34a")
+    ax1.axhline(0.0, color="#64748b", linewidth=0.9)
+    for b in list(b1) + list(b2):
+        h = b.get_height()
+        off = 3 if h >= 0 else -11
+        ax1.annotate(f"{h:.2f}", (b.get_x() + b.get_width() / 2, h), xytext=(0, off), textcoords="offset points", ha="center", fontsize=8)
+    ax1.set_xticks(x)
+    ax1.set_xticklabels([f"seed {s}" for s in seeds])
+    ax1.set_ylabel("Sharpe Ratio (Test)")
+    ax1.set_title("Sharpe Ratio na 5 seedach")
+    vals1 = np.concatenate([ppo_log_df["sharpe_ratio"].to_numpy(), ppo_dd_df["sharpe_ratio"].to_numpy()])
+    ax1.set_ylim(min(0.0, float(vals1.min())) * 1.25 - 0.1, max(0.3, float(vals1.max())) * 1.2)
+    ax1.legend()
+
+    d1 = ax2.bar(x - w / 2, ppo_log_df["max_drawdown_pct"].abs(), width=w, label="PPO (log-zwrot)", color="#9333ea")
+    d2 = ax2.bar(x + w / 2, ppo_dd_df["max_drawdown_pct"].abs(), width=w, label="PPO (kara za drawdown)", color="#16a34a")
+    for b in list(d1) + list(d2):
+        h = b.get_height()
+        ax2.annotate(f"-{h:.1f}%", (b.get_x() + b.get_width() / 2, h), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=8)
+    ax2.set_xticks(x)
+    ax2.set_xticklabels([f"seed {s}" for s in seeds])
+    ax2.set_ylabel("|Max Drawdown| [%] (mniej = lepiej)")
+    ax2.set_title("Maksymalne obsunięcie na 5 seedach")
+    vals2 = np.concatenate([ppo_log_df["max_drawdown_pct"].abs().to_numpy(), ppo_dd_df["max_drawdown_pct"].abs().to_numpy()])
+    ax2.set_ylim(0, float(vals2.max()) * 1.2)
+    ax2.legend()
+
+    fig.suptitle("Eksperyment 5: Funkcja nagrody w PPO (5 seedów, 2024–2026)", fontsize=13.5, fontweight="bold", y=1.02)
+    fig.tight_layout()
+    fig.savefig(plots_dir / "08_ppo_reward_ablation.png", bbox_inches="tight")
+    plt.close(fig)
+
+
 R0PEL_PLOTLY_PALETTE = {
     "Buy & Hold": "#C2C7D0",
     "SMA20 > SMA50": "#737C87",
@@ -447,6 +489,8 @@ def build_interactive_dashboard(
     exp2_df: pd.DataFrame,
     exp3_df: pd.DataFrame,
     exp4_df: pd.DataFrame,
+    ppo_log_df: pd.DataFrame,
+    ppo_dd_df: pd.DataFrame,
     fi_df: pd.DataFrame,
     summary_meta: dict,
     out_path: Path,
@@ -470,7 +514,7 @@ def build_interactive_dashboard(
                 fillcolor="rgba(195, 143, 214, 0.14)",
                 line=dict(color="rgba(255,255,255,0)"),
                 hoverinfo="skip",
-                name="PPO (zakres 3 seedów)",
+                name="PPO (zakres 5 seedów)",
             )
         )
     for strat in STRATEGIES:
@@ -704,6 +748,38 @@ def build_interactive_dashboard(
         barmode="group",
     )
 
+    # 8. PPO reward shaping ablation (5 seeds)
+    seed_labels = [f"seed {s}" for s in ppo_log_df["seed"].tolist()]
+    fig_ppo = go.Figure()
+    fig_ppo.add_trace(
+        go.Bar(
+            x=seed_labels,
+            y=ppo_log_df["sharpe_ratio"],
+            name="PPO (log-zwrot)",
+            marker_color="#C38FD6",
+            customdata=ppo_log_df[["final_capital_gross", "max_drawdown_pct"]].to_numpy(),
+            hovertemplate="%{x}<br>log-zwrot Sharpe: <b>%{y:.3f}</b><br>Brutto: %{customdata[0]:,.0f} PLN · Max DD: %{customdata[1]:.2f}%<extra></extra>",
+        )
+    )
+    fig_ppo.add_trace(
+        go.Bar(
+            x=seed_labels,
+            y=ppo_dd_df["sharpe_ratio"],
+            name="PPO (kara za drawdown)",
+            marker_color="#91D3B6",
+            customdata=ppo_dd_df[["final_capital_gross", "max_drawdown_pct"]].to_numpy(),
+            hovertemplate="%{x}<br>drawdown_penalty Sharpe: <b>%{y:.3f}</b><br>Brutto: %{customdata[0]:,.0f} PLN · Max DD: %{customdata[1]:.2f}%<extra></extra>",
+        )
+    )
+    fig_ppo.add_hline(y=0.0, line_dash="dot", line_color="rgba(150, 158, 170, 0.45)")
+    _apply_r0pel_plotly_layout(
+        fig_ppo,
+        yaxis_title="Sharpe Ratio (Test)",
+        height=390,
+        hovermode="x unified",
+        barmode="group",
+    )
+
     # Build HTML fragments (embed Plotly JS inline once on the first figure)
     h_eq = pio.to_html(fig_eq, full_html=False, include_plotlyjs=True, div_id="chart-equity", config=plotly_cfg)
     h_dd = pio.to_html(fig_dd, full_html=False, include_plotlyjs=False, div_id="chart-drawdown", config=plotly_cfg)
@@ -711,6 +787,7 @@ def build_interactive_dashboard(
     h_cost = pio.to_html(fig_cost, full_html=False, include_plotlyjs=False, div_id="chart-costs", config=plotly_cfg)
     h_gap = pio.to_html(fig_gap, full_html=False, include_plotlyjs=False, div_id="chart-gap", config=plotly_cfg)
     h_hyst = pio.to_html(fig_hyst, full_html=False, include_plotlyjs=False, div_id="chart-hysteresis", config=plotly_cfg)
+    h_ppo = pio.to_html(fig_ppo, full_html=False, include_plotlyjs=False, div_id="chart-ppo-reward", config=plotly_cfg)
     h_fi = pio.to_html(fig_fi, full_html=False, include_plotlyjs=False, div_id="chart-fi", config=plotly_cfg)
 
     # Dynamic KPI figures
@@ -1207,7 +1284,7 @@ def build_interactive_dashboard(
       </div>
       {table_html}
       <p class="table-footnote">
-        <strong>PPO (seedy 42, 123, 777; wybrany na walidacji: seed {summary_meta['ppo_best_seed']}):</strong>
+        <strong>PPO (5 seedów: {', '.join(str(s) for s in summary_meta.get('ppo_seeds', [42, 123, 777, 1024, 2025]))}; wybrany na walidacji: seed {summary_meta['ppo_best_seed']}):</strong>
         Brutto = {ppo_stats['final_capital_gross']} PLN · Netto Belka = {ppo_stats['final_capital_net_belka']} PLN ·
         Sharpe = {ppo_stats['sharpe_ratio']} · Max DD = {ppo_stats['max_drawdown_pct']}% · Ekspozycja = {ppo_stats['exposure_pct']}%
       </p>
@@ -1218,7 +1295,7 @@ def build_interactive_dashboard(
         <div class="panel-head">
           <div>
             <h2 class="panel-title">Krzywe kapitału brutto (start 10 000 PLN)</h2>
-            <p class="panel-sub">Egzekucja Open<sub>t+1</sub>, prowizja 0.19%. Pasmo fioletowe: min–max z 3 seedów PPO.</p>
+            <p class="panel-sub">Egzekucja Open<sub>t+1</sub>, prowizja 0.19%. Pasmo fioletowe: min–max z 5 seedów PPO.</p>
           </div>
         </div>
         <div class="chart-box">{h_eq}</div>
@@ -1271,14 +1348,26 @@ def build_interactive_dashboard(
       </div>
     </section>
 
-    <section id="histereza" class="section panel">
-      <div class="panel-head">
-        <div>
-          <h2 class="panel-title">Eksperyment 4 — Redukcja overtradingu (histereza vs min_hold)</h2>
-          <p class="panel-sub">Pojedynczy próg τ, pasmo nieczułości [τ−δ, τ+δ] oraz minimalny czas trzymania pozycji (prowizja 0.19%, Open<sub>t+1</sub>).</p>
+    <section id="histereza" class="section two-col">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">Eksperyment 4 — Redukcja overtradingu (histereza vs min_hold)</h2>
+            <p class="panel-sub">Pojedynczy próg τ, pasmo [τ−δ, τ+δ] oraz minimalny czas trzymania (prowizja 0.19%).</p>
+          </div>
         </div>
+        <div class="chart-box">{h_hyst}</div>
       </div>
-      <div class="chart-box">{h_hyst}</div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">Eksperyment 5 — Funkcja nagrody w PPO (5 seedów)</h2>
+            <p class="panel-sub">Sharpe Ratio dla czystego log-zwrotu oraz nagrody z karą za drawdown.</p>
+          </div>
+        </div>
+        <div class="chart-box">{h_ppo}</div>
+      </div>
     </section>
 
     <section id="cechy" class="section panel">
@@ -1298,7 +1387,7 @@ def build_interactive_dashboard(
   const LIGHT_PALETTE = {light_colors_json};
   const STRATEGIES_ORDER = {json.dumps(STRATEGIES)};
   const ACTIVE_STRATS = {json.dumps(active_strats)};
-  const CHART_IDS = ["chart-equity", "chart-drawdown", "chart-trades", "chart-costs", "chart-gap", "chart-hysteresis", "chart-fi"];
+  const CHART_IDS = ["chart-equity", "chart-drawdown", "chart-trades", "chart-costs", "chart-gap", "chart-hysteresis", "chart-ppo-reward", "chart-fi"];
 
   // 1. Segmented strategy switch for chart-trades
   const segBtns = Array.from(document.querySelectorAll(".seg-btn"));
@@ -1466,6 +1555,8 @@ def main() -> None:
     exp2_df = pd.read_csv(tables_dir / "exp2_costs_belka.csv")
     exp3_df = pd.read_csv(tables_dir / "exp3_execution_gap.csv")
     exp4_df = pd.read_csv(tables_dir / "exp4_hysteresis.csv")
+    ppo_log_df = pd.read_csv(tables_dir / "ppo_seeds.csv")
+    ppo_dd_df = pd.read_csv(tables_dir / "ppo_dd_seeds.csv")
     fi_df = pd.read_csv(tables_dir / "feature_importance.csv")
     with open(results_dir / "trades.json", encoding="utf-8") as fh:
         trades_data = json.load(fh)
@@ -1480,6 +1571,7 @@ def main() -> None:
     plot_feature_importance(fi_df, plots_dir)
     plot_trades_overlay(signals_df, trades_data, exp1_df, plots_dir)
     plot_hysteresis_ablation(exp4_df, plots_dir)
+    plot_ppo_reward_ablation(ppo_log_df, ppo_dd_df, plots_dir)
 
     build_interactive_dashboard(
         equity_df=equity_df,
@@ -1489,11 +1581,13 @@ def main() -> None:
         exp2_df=exp2_df,
         exp3_df=exp3_df,
         exp4_df=exp4_df,
+        ppo_log_df=ppo_log_df,
+        ppo_dd_df=ppo_dd_df,
         fi_df=fi_df,
         summary_meta=summary_meta,
         out_path=results_dir / "dashboard.html",
     )
-    print(f"Saved 7 PNG plots in {plots_dir} and interactive dashboard at {results_dir / 'dashboard.html'}")
+    print(f"Saved 8 PNG plots in {plots_dir} and interactive dashboard at {results_dir / 'dashboard.html'}")
 
 
 if __name__ == "__main__":
